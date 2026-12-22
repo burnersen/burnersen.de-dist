@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CryptBridge · burnersen@tech</title>
+<meta name="description" content="Free Windows app that turns rclone crypt vaults on pCloud, Google Drive, OneDrive, Dropbox and MEGA into normal drive letters. Encrypted on your PC, streamable to Infuse, Kodi and other players, with an optional Linux streaming server.">
+<link rel="canonical" href="https://tech.burnersen.de/tools/cryptbridge/">
+<link rel="alternate" hreflang="de" href="https://tech.burnersen.de/tools/cryptbridge/">
+<link rel="alternate" hreflang="en" href="https://tech.burnersen.de/en/tools/cryptbridge/">
+<meta name="color-scheme" content="dark light">
+<meta property="og:title" content="CryptBridge">
+<meta property="og:description" content="Free Windows app that turns rclone crypt vaults on pCloud, Google Drive, OneDrive, Dropbox and MEGA into normal drive letters. Encrypted on your PC, streamable to Infuse, Kodi and other players, with an optional Linux streaming server.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tech.burnersen.de/tools/cryptbridge/">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+<script src="/assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="top"><div class="wrap">
+<a class="logo" href="/"><span class="u">burnersen</span><span class="at">@</span><span class="h">tech</span><span class="p">:~$</span><span class="cur" aria-hidden="true"></span></a>
+<nav aria-label="Navigation">
+<form class="nsearch" action="/" role="search"><input type="search" name="q" placeholder="⌕ Suchen" aria-label="Tools durchsuchen" autocomplete="off" spellcheck="false"></form>
+<a href="/#tools">./tools</a>
+<a href="https://github.com/burnersen" rel="noopener noreferrer">github</a>
+<a class="lang" href="/en/tools/cryptbridge/" hreflang="en" lang="en">EN</a>
+</nav>
+</div></header>
+<main id="main">
+
+<article class="project"><div class="wrap">
+<p class="crumb"><a href="/#tools">← Alle Tools</a></p>
+<header class="p-head">
+<p class="prompt"><span class="p">$</span> cat ./tools/cryptbridge</p>
+<h1>CryptBridge</h1>
+<p class="lead">Free Windows app that turns rclone crypt vaults on pCloud, Google Drive, OneDrive, Dropbox and MEGA into normal drive letters. Encrypted on your PC, streamable to Infuse, Kodi and other players, with an optional Linux streaming server.</p>
+<p class="actions">
+<a class="btn primary" href="https://github.com/burnersen/CryptBridge/releases/tag/v0.19.2" rel="noopener noreferrer">⬇ Neueste Version herunterladen</a>
+<a class="btn" href="https://github.com/burnersen/CryptBridge" rel="noopener noreferrer">Auf GitHub ansehen</a>
+
+</p>
+<p class="starask"><span>Gefällt dir CryptBridge? Ein ⭐ auf GitHub ist die einfachste Art, mir das zu sagen. Sterne sind der Weg, über den andere kleine Projekte wie dieses finden.</span> <a class="btn star" href="https://github.com/burnersen/CryptBridge" rel="noopener noreferrer">★ Stern geben</a></p>
+</header>
+<dl class="facts"><div><dt>Version</dt><dd><a href="https://github.com/burnersen/CryptBridge/releases/tag/v0.19.2" rel="noopener noreferrer">v0.19.2</a> <span class="muted">(11.12.2026)</span></dd></div><div><dt>Aktualisiert</dt><dd>19.12.2026</dd></div><div><dt>Läuft auf</dt><dd><span class="plat">Windows</span><span class="plat">Linux</span></dd></div><div><dt>Downloads</dt><dd>188</dd></div><div><dt>Sterne</dt><dd>★ 2</dd></div><div><dt>Sprache</dt><dd>Go</dd></div><div><dt>Lizenz</dt><dd>GPL-3.0</dd></div><div><dt>Themen</dt><dd><span class="topic">cloud</span> <span class="topic">cloud-storage</span> <span class="topic">dropbox</span> <span class="topic">encryption</span> <span class="topic">google-drive</span> <span class="topic">infuse</span> <span class="topic">kodi</span> <span class="topic">linux</span> <span class="topic">mega</span> <span class="topic">onedrive</span> <span class="topic">pcloud</span> <span class="topic">privacy</span> <span class="topic">rclone</span> <span class="topic">rclone-crypt</span> <span class="topic">rclone-gui</span> <span class="topic">streaming</span> <span class="topic">webdav</span> <span class="topic">windows</span> <span class="topic">winfsp</span></dd></div></dl>
+<section class="shots" aria-label="Screenshots">
+<h2><span class="p">#</span> Screenshots</h2>
+<ul class="gallery">
+<li><a class="shot" href="/img/cryptbridge/1e4027fe5cc2f8fe.png" data-caption="The menu of the CryptBridge Linux server in a terminal: vault, WebDAV, Caddy and fail2ban running, and choices for streaming, vaults, restart, log and uninstall"><img src="/img/cryptbridge/1e4027fe5cc2f8fe.png" alt="The menu of the CryptBridge Linux server in a terminal: vault, WebDAV, Caddy and fail2ban running, and choices for streaming, vaults, restart, log and uninstall" loading="lazy" decoding="async"></a></li>
+</ul>
+</section>
+<section class="readme">
+<h2><span class="p">#</span> Beschreibung</h2>
+<p class="note">Diese Beschreibung gibt es nur auf Englisch.</p>
+<div class="md"><div align="center" dir="auto">
+
+
+<p dir="auto">CryptBridge encrypts your files on your own PC before they go to <strong>pCloud, Google Drive, OneDrive,<br>
+Dropbox or MEGA</strong>, and shows them in Windows as a normal drive. Free, open source, and nobody holds the key but<br>
+you.</p>
+
+<p dir="auto"><strong><a  href="https://github.com/burnersen/CryptBridge/releases/latest" rel="noopener noreferrer">⬇️ Download for Windows</a></strong> · <strong><a href="#-quick-start">🚀 Quick start</a></strong> · <strong><a  href="https://tech.burnersen.de/en/tools/cryptbridge-en/" rel="noopener noreferrer">🌐 Website</a></strong> · <strong><a  href="https://github.com/burnersen/CryptBridge/blob/main/CODE_SIGNING.md" rel="noopener noreferrer">🔏 Code signing policy</a></strong> · <strong><a  href="https://ko-fi.com/burnersen" rel="noopener noreferrer">☕ Buy me a coffee</a></strong></p>
+<p dir="auto"><sub>🇩🇪 Auf Deutsch: <a  href="https://tech.burnersen.de/tools/cryptbridge/" rel="noopener noreferrer">tech.burnersen.de/tools/cryptbridge</a></sub></p>
+</div>
+<blockquote>
+<p dir="auto">💜 Happy with CryptBridge? A ⭐ on GitHub helps it qualify for free code signing, which makes the Windows warning go away for everyone.</p>
+</blockquote>
+<blockquote>
+<p dir="auto"><g-emoji class="g-emoji" alias="warning">⚠️</g-emoji> Free hobby software without warranty, use at your own risk. Keep backups and print every vault's emergency sheet: lost keys cannot be recovered.</p>
+</blockquote>
+<h2 dir="auto">What it does</h2>
+<p dir="auto">Your locked folder, a <strong>vault</strong>, shows up in Windows as a normal drive such as <code class="notranslate">Z:</code>. Everything is encrypted on your PC<br>
+before it reaches the cloud, so your provider only sees scrambled names and contents. Technically it is an<br>
+<a  href="https://rclone.org/crypt/" rel="noopener noreferrer">rclone crypt</a> folder, so existing rclone crypt vaults work too.</p>
+<ul dir="auto">
+<li>🔒 <strong>Lock your cloud:</strong> pCloud, Google Drive, OneDrive, Dropbox and MEGA, also several accounts at once.</li>
+<li>💽 <strong>Use it like any other drive:</strong> one drive letter per vault, several vaults open side by side.</li>
+<li>🔌 <strong>Disks and USB sticks, too:</strong> vaults without any cloud or account.</li>
+<li>📺 <strong>Films on the TV:</strong> share your drives in the home network with Infuse, Kodi and other players.</li>
+<li>🌍 <strong>Stream from anywhere</strong> <em>(optional)</em>: one script turns a Linux server into an HTTPS streaming server.</li>
+<li>🆓 <strong>Free, no lock-in:</strong> no ads, no tracking, no account. The <a href="#-your-way-back-without-cryptbridge">rescue file</a> opens any vault in a browser without CryptBridge.</li>
+</ul>
+<p align="center" dir="auto">
+  <a target="_blank" rel="noopener noreferrer" href="/img/cryptbridge/52c2224b0713589f.png"><img src="/img/cryptbridge/52c2224b0713589f.png" alt="CryptBridge's Status tab (version 0.13.0): five vaults, four in the clouds pCloud, OneDrive, Google Drive and Dropbox and one on a USB drive, each as its own drive letter from Z: to V:, with the used and free space, the vault size and the files still being uploaded" width="420" loading="lazy" decoding="async"></a>
+</p>
+<h2 dir="auto">🚀 Quick start</h2>
+<p dir="auto"><strong>You need</strong> Windows 11 (64-bit). CryptBridge installs <a  href="https://winfsp.dev/rel/" rel="noopener noreferrer">WinFsp</a> with one click and downloads<br>
+the tested rclone 1.76.0 itself, checked against a built-in checksum.</p>
+<ol dir="auto">
+<li>Download and start <strong><code class="notranslate">CryptBridge.exe</code></strong> from the <a  href="https://github.com/burnersen/CryptBridge/releases/latest" rel="noopener noreferrer">latest release</a>. No installer, it lives in the system tray.</li>
+<li><strong>Add your cloud account</strong> (<em>Vaults tab &gt; Add cloud account</em>). Google Drive needs <a  href="https://github.com/burnersen/CryptBridge/blob/main/docs/google-drive-app.md" rel="noopener noreferrer">your own free Google app</a> first.</li>
+<li><strong>Add a vault</strong> (<em>Vaults tab &gt; Add vault</em>): create a new one or open an existing one with its password and salt.</li>
+<li><strong>Done.</strong> The vault appears as a drive right away.</li>
+</ol>
+<div class="markdown-alert markdown-alert-warning" dir="auto"><p class="markdown-alert-title" dir="auto">Warning</p><p dir="auto"><strong>Print the emergency sheet, or write down the password and the salt.</strong> Without them nobody can open your vault, not even me.</p>
+</div>
+<h2 dir="auto">🛟 Your way back, without CryptBridge</h2>
+<p dir="auto">Every release carries <strong><code class="notranslate">CryptBridge-Rescue.html</code></strong>, one web page that opens a vault in your browser: choose the vault<br>
+folder, type password and salt, save your files. No CryptBridge, rclone or internet needed, on Windows, macOS and Linux.<br>
+Get it now, not on the day you need it, and keep a copy with your backups.</p>
+<h2 dir="auto">📖 More</h2>
+<ul dir="auto">
+<li><strong><a  href="https://github.com/burnersen/CryptBridge/blob/main/MANUAL.md" rel="noopener noreferrer">Full guide</a>:</strong> all features, security, troubleshooting, updating and uninstalling in detail.</li>
+<li><strong>Guides:</strong> <a  href="https://github.com/burnersen/CryptBridge/blob/main/docs/windows-app.md" rel="noopener noreferrer">Windows program</a> · <a  href="https://github.com/burnersen/CryptBridge/blob/main/docs/cloud-accounts.md" rel="noopener noreferrer">Cloud accounts</a> · <a  href="https://github.com/burnersen/CryptBridge/blob/main/docs/lan-access.md" rel="noopener noreferrer">LAN access</a> · <a  href="https://github.com/burnersen/CryptBridge/blob/main/docs/linux-server.md" rel="noopener noreferrer">Linux server</a> · <a  href="https://github.com/burnersen/CryptBridge/blob/main/docs/security.md" rel="noopener noreferrer">Security</a> · <a  href="https://github.com/burnersen/CryptBridge/blob/main/docs/troubleshooting.md" rel="noopener noreferrer">Troubleshooting</a> · <a  href="https://github.com/burnersen/CryptBridge/blob/main/docs/technical.md" rel="noopener noreferrer">Technical details</a></li>
+</ul>
+<h2 dir="auto">🛡️ Windows SmartScreen</h2>
+<p dir="auto"><code class="notranslate">CryptBridge.exe</code> is not code signed yet, so SmartScreen may warn: choose <em>More info</em> &gt; <em>Run anyway</em>. Every release is<br>
+built by GitHub Actions from this repository, and free signing through the <a  href="https://signpath.org" rel="noopener noreferrer">SignPath Foundation</a><br>
+is planned: see the <a  href="https://github.com/burnersen/CryptBridge/blob/main/CODE_SIGNING.md" rel="noopener noreferrer">code signing policy</a>.</p>
+<h2 dir="auto">📜 License</h2>
+<p dir="auto">Free software under the <a  href="https://github.com/burnersen/CryptBridge/blob/main/LICENSE" rel="noopener noreferrer">GPLv3</a> (<code class="notranslate">GPL-3.0-only</code>): free for everyone, at home or at work. Whoever passes it on must include the source under the same license. The official source is <a  href="https://github.com/burnersen/CryptBridge" rel="noopener noreferrer">github.com/burnersen/CryptBridge</a>.</p>
+<h3 dir="auto">Code signing and privacy</h3>
+<p dir="auto">What is signed and what CryptBridge sends over the network (only to the cloud services you add, and the rclone download): <a  href="https://github.com/burnersen/CryptBridge/blob/main/CODE_SIGNING.md#privacy-policy" rel="noopener noreferrer">code signing policy</a>.</p>
+<h3 dir="auto">rclone and WinFsp</h3>
+<p dir="auto">CryptBridge does <strong>not</strong> build in rclone or WinFsp. <a  href="https://rclone.org" rel="noopener noreferrer">rclone</a> (MIT License) runs as a separate program. <a  href="https://winfsp.dev" rel="noopener noreferrer">WinFsp</a> (GPLv3 with FLOSS exception) is installed from its official site. WinFsp - Windows File System Proxy, Copyright (C) Bill Zissimopoulos, <a  href="https://github.com/winfsp/winfsp" rel="noopener noreferrer">github.com/winfsp/winfsp</a>. Each release also keeps unchanged copies of both, with their license texts.</p>
+<h3 dir="auto">Third-party components</h3>
+<p dir="auto">The rescue file <code class="notranslate">CryptBridge-Rescue.html</code> contains <a  href="https://github.com/dchest/tweetnacl-js" rel="noopener noreferrer">tweetnacl</a><br>
+(public domain), <a  href="https://github.com/ricmoo/scrypt-js" rel="noopener noreferrer">scrypt-js</a> and <a  href="https://github.com/ricmoo/aes-js" rel="noopener noreferrer">aes-js</a><br>
+(both MIT License) and the alphabet of <a  href="https://github.com/Max-Sum/base32768" rel="noopener noreferrer">base32768</a> (MIT License).</p>
+<p dir="auto">The Windows program is built with these Go libraries. Each keeps its own license, and all of them are<br>
+compatible with the GPLv3:</p>
+<details>
+<summary>Show the list</summary>
+<ul dir="auto">
+<li><strong>MIT License:</strong> <a  href="https://github.com/wailsapp/wails" rel="noopener noreferrer">Wails</a> with <a  href="https://github.com/wailsapp/go-webview2" rel="noopener noreferrer">go-webview2</a> and <a  href="https://github.com/wailsapp/mimetype" rel="noopener noreferrer">mimetype</a>, <a  href="https://git.sr.ht/~jackmordaunt/go-toast" rel="noopener noreferrer">go-toast</a>, <a  href="https://github.com/bep/debounce" rel="noopener noreferrer">bep/debounce</a>, <a  href="https://github.com/go-ole/go-ole" rel="noopener noreferrer">go-ole</a>, <a  href="https://github.com/leaanthony/go-ansi-parser" rel="noopener noreferrer">leaanthony/go-ansi-parser</a>, <a  href="https://github.com/leaanthony/slicer" rel="noopener noreferrer">leaanthony/slicer</a>, <a  href="https://github.com/leaanthony/u" rel="noopener noreferrer">leaanthony/u</a>, <a  href="https://github.com/rivo/uniseg" rel="noopener noreferrer">rivo/uniseg</a>, <a  href="https://github.com/samber/lo" rel="noopener noreferrer">samber/lo</a></li>
+<li><strong>Apache License 2.0:</strong> <a  href="https://github.com/fyne-io/systray" rel="noopener noreferrer">fyne.io/systray</a>, <a  href="https://github.com/tkrajina/go-reflector" rel="noopener noreferrer">tkrajina/go-reflector</a></li>
+<li><strong>BSD 2-Clause License:</strong> <a  href="https://github.com/godbus/dbus" rel="noopener noreferrer">godbus/dbus</a>, <a  href="https://github.com/pkg/browser" rel="noopener noreferrer">pkg/browser</a>, <a  href="https://github.com/pkg/errors" rel="noopener noreferrer">pkg/errors</a></li>
+<li><strong>BSD 3-Clause License:</strong> the <a  href="https://go.dev/LICENSE" rel="noopener noreferrer">Go standard library</a>, <a  href="https://github.com/golang/crypto" rel="noopener noreferrer">golang.org/x/crypto</a>, <a  href="https://github.com/golang/net" rel="noopener noreferrer">x/net</a>, <a  href="https://github.com/golang/sys" rel="noopener noreferrer">x/sys</a>, <a  href="https://github.com/golang/text" rel="noopener noreferrer">x/text</a>, <a  href="https://github.com/google/uuid" rel="noopener noreferrer">google/uuid</a></li>
+</ul>
+<p dir="auto">Their copyright notices and full license texts are in the repositories linked above.</p>
+</details>
+<hr>
+<h2 dir="auto">💬 Feedback, support and disclaimer</h2>
+<p dir="auto"><a  href="https://github.com/burnersen/CryptBridge/issues" rel="noopener noreferrer">Open an issue</a> for bugs, questions or just a "works, thanks". If it keeps your files safe, you can <a  href="https://ko-fi.com/burnersen" rel="noopener noreferrer">buy me a coffee on Ko-fi</a>. ☕</p>
+<p dir="auto">Provided "as is", without any warranty, at your own risk. As far as the law allows, the author is not liable for damages or data loss. See sections 15 and 16 of the <a  href="https://github.com/burnersen/CryptBridge/blob/main/LICENSE" rel="noopener noreferrer">license</a>.</p></div>
+</section>
+<section class="rels">
+<h2><span class="p">#</span> Versionen</h2>
+<ul><li><a href="https://github.com/burnersen/CryptBridge/releases/tag/v0.19.2" rel="noopener noreferrer">v0.19.2</a> <span class="muted">CryptBridge 0.19.2</span> <time datetime="2026-12-11T18:49:57Z">11.12.2026</time></li><li><a href="https://github.com/burnersen/CryptBridge/releases/tag/v0.19.1" rel="noopener noreferrer">v0.19.1</a> <span class="muted">CryptBridge 0.19.1</span> <time datetime="2026-12-06T10:06:00Z">06.12.2026</time></li><li><a href="https://github.com/burnersen/CryptBridge/releases/tag/v0.19.0" rel="noopener noreferrer">v0.19.0</a> <span class="muted">CryptBridge 0.19.0</span> <time datetime="2026-12-06T09:43:30Z">06.12.2026</time></li><li><a href="https://github.com/burnersen/CryptBridge/releases/tag/v0.18.0" rel="noopener noreferrer">v0.18.0</a> <span class="muted">CryptBridge 0.18.0</span> <time datetime="2026-12-05T05:32:12Z">05.12.2026</time></li><li><a href="https://github.com/burnersen/CryptBridge/releases/tag/v0.17.0.old" rel="noopener noreferrer">v0.17.0.old</a> <span class="muted">CryptBridge 0.17.0.old</span> <time datetime="2026-12-04T20:36:31Z">04.12.2026</time></li><li><a href="https://github.com/burnersen/CryptBridge/releases/tag/v0.17.0" rel="noopener noreferrer">v0.17.0</a> <span class="muted">CryptBridge 0.17.0</span> <time datetime="2026-12-04T22:14:00Z">04.12.2026</time></li></ul>
+</section>
+</div></article>
+<dialog class="lightbox" aria-label="Screenshots">
+<img alt="">
+<p class="cap"></p>
+<button type="button" class="lb-prev" aria-label="Zurück">‹</button>
+<button type="button" class="lb-next" aria-label="Weiter">›</button>
+<button type="button" class="lb-close" aria-label="Schließen">×</button>
+</dialog>
+</main>
+<footer class="foot"><div class="wrap">
+<p>© 2026 burnersen · <a href="/impressum/">Impressum</a> · <a href="/datenschutz/">Datenschutz</a> · <a href="/kontakt.php">Kontakt</a> · <a href="https://ko-fi.com/burnersen" rel="noopener noreferrer">Ko-fi</a></p>
+<p class="muted">Alle Tools sind kostenlos und ohne Gewähr, Nutzung auf eigene Gefahr. Stand: 22.12.2026</p>
+</div></footer>
+</body>
+</html>

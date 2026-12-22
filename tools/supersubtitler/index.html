@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SuperSubtitler · burnersen@tech</title>
+<meta name="description" content="No sticky subtitles: captions appear only while someone speaks and vanish in the silence. Automatic, GPU-accelerated subtitle generator for Windows (faster-whisper).">
+<link rel="canonical" href="https://tech.burnersen.de/tools/supersubtitler/">
+<link rel="alternate" hreflang="de" href="https://tech.burnersen.de/tools/supersubtitler/">
+<link rel="alternate" hreflang="en" href="https://tech.burnersen.de/en/tools/supersubtitler/">
+<meta name="color-scheme" content="dark light">
+<meta property="og:title" content="SuperSubtitler">
+<meta property="og:description" content="No sticky subtitles: captions appear only while someone speaks and vanish in the silence. Automatic, GPU-accelerated subtitle generator for Windows (faster-whisper).">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tech.burnersen.de/tools/supersubtitler/">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+<script src="/assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="top"><div class="wrap">
+<a class="logo" href="/"><span class="u">burnersen</span><span class="at">@</span><span class="h">tech</span><span class="p">:~$</span><span class="cur" aria-hidden="true"></span></a>
+<nav aria-label="Navigation">
+<form class="nsearch" action="/" role="search"><input type="search" name="q" placeholder="⌕ Suchen" aria-label="Tools durchsuchen" autocomplete="off" spellcheck="false"></form>
+<a href="/#tools">./tools</a>
+<a href="https://github.com/burnersen" rel="noopener noreferrer">github</a>
+<a class="lang" href="/en/tools/supersubtitler/" hreflang="en" lang="en">EN</a>
+</nav>
+</div></header>
+<main id="main">
+
+<article class="project"><div class="wrap">
+<p class="crumb"><a href="/#tools">← Alle Tools</a></p>
+<header class="p-head">
+<p class="prompt"><span class="p">$</span> cat ./tools/supersubtitler</p>
+<h1>SuperSubtitler</h1>
+<p class="lead">No sticky subtitles: captions appear only while someone speaks and vanish in the silence. Automatic, GPU-accelerated subtitle generator for Windows (faster-whisper).</p>
+<p class="actions">
+<a class="btn primary" href="https://github.com/burnersen/SuperSubtitler/releases/tag/v0.4.5" rel="noopener noreferrer">⬇ Neueste Version herunterladen</a>
+<a class="btn" href="https://github.com/burnersen/SuperSubtitler" rel="noopener noreferrer">Auf GitHub ansehen</a>
+
+</p>
+<p class="starask"><span>Gefällt dir SuperSubtitler? Ein ⭐ auf GitHub ist die einfachste Art, mir das zu sagen. Sterne sind der Weg, über den andere kleine Projekte wie dieses finden.</span> <a class="btn star" href="https://github.com/burnersen/SuperSubtitler" rel="noopener noreferrer">★ Stern geben</a></p>
+</header>
+<dl class="facts"><div><dt>Version</dt><dd><a href="https://github.com/burnersen/SuperSubtitler/releases/tag/v0.4.5" rel="noopener noreferrer">v0.4.5</a> <span class="muted">(11.12.2026)</span></dd></div><div><dt>Aktualisiert</dt><dd>19.12.2026</dd></div><div><dt>Läuft auf</dt><dd><span class="plat">Windows</span></dd></div><div><dt>Downloads</dt><dd>4.190</dd></div><div><dt>Sterne</dt><dd>★ 0</dd></div><div><dt>Sprache</dt><dd>Go</dd></div><div><dt>Lizenz</dt><dd>GPL-3.0</dd></div><div><dt>Themen</dt><dd><span class="topic">auto-subtitle</span> <span class="topic">captions</span> <span class="topic">cuda</span> <span class="topic">drag-and-drop</span> <span class="topic">faster-whisper</span> <span class="topic">ffmpeg</span> <span class="topic">golang</span> <span class="topic">gpu</span> <span class="topic">gpu-acceleration</span> <span class="topic">speech-recognition</span> <span class="topic">speech-to-text</span> <span class="topic">srt</span> <span class="topic">srt-subtitles</span> <span class="topic">subtitles</span> <span class="topic">subtitles-generator</span> <span class="topic">transcription</span> <span class="topic">translation</span> <span class="topic">video-subtitles</span> <span class="topic">whisper</span> <span class="topic">windows</span></dd></div></dl>
+
+<section class="readme">
+<h2><span class="p">#</span> Beschreibung</h2>
+<p class="note">Diese Beschreibung gibt es nur auf Englisch.</p>
+<div class="md"><div align="center" dir="auto">
+
+
+<p dir="auto"><strong>Automatic subtitle generator with faster-whisper, for Windows. International, GPU-accelerated, one EXE.</strong><br>
+<em>Free for everyone, at home or at work — open source under the <a href="#-license">GPLv3</a>.</em><br>
+Subtitles appear <strong>only while someone is speaking</strong> — no subtitles stuck on screen during silence.</p>
+<p dir="auto"><em>Powered by <a  href="https://github.com/SYSTRAN/faster-whisper" rel="noopener noreferrer">faster-whisper</a> and <a  href="https://ffmpeg.org" rel="noopener noreferrer">FFmpeg</a>, which do the actual speech recognition and audio work. SuperSubtitler is the automation, language logic and safety layer around them.</em></p>
+
+<p dir="auto"><strong><a  href="https://github.com/burnersen/SuperSubtitler/releases/latest" rel="noopener noreferrer">⬇️ Download the latest release</a></strong> · <strong><a  href="https://tech.burnersen.de/en/tools/supersubtitler-en/" rel="noopener noreferrer">🌐 Website</a></strong> · <strong><a  href="https://github.com/burnersen/SuperSubtitler/blob/main/CODE_SIGNING.md" rel="noopener noreferrer">🔏 Code signing policy</a></strong> · <strong><a  href="https://ko-fi.com/burnersen" rel="noopener noreferrer">☕ Buy me a coffee</a></strong></p>
+<p dir="auto"><sub>🇩🇪 Auf Deutsch: <a  href="https://tech.burnersen.de/tools/supersubtitler/" rel="noopener noreferrer">tech.burnersen.de/tools/supersubtitler</a></sub></p>
+<a target="_blank" rel="noopener noreferrer" href="/img/supersubtitler/5c9b735ee9793a77.png"><img src="/img/supersubtitler/5c9b735ee9793a77.png" alt="The SuperSubtitlerGUI window (version 0.4.3) translating German episodes to English: files with language and live progress, the options on the right, SuperSubtitler's own log at the bottom" width="840" loading="lazy" decoding="async"></a>
+<p dir="auto"><em>SuperSubtitlerGUI at work: German episodes being translated to English, with progress per file and every option one click away. The window itself (its real page) with made-up sample files; <a  href="https://github.com/burnersen/SuperSubtitler/blob/main/.github/screenshot-dark.png" rel="noopener noreferrer">dark theme</a>.</em></p>
+</div>
+<blockquote>
+<p dir="auto">💜 <strong>Using SuperSubtitler and happy with it?</strong> A ⭐ on GitHub is the easiest way to let me know,<br>
+and it does more than you'd think: stars are how small projects like this one qualify for<br>
+free code signing, which makes the Windows warning go away for everyone. Or<br>
+<a  href="https://github.com/burnersen/SuperSubtitler/issues/new" rel="noopener noreferrer">tell me what you use it for</a>, I read every message.<br>
+Thanks for being here!</p>
+</blockquote>
+<h2 dir="auto">✨ What it does</h2>
+<ul dir="auto">
+<li>🔇 <strong>No sticky subtitles:</strong> a line shows up only while someone speaks and disappears in the silence.</li>
+<li>🌍 <strong>Every language stays its own</strong>, or <code class="notranslate">-translate</code> to English, or <code class="notranslate">-to:de</code> for subtitles in your language as an extra track.</li>
+<li>⚡ <strong>Fast on an NVIDIA GPU</strong> (a 1h45 film in about 80 seconds), automatic fallback to the processor.</li>
+<li>🎚️ <strong>Multi-track aware</strong>, MKV or MP4, merge mode, speaker changes, SRT cleaner. Runs offline, your audio never leaves your PC.</li>
+</ul>
+<h2 dir="auto">⚡ 30 seconds, no manual</h2>
+<ol dir="auto">
+<li>Download <code class="notranslate">SuperSubtitler.exe</code>, a single file with nothing to install — and, if you prefer a window, <code class="notranslate">SuperSubtitlerGUI.exe</code> into the same folder.</li>
+<li>Drag a video or audio file (or a whole folder) onto it.</li>
+<li>Done. You get a <code class="notranslate">Movie.&lt;lang&gt;.srt</code> next to it <strong>and</strong> a <code class="notranslate">Movie.subbed.mkv</code> with the subtitle track built in (or a <code class="notranslate">Movie.subbed.mp4</code> with <code class="notranslate">-mp4</code>).</li>
+</ol>
+<p dir="auto">On first run SuperSubtitler sets itself up automatically: it downloads FFmpeg, a self-contained Python, the faster-whisper engine and the speech models — no installs, no PATH fiddling, no Python knowledge needed. Every download shows its progress (MB, speed); <code class="notranslate">-setup</code> does all of it in one go without processing a file. After that, everything runs offline and locally; your audio never leaves your machine.</p>
+<hr>
+<h2 dir="auto">🖥️ Prefer a window?</h2>
+<p dir="auto"><strong>SuperSubtitlerGUI</strong> (in <a  href="https://github.com/burnersen/SuperSubtitler/blob/main/gui/README.md" rel="noopener noreferrer"><code class="notranslate">gui/</code></a>) puts all of this behind buttons: drag and drop, tick boxes for audio tracks, one-click language questions, live progress per file and on the taskbar, Merge and Split pages, and a Settings page built from the config file itself (with "Restore defaults"). It drives the unchanged <code class="notranslate">SuperSubtitler.exe</code> — same engine, same results.</p>
+<hr>
+<h2 dir="auto">💻 Requirements</h2>
+<ul dir="auto">
+<li>Windows 10/11 x64</li>
+<li>An NVIDIA GPU makes it much faster (CUDA libraries are auto-installed); <strong>without one it automatically falls back to the CPU</strong> (slower, but works)</li>
+<li>FFmpeg, Python and the speech models are downloaded automatically on first run (a few GB, once, cached next to the EXE)</li>
+<li>First run reaches <code class="notranslate">github.com</code> (this project's runtime mirror); only if the mirror is unreachable also <code class="notranslate">python.org</code>, <code class="notranslate">pypi.org</code> and <code class="notranslate">huggingface.co</code></li>
+</ul>
+<hr>
+<h2 dir="auto">🛡️ Windows SmartScreen / antivirus warnings</h2>
+<p dir="auto">Windows or your antivirus may warn you the first time you run <code class="notranslate">SuperSubtitler.exe</code>. The honest reason: <strong>the EXE is not code-signed yet.</strong> Signing certificates cost hundreds of euros per year, and this is a free hobby project with zero income. Free code signing through the <a  href="https://signpath.org" rel="noopener noreferrer">SignPath Foundation</a> is planned and already prepared, as soon as SuperSubtitler is known well enough to qualify; see the <a  href="https://github.com/burnersen/SuperSubtitler/blob/main/CODE_SIGNING.md" rel="noopener noreferrer">code signing policy</a>. Until then, unsigned Go binaries are frequent false-positive targets, and all I can do is be transparent.</p>
+<p dir="auto">Every release is built by GitHub Actions from this repository (<a  href="https://github.com/burnersen/SuperSubtitler/blob/main/.github/workflows/release.yml" rel="noopener noreferrer">release workflow</a>), never on a private PC.</p>
+<p dir="auto">You don't have to trust me blindly:</p>
+<ul dir="auto">
+<li><strong>Scan it:</strong> upload the EXE to <a  href="https://www.virustotal.com" rel="noopener noreferrer">VirusTotal</a> before running it.</li>
+<li><strong>Read it:</strong> the complete source code is right here in this repository.</li>
+<li><strong>Build it yourself:</strong> clone, run <code class="notranslate">build.bat</code>, done. Every release page also offers the exact source of that version as a download.</li>
+</ul>
+<p dir="auto">If SmartScreen blocks the start: click <strong>"More info" → "Run anyway"</strong>.</p>
+<hr>
+<h2 dir="auto">📖 More</h2>
+<p dir="auto"><strong><a  href="https://github.com/burnersen/SuperSubtitler/blob/main/MANUAL.md" rel="noopener noreferrer">Full guide</a>:</strong> all features in detail, the tested runtime, language handling, every command line flag, merge mode, configuration, building from source and the story behind it.</p>
+<h2 dir="auto">☕ Support</h2>
+<p dir="auto">SuperSubtitler is free and made in my spare time. If it helped you, a ⭐ or a <a  href="https://ko-fi.com/burnersen" rel="noopener noreferrer">coffee on Ko-fi</a> is very welcome, but completely optional. Found a bug? <a  href="https://github.com/burnersen/SuperSubtitler/issues" rel="noopener noreferrer">Open an issue</a> with the console output.</p>
+<h2 dir="auto"><g-emoji class="g-emoji" alias="warning">⚠️</g-emoji> Disclaimer</h2>
+<p dir="auto">SuperSubtitler is free hobby software, provided "as is", without any warranty, at your own risk. Automatic subtitles and translations can be wrong; check them before you rely on them. As far as the law allows, the author is not liable for any damages or data loss. See sections 15 and 16 of the <a  href="https://github.com/burnersen/SuperSubtitler/blob/main/LICENSE" rel="noopener noreferrer">license</a>.</p>
+<h2 dir="auto">📜 License</h2>
+<p dir="auto">SuperSubtitler — the console tool and the window in <a  href="https://github.com/burnersen/SuperSubtitler/blob/main/gui/" rel="noopener noreferrer"><code class="notranslate">gui/</code></a> — is free software under the <a  href="https://github.com/burnersen/SuperSubtitler/blob/main/LICENSE" rel="noopener noreferrer">GNU General Public License, version 3</a> — that version only (<code class="notranslate">GPL-3.0-only</code>).</p>
+<ul dir="auto">
+<li><strong>Use it:</strong> Anyone may use SuperSubtitler free of charge, at home or at work, and read, change and share its source code.</li>
+<li><strong>The one condition:</strong> Whoever passes on SuperSubtitler or parts of it — unchanged, changed or built into a program of their own — must include the complete source code and pass everything on under the same license. A closed, paid product with SuperSubtitler inside is therefore not possible.</li>
+<li><strong>Free of charge:</strong> SuperSubtitler is and stays free. The official source is <a  href="https://github.com/burnersen/SuperSubtitler" rel="noopener noreferrer">github.com/burnersen/SuperSubtitler</a> — anyone asking money for SuperSubtitler is selling you what you can get here for free.</li>
+</ul>
+<p dir="auto">Versions up to and including 0.1.0 were released under the PolyForm Noncommercial License 1.0.0; from 0.2.0 on, SuperSubtitler is under the GPLv3.</p>
+<h3 dir="auto">Code signing and privacy</h3>
+<p dir="auto">What is signed, who approves it and what SuperSubtitler downloads (the runtime on first run, and the window's update check): <a  href="https://github.com/burnersen/SuperSubtitler/blob/main/CODE_SIGNING.md" rel="noopener noreferrer">code signing policy</a>. Your videos never leave your PC. To uninstall, delete the folder; nothing is written to the registry.</p>
+<h3 dir="auto">Third-party components</h3>
+<p dir="auto">The exes are built with these Go libraries. Each keeps its own license, and all of them are compatible with the GPLv3:</p>
+<ul dir="auto">
+<li><strong>MIT License:</strong> <a  href="https://github.com/pterm/pterm" rel="noopener noreferrer">pterm</a> with <a  href="https://github.com/atomicgo/cursor" rel="noopener noreferrer">atomicgo/cursor</a>, <a  href="https://github.com/atomicgo/keyboard" rel="noopener noreferrer">atomicgo/keyboard</a> and <a  href="https://github.com/atomicgo/schedule" rel="noopener noreferrer">atomicgo/schedule</a>, <a  href="https://github.com/gookit/color" rel="noopener noreferrer">gookit/color</a>, <a  href="https://github.com/lithammer/fuzzysearch" rel="noopener noreferrer">lithammer/fuzzysearch</a>, <a  href="https://github.com/mattn/go-runewidth" rel="noopener noreferrer">mattn/go-runewidth</a>, <a  href="https://github.com/rivo/uniseg" rel="noopener noreferrer">rivo/uniseg</a>, <a  href="https://github.com/xo/terminfo" rel="noopener noreferrer">xo/terminfo</a>; for the window <a  href="https://github.com/wailsapp/wails" rel="noopener noreferrer">Wails</a> and its libraries</li>
+<li><strong>Apache License 2.0:</strong> <a  href="https://github.com/containerd/console" rel="noopener noreferrer">containerd/console</a></li>
+<li><strong>BSD 3-Clause License:</strong> the <a  href="https://go.dev/LICENSE" rel="noopener noreferrer">Go standard library</a> and <a  href="https://github.com/golang/sys" rel="noopener noreferrer">golang.org/x/sys</a>, <a  href="https://github.com/golang/term" rel="noopener noreferrer">x/term</a>, <a  href="https://github.com/golang/text" rel="noopener noreferrer">x/text</a></li>
+</ul>
+<p dir="auto">Their copyright notices and full license texts are in the repositories linked above.</p>
+<h3 dir="auto">Engines &amp; attribution</h3>
+<p dir="auto">SuperSubtitler does <strong>not</strong> bundle these; it downloads or invokes them:</p>
+<ul dir="auto">
+<li><strong>faster-whisper</strong> — speech recognition engine by <a  href="https://github.com/SYSTRAN/faster-whisper" rel="noopener noreferrer">SYSTRAN</a> (MIT), installed via pip on first run. It runs OpenAI's <strong>Whisper</strong> models (MIT).</li>
+<li><strong>FFmpeg</strong> — all audio/video processing. SuperSubtitler uses its own lean build of FFmpeg 8.1.2 (LGPL 2.1 or later), compiled by <a  href="https://github.com/burnersen/SuperSubtitler/blob/main/.github/scripts/build_ffmpeg.sh" rel="noopener noreferrer"><code class="notranslate">.github/scripts/build_ffmpeg.sh</code></a> from the unmodified, signature-checked <a  href="https://ffmpeg.org" rel="noopener noreferrer">FFmpeg</a> source plus <a  href="https://zlib.net" rel="noopener noreferrer">zlib</a>; both source archives are in the <code class="notranslate">runtime-v1</code> release next to the build. FFmpeg is a separate work by the FFmpeg project under its own license and is invoked as an external program. This software uses code of FFmpeg licensed under the <a  href="https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html" rel="noopener noreferrer">LGPLv2.1</a>.</li>
+<li><strong>Python</strong> — the official python.org Windows embeddable build, downloaded on first run to host the engine.</li>
+<li><strong>MADLAD-400 3B</strong> — translation (<code class="notranslate">-to</code>); model by <a  href="https://huggingface.co/google/madlad400-3b-mt" rel="noopener noreferrer">Google</a> (Apache 2.0), in a <a  href="https://huggingface.co/santhosh/madlad400-3b-ct2" rel="noopener noreferrer">CTranslate2 conversion</a>, run with CTranslate2 (MIT).</li>
+<li><strong>pyannote segmentation 3.0</strong> — finds the speaker changes (<code class="notranslate">-speakers</code>); model by <a  href="https://huggingface.co/pyannote/segmentation-3.0" rel="noopener noreferrer">pyannote</a> (MIT), in the ONNX conversion of <a  href="https://github.com/k2-fsa/sherpa-onnx" rel="noopener noreferrer">sherpa-onnx</a>, run with onnxruntime (MIT).</li>
+</ul>
+<p dir="auto">Python, pip, the Python packages, the Whisper and speaker model files and the FFmpeg build are mirrored in this repository's <a  href="https://github.com/burnersen/SuperSubtitler/releases/tag/runtime-v1" rel="noopener noreferrer"><code class="notranslate">runtime-v1</code> release</a>. Their licences allow that (PSF, MIT, BSD, Apache 2.0, LGPL with the source alongside; the NVIDIA CUDA libraries under NVIDIA's licence, which allows redistribution with applications); the notices are listed there.</p></div>
+</section>
+<section class="rels">
+<h2><span class="p">#</span> Versionen</h2>
+<ul><li><a href="https://github.com/burnersen/SuperSubtitler/releases/tag/v0.4.5" rel="noopener noreferrer">v0.4.5</a> <span class="muted">SuperSubtitler v0.4.5</span> <time datetime="2026-12-11T18:40:29Z">11.12.2026</time></li><li><a href="https://github.com/burnersen/SuperSubtitler/releases/tag/v0.4.4" rel="noopener noreferrer">v0.4.4</a> <span class="muted">SuperSubtitler v0.4.4</span> <time datetime="2026-11-22T11:07:00Z">22.11.2026</time></li><li><a href="https://github.com/burnersen/SuperSubtitler/releases/tag/v0.4.3" rel="noopener noreferrer">v0.4.3</a> <span class="muted">SuperSubtitler v0.4.3</span> <time datetime="2026-10-31T05:52:20Z">31.10.2026</time></li><li><a href="https://github.com/burnersen/SuperSubtitler/releases/tag/v0.4.2" rel="noopener noreferrer">v0.4.2</a> <span class="muted">SuperSubtitler v0.4.2</span> <time datetime="2026-10-30T20:17:19Z">30.10.2026</time></li><li><a href="https://github.com/burnersen/SuperSubtitler/releases/tag/v0.4.1" rel="noopener noreferrer">v0.4.1</a> <span class="muted">SuperSubtitler v0.4.1</span> <time datetime="2026-10-28T21:56:17Z">28.10.2026</time></li><li><a href="https://github.com/burnersen/SuperSubtitler/releases/tag/v0.4.0" rel="noopener noreferrer">v0.4.0</a> <span class="muted">SuperSubtitler v0.4.0</span> <time datetime="2026-10-28T19:52:16Z">28.10.2026</time></li></ul>
+</section>
+</div></article>
+<dialog class="lightbox" aria-label="Screenshots">
+<img alt="">
+<p class="cap"></p>
+<button type="button" class="lb-prev" aria-label="Zurück">‹</button>
+<button type="button" class="lb-next" aria-label="Weiter">›</button>
+<button type="button" class="lb-close" aria-label="Schließen">×</button>
+</dialog>
+</main>
+<footer class="foot"><div class="wrap">
+<p>© 2026 burnersen · <a href="/impressum/">Impressum</a> · <a href="/datenschutz/">Datenschutz</a> · <a href="/kontakt.php">Kontakt</a> · <a href="https://ko-fi.com/burnersen" rel="noopener noreferrer">Ko-fi</a></p>
+<p class="muted">Alle Tools sind kostenlos und ohne Gewähr, Nutzung auf eigene Gefahr. Stand: 22.12.2026</p>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SuperSubtitler-v2 · burnersen@tech</title>
+<meta name="description" content="Drop a video, get clean subtitles back. On Windows and Linux, at home or on a server.">
+<link rel="canonical" href="https://tech.burnersen.de/en/tools/supersubtitler-v2/">
+<link rel="alternate" hreflang="en" href="https://tech.burnersen.de/en/tools/supersubtitler-v2/">
+<link rel="alternate" hreflang="de" href="https://tech.burnersen.de/tools/supersubtitler-v2/">
+<meta name="color-scheme" content="dark light">
+<meta property="og:title" content="SuperSubtitler-v2">
+<meta property="og:description" content="Drop a video, get clean subtitles back. On Windows and Linux, at home or on a server.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tech.burnersen.de/en/tools/supersubtitler-v2/">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+<script src="/assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="logo" href="/en/"><span class="u">burnersen</span><span class="at">@</span><span class="h">tech</span><span class="p">:~$</span><span class="cur" aria-hidden="true"></span></a>
+<nav aria-label="Navigation">
+<form class="nsearch" action="/en/" role="search"><input type="search" name="q" placeholder="⌕ Search" aria-label="Search tools" autocomplete="off" spellcheck="false"></form>
+<a href="/en/#tools">./tools</a>
+<a href="https://github.com/burnersen" rel="noopener noreferrer">github</a>
+<a class="lang" href="/tools/supersubtitler-v2/" hreflang="de" lang="de">DE</a>
+</nav>
+</div></header>
+<main id="main">
+
+<article class="project"><div class="wrap">
+<p class="crumb"><a href="/en/#tools">← All tools</a></p>
+<header class="p-head">
+<p class="prompt"><span class="p">$</span> cat ./tools/supersubtitler-v2</p>
+<h1>SuperSubtitler-v2</h1>
+<p class="lead">Drop a video, get clean subtitles back. On Windows and Linux, at home or on a server.</p>
+<p class="actions">
+<a class="btn primary" href="https://github.com/burnersen/SuperSubtitler-v2/releases/tag/v0.1.21" rel="noopener noreferrer">⬇ Download latest release</a>
+<a class="btn" href="https://github.com/burnersen/SuperSubtitler-v2" rel="noopener noreferrer">View on GitHub</a>
+
+</p>
+<p class="starask"><span>Using SuperSubtitler-v2 and happy with it? A ⭐ on GitHub is the easiest way to let me know. Stars are how other people find small projects like this one.</span> <a class="btn star" href="https://github.com/burnersen/SuperSubtitler-v2" rel="noopener noreferrer">★ Give it a star</a></p>
+</header>
+<dl class="facts"><div><dt>Version</dt><dd><a href="https://github.com/burnersen/SuperSubtitler-v2/releases/tag/v0.1.21" rel="noopener noreferrer">v0.1.21</a> <span class="muted">(13 Dec 2026)</span></dd></div><div><dt>Updated</dt><dd>19 Dec 2026</dd></div><div><dt>Downloads</dt><dd>285</dd></div><div><dt>Stars</dt><dd>★ 0</dd></div><div><dt>Language</dt><dd>Go</dd></div><div><dt>License</dt><dd>GPL-3.0</dd></div></dl>
+<section class="shots" aria-label="Screenshots">
+<h2><span class="p">#</span> Screenshots</h2>
+<ul class="gallery">
+<li><a class="shot" href="/img/supersubtitler-v2/16b926f9df026518.png" data-caption="Settings: ready subtitle layouts with a live example, sliders instead of numbers"><img src="/img/supersubtitler-v2/16b926f9df026518.png" alt="Settings: ready subtitle layouts with a live example, sliders instead of numbers" loading="lazy" decoding="async"></a></li>
+<li><a class="shot" href="/img/supersubtitler-v2/701ec88df8f6825e.png" data-caption="page en"><img src="/img/supersubtitler-v2/701ec88df8f6825e.png" alt="page en" loading="lazy" decoding="async"></a></li>
+</ul>
+</section>
+<section class="readme">
+<h2><span class="p">#</span> Description</h2>
+
+<div class="md"><div align="center" dir="auto">
+
+
+
+<p dir="auto"><strong>Automatic subtitles with whisper.cpp, on the processor or any graphics card.</strong> One file, nothing to install.</p>
+
+<p dir="auto"><strong><a href="#-install-one-line-nothing-else">⚡ Install in one line</a></strong> · <strong><a  href="https://github.com/burnersen/SuperSubtitler-v2/releases/latest" rel="noopener noreferrer">⬇️ Download the latest release</a></strong> · <strong><a  href="https://ko-fi.com/burnersen" rel="noopener noreferrer">☕ Buy me a coffee</a></strong></p>
+<p dir="auto"><em>Free for everyone, at home or at work. Open source under the <a href="#-license">GPLv3</a>.</em></p>
+</div>
+<h2 dir="auto">⚡ Install: one line, nothing else</h2>
+<p dir="auto">Copy the line for your system into a terminal and press Enter. It downloads the newest version from GitHub and puts <strong>SuperSubtitler-v2 into your start menu</strong>, for your user, no admin needed. Then start it from the start menu: your browser opens its page.</p>
+<p dir="auto"><strong>🐧 Linux</strong> (x86_64 and ARM64, also a server used through remote desktop):</p>
+<pre class="notranslate"><code class="notranslate">F=linux-$( [ "$(uname -m)" = aarch64 ] &amp;&amp; echo aarch64 || echo x86_64 ); curl -fL -o /tmp/supersubtitler-v2 "https://github.com/burnersen/SuperSubtitler-v2/releases/latest/download/supersubtitler-v2-$F" &amp;&amp; chmod +x /tmp/supersubtitler-v2 &amp;&amp; /tmp/supersubtitler-v2 install
+</code></pre>
+<p dir="auto"><strong>🪟 Windows</strong> (PowerShell, x64 and ARM64):</p>
+<pre class="notranslate"><code class="notranslate">$f = "$env:TEMP\SuperSubtitler-v2.exe"; $a = if ($env:PROCESSOR_ARCHITECTURE -eq 'ARM64') { '-arm64' } else { '' }; Invoke-WebRequest "https://github.com/burnersen/SuperSubtitler-v2/releases/latest/download/SuperSubtitler-v2$a.exe" -OutFile $f; &amp; $f install
+</code></pre>
+<ul dir="auto">
+<li><strong>Update:</strong> one click on <strong>Update</strong> in the page (from 0.1.4 on), or run the same line again. Your settings stay. A copy of an older version that still runs is ended by itself at the next start, as long as it is not working on videos.</li>
+<li><strong>Remove:</strong> <code class="notranslate">supersubtitler-v2 uninstall</code> (Windows: <code class="notranslate">&amp; "$env:LOCALAPPDATA\Programs\SuperSubtitler-v2\SuperSubtitler-v2.exe" uninstall</code>).</li>
+<li><strong>Without a terminal:</strong> download the file for your computer from the <a  href="https://github.com/burnersen/SuperSubtitler-v2/releases/latest" rel="noopener noreferrer">latest release</a> and start it (Windows: double click). It works right there, installing is optional.</li>
+</ul>
+<p dir="auto">The first start downloads the speech engine, FFmpeg and a speech model once (about 1 GB), from the tested copies in this repository. After that it works without the internet.</p>
+<h2 dir="auto">🎬 Use it</h2>
+<p align="center" dir="auto"><a target="_blank" rel="noopener noreferrer" href="/img/supersubtitler-v2/0e91eae8e7837f79.png"><img src="/img/supersubtitler-v2/0e91eae8e7837f79.png" alt="Adding videos: pick what to use from the video and click what you want to get" width="760" loading="lazy" decoding="async"></a></p>
+<ol dir="auto">
+<li>Start SuperSubtitler-v2. Its page opens in your browser.</li>
+<li>Click <strong>Add videos</strong> and pick videos or whole folders. For one video you click what to use (which audio track, or subtitles that are there) and what you want: subtitle languages (German and English first), MKV, MP4 or only <code class="notranslate">.srt</code>. A line at the bottom says in plain words what you will get. <strong>Start</strong>.</li>
+<li>Done. You get <code class="notranslate">film.en.srt</code> (one per language spoken) and <code class="notranslate">film.subbed.mkv</code> with the subtitles inside, next to the video.</li>
+</ol>
+<blockquote>
+<p dir="auto">💜 <strong>Using SuperSubtitler-v2 and happy with it?</strong> A ⭐ on GitHub is the easiest way to let me know,<br>
+and it does more than you'd think: stars are how small projects like this one qualify for<br>
+free code signing, which makes the Windows warning go away for everyone. Or<br>
+<a  href="https://github.com/burnersen/SuperSubtitler-v2/issues/new" rel="noopener noreferrer">tell me what you use it for</a>, I read every message.<br>
+Thanks for being here!</p>
+</blockquote>
+<hr>
+<h2 dir="auto">✨ What it does, in short</h2>
+<ul dir="auto">
+<li><strong>Every audio track, every language:</strong> finds the spoken language of each track and writes subtitles for the best track of every language.</li>
+<li><strong>Clean subtitles:</strong> a silence filter against made-up lines, a cleaner for the usual leftovers, readable lines timed to the words.</li>
+<li><strong>Subtitles in your language:</strong> translation into some 400 languages, also for subtitles that are already there.</li>
+<li><strong>MKV, MP4 or only <code class="notranslate">.srt</code></strong>, watched folder, recordings and voice memos too, a queue that survives a restart.</li>
+<li><strong>Processor or any graphics card</strong> (Vulkan: NVIDIA, AMD, Intel). Nothing is uploaded, everything runs on your computer.</li>
+</ul>
+<h2 dir="auto">📖 More</h2>
+<p dir="auto"><strong><a  href="https://github.com/burnersen/SuperSubtitler-v2/blob/main/MANUAL.md" rel="noopener noreferrer">Full guide</a>:</strong> everything it does in detail, the page and using it on a server, the command line, speech models, all settings, where its files live and building it yourself.</p>
+<h2 dir="auto">💻 Requirements</h2>
+<p dir="auto">Windows 10 or 11 (x64 or ARM64), or Linux (x86_64 or ARM64) with glibc 2.35 or newer (Ubuntu 22.04, Debian 12 and later). A browser for the page. Nothing else: no Python, no installed FFmpeg.</p>
+<p dir="auto">A graphics card is optional. Any card with a Vulkan driver is used by itself (NVIDIA, AMD, Intel; on Linux the package of your driver usually brings it). Without one, the processor does the work, only slower.</p>
+<p dir="auto"><br>
+<strong>Windows SmartScreen</strong> may warn because the files are not digitally signed yet. Choose "More info", then "Run anyway". Every release is built by GitHub Actions from this repository, never on a private PC, and <code class="notranslate">SHA256SUMS.txt</code> in the release lists the checksum of every file.</p>
+<h2 dir="auto">📜 License</h2>
+<p dir="auto">GPL-3.0-only, see <a  href="https://github.com/burnersen/SuperSubtitler-v2/blob/main/LICENSE" rel="noopener noreferrer">LICENSE</a>. Free to use, at home and at work.</p>
+<p dir="auto">It downloads and uses: <a  href="https://github.com/ggml-org/whisper.cpp" rel="noopener noreferrer">whisper.cpp</a> (MIT), the Whisper models of OpenAI (MIT) in the ggml format, the <a  href="https://github.com/snakers4/silero-vad" rel="noopener noreferrer">Silero VAD</a> model (MIT), for translations <a  href="https://github.com/ggml-org/llama.cpp" rel="noopener noreferrer">llama.cpp</a> (MIT) with Google's <a  href="https://huggingface.co/google/madlad400-3b-mt" rel="noopener noreferrer">MADLAD-400</a> model (Apache 2.0), and <a  href="https://ffmpeg.org" rel="noopener noreferrer">FFmpeg</a> (GPL builds by <a  href="https://www.gyan.dev/ffmpeg/builds/" rel="noopener noreferrer">gyan.dev</a> and <a  href="https://github.com/BtbN/FFmpeg-Builds" rel="noopener noreferrer">BtbN</a>).</p>
+<h2 dir="auto">💬 Feedback</h2>
+<p dir="auto">Found a bug or have an idea? <a  href="https://github.com/burnersen/SuperSubtitler-v2/issues" rel="noopener noreferrer">Open an issue</a>. Please attach the log file (<a  href="https://github.com/burnersen/SuperSubtitler-v2/blob/main/MANUAL.md#-where-its-files-live" rel="noopener noreferrer">where it is</a>) and say what you did and what happened.</p></div>
+</section>
+<section class="rels">
+<h2><span class="p">#</span> Releases</h2>
+<ul><li><a href="https://github.com/burnersen/SuperSubtitler-v2/releases/tag/v0.1.21" rel="noopener noreferrer">v0.1.21</a> <span class="muted">SuperSubtitler-v2 0.1.21</span> <time datetime="2026-12-13T07:10:27Z">13 Dec 2026</time></li><li><a href="https://github.com/burnersen/SuperSubtitler-v2/releases/tag/v0.1.20" rel="noopener noreferrer">v0.1.20</a> <span class="muted">SuperSubtitler-v2 0.1.20</span> <time datetime="2026-12-13T06:34:58Z">13 Dec 2026</time></li><li><a href="https://github.com/burnersen/SuperSubtitler-v2/releases/tag/v0.1.19" rel="noopener noreferrer">v0.1.19</a> <span class="muted">SuperSubtitler-v2 0.1.19</span> <time datetime="2026-12-12T21:58:44Z">12 Dec 2026</time></li><li><a href="https://github.com/burnersen/SuperSubtitler-v2/releases/tag/v0.1.18" rel="noopener noreferrer">v0.1.18</a> <span class="muted">SuperSubtitler-v2 0.1.18</span> <time datetime="2026-12-12T21:52:08Z">12 Dec 2026</time></li><li><a href="https://github.com/burnersen/SuperSubtitler-v2/releases/tag/v0.1.17" rel="noopener noreferrer">v0.1.17</a> <span class="muted">SuperSubtitler-v2 0.1.17</span> <time datetime="2026-12-12T21:48:18Z">12 Dec 2026</time></li><li><a href="https://github.com/burnersen/SuperSubtitler-v2/releases/tag/v0.1.16" rel="noopener noreferrer">v0.1.16</a> <span class="muted">SuperSubtitler-v2 0.1.16</span> <time datetime="2026-12-12T21:23:19Z">12 Dec 2026</time></li></ul>
+</section>
+</div></article>
+<dialog class="lightbox" aria-label="Screenshots">
+<img alt="">
+<p class="cap"></p>
+<button type="button" class="lb-prev" aria-label="Previous">‹</button>
+<button type="button" class="lb-next" aria-label="Next">›</button>
+<button type="button" class="lb-close" aria-label="Close">×</button>
+</dialog>
+</main>
+<footer class="foot"><div class="wrap">
+<p>© 2026 burnersen · <a href="/impressum/">Legal notice</a> · <a href="/datenschutz/">Privacy</a> · <a href="/kontakt.php?lang=en">Contact</a> · <a href="https://ko-fi.com/burnersen" rel="noopener noreferrer">Ko-fi</a></p>
+<p class="muted">All tools are free and come without warranty, use at your own risk. Updated: 22 Dec 2026</p>
+</div></footer>
+</body>
+</html>

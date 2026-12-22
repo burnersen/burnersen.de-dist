@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>schatzkiste · burnersen@tech</title>
+<meta name="description" content="A toolbox for activities, memory training and conversation rounds with seniors, people with dementia, children and families. Free, no ads, no trackers. Open it in the browser, add it to the home screen, and it keeps working offline.">
+<link rel="canonical" href="https://tech.burnersen.de/en/tools/schatzkiste/">
+<link rel="alternate" hreflang="en" href="https://tech.burnersen.de/en/tools/schatzkiste/">
+<link rel="alternate" hreflang="de" href="https://tech.burnersen.de/tools/schatzkiste/">
+<meta name="color-scheme" content="dark light">
+<meta property="og:title" content="schatzkiste">
+<meta property="og:description" content="A toolbox for activities, memory training and conversation rounds with seniors, people with dementia, children and families. Free, no ads, no trackers. Open it in the browser, add it to the home screen, and it keeps working offline.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tech.burnersen.de/en/tools/schatzkiste/">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+<script src="/assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="logo" href="/en/"><span class="u">burnersen</span><span class="at">@</span><span class="h">tech</span><span class="p">:~$</span><span class="cur" aria-hidden="true"></span></a>
+<nav aria-label="Navigation">
+<form class="nsearch" action="/en/" role="search"><input type="search" name="q" placeholder="⌕ Search" aria-label="Search tools" autocomplete="off" spellcheck="false"></form>
+<a href="/en/#tools">./tools</a>
+<a href="https://github.com/burnersen" rel="noopener noreferrer">github</a>
+<a class="lang" href="/tools/schatzkiste/" hreflang="de" lang="de">DE</a>
+</nav>
+</div></header>
+<main id="main">
+
+<article class="project"><div class="wrap">
+<p class="crumb"><a href="/en/#tools">← All tools</a></p>
+<header class="p-head">
+<p class="prompt"><span class="p">$</span> cat ./tools/schatzkiste</p>
+<h1>schatzkiste</h1>
+<p class="lead">A toolbox for activities, memory training and conversation rounds with seniors, people with dementia, children and families. Free, no ads, no trackers. Open it in the browser, add it to the home screen, and it keeps working offline.</p>
+<p class="actions">
+<a class="btn primary" href="https://github.com/burnersen/schatzkiste/releases/tag/1.4.0" rel="noopener noreferrer">⬇ Download latest release</a>
+<a class="btn" href="https://github.com/burnersen/schatzkiste" rel="noopener noreferrer">View on GitHub</a>
+
+</p>
+<p class="starask"><span>Using schatzkiste and happy with it? A ⭐ on GitHub is the easiest way to let me know. Stars are how other people find small projects like this one.</span> <a class="btn star" href="https://github.com/burnersen/schatzkiste" rel="noopener noreferrer">★ Give it a star</a></p>
+</header>
+<dl class="facts"><div><dt>Version</dt><dd><a href="https://github.com/burnersen/schatzkiste/releases/tag/1.4.0" rel="noopener noreferrer">1.4.0</a> <span class="muted">(22 Dec 2026)</span></dd></div><div><dt>Updated</dt><dd>22 Dec 2026</dd></div><div><dt>Runs on</dt><dd><span class="plat">Web-App</span><span class="plat">Server</span></dd></div><div><dt>Downloads</dt><dd>24</dd></div><div><dt>Stars</dt><dd>★ 0</dd></div><div><dt>Language</dt><dd>JavaScript</dd></div><div><dt>License</dt><dd>AGPL-3.0</dd></div><div><dt>Topics</dt><dd><span class="topic">accessibility</span> <span class="topic">agplv3</span> <span class="topic">beschaeftigungen</span> <span class="topic">biography</span> <span class="topic">demenz</span> <span class="topic">familie</span> <span class="topic">gedaechtnis</span> <span class="topic">gespraeche</span> <span class="topic">kinder</span> <span class="topic">offline-first</span> <span class="topic">php</span> <span class="topic">privacy</span> <span class="topic">pwa</span> <span class="topic">self-hosted</span> <span class="topic">senioren</span> <span class="topic">training</span></dd></div></dl>
+
+<section class="readme">
+<h2><span class="p">#</span> Description</h2>
+
+<div class="md">
+
+<p dir="auto"><strong>A toolbox for activities, memory training and conversation rounds</strong> with seniors, people with dementia, children and families. Free, no ads, no trackers. Open it in the browser, add it to the home screen, and it keeps working offline.</p>
+<p dir="auto">At the moment the app and its content are <strong>German only</strong>: 99 exercises and tools, 15,336 entries, 121 conversation themes and a biography section. The code is prepared for further languages: every interface text goes through a translation function, and content lives in one set of text files per language.</p>
+<p dir="auto">To add a language:</p>
+<ol dir="auto">
+<li>Run <code class="notranslate">node tools/check-i18n.js --template</code> and translate the generated file as <code class="notranslate">app/assets/i18n-xx.js</code>.</li>
+<li>Add content as <code class="notranslate">app/content/xx.*.txt</code>. Proverbs and rhymes cannot be translated, so each language needs its own collections. The format is described in the German guide, <a  href="https://github.com/burnersen/schatzkiste/blob/main/ANLEITUNG.md#eigene-inhalte" rel="noopener noreferrer">ANLEITUNG.md</a>.</li>
+</ol>
+<p dir="auto">Self-hosting needs PHP 7.4 or newer, and <code class="notranslate">pdo_sqlite</code> if you want accounts. Upload <code class="notranslate">schatzkiste-install.php</code> from the <a  href="https://github.com/burnersen/schatzkiste/releases/latest" rel="noopener noreferrer">latest release</a> and open it in the browser.</p>
+<p dir="auto">Licence: GNU AGPL v3.</p></div>
+</section>
+<section class="rels">
+<h2><span class="p">#</span> Releases</h2>
+<ul><li><a href="https://github.com/burnersen/schatzkiste/releases/tag/1.4.0" rel="noopener noreferrer">1.4.0</a> <span class="muted">Schatzkiste 1.4.0</span> <time datetime="2026-12-21T23:54:19Z">22 Dec 2026</time></li><li><a href="https://github.com/burnersen/schatzkiste/releases/tag/1.3.0" rel="noopener noreferrer">1.3.0</a> <span class="muted">Schatzkiste 1.3.0</span> <time datetime="2026-11-28T19:34:39Z">28 Nov 2026</time></li><li><a href="https://github.com/burnersen/schatzkiste/releases/tag/1.2.0" rel="noopener noreferrer">1.2.0</a> <span class="muted">Schatzkiste 1.2.0</span> <time datetime="2026-11-28T18:38:23Z">28 Nov 2026</time></li><li><a href="https://github.com/burnersen/schatzkiste/releases/tag/1.1.0" rel="noopener noreferrer">1.1.0</a> <span class="muted">Schatzkiste 1.1.0</span> <time datetime="2026-11-28T18:12:54Z">28 Nov 2026</time></li><li><a href="https://github.com/burnersen/schatzkiste/releases/tag/1.0.0" rel="noopener noreferrer">1.0.0</a> <span class="muted">Schatzkiste 1.0.0</span> <time datetime="2026-11-28T16:37:28Z">28 Nov 2026</time></li></ul>
+</section>
+</div></article>
+<dialog class="lightbox" aria-label="Screenshots">
+<img alt="">
+<p class="cap"></p>
+<button type="button" class="lb-prev" aria-label="Previous">‹</button>
+<button type="button" class="lb-next" aria-label="Next">›</button>
+<button type="button" class="lb-close" aria-label="Close">×</button>
+</dialog>
+</main>
+<footer class="foot"><div class="wrap">
+<p>© 2026 burnersen · <a href="/impressum/">Legal notice</a> · <a href="/datenschutz/">Privacy</a> · <a href="/kontakt.php?lang=en">Contact</a> · <a href="https://ko-fi.com/burnersen" rel="noopener noreferrer">Ko-fi</a></p>
+<p class="muted">All tools are free and come without warranty, use at your own risk. Updated: 22 Dec 2026</p>
+</div></footer>
+</body>
+</html>

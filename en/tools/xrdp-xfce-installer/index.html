@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>xrdp-xfce-installer · burnersen@tech</title>
+<meta name="description" content="Turns a bare Ubuntu VPS into a usable remote desktop: XFCE over XRDP with sessions that survive disconnects, UFW + fail2ban hardening, and an optional second desktop streamed to Moonlight for smooth video">
+<link rel="canonical" href="https://tech.burnersen.de/en/tools/xrdp-xfce-installer/">
+<link rel="alternate" hreflang="en" href="https://tech.burnersen.de/en/tools/xrdp-xfce-installer/">
+<link rel="alternate" hreflang="de" href="https://tech.burnersen.de/tools/xrdp-xfce-installer/">
+<meta name="color-scheme" content="dark light">
+<meta property="og:title" content="xrdp-xfce-installer">
+<meta property="og:description" content="Turns a bare Ubuntu VPS into a usable remote desktop: XFCE over XRDP with sessions that survive disconnects, UFW + fail2ban hardening, and an optional second desktop streamed to Moonlight for smooth video">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tech.burnersen.de/en/tools/xrdp-xfce-installer/">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+<script src="/assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="logo" href="/en/"><span class="u">burnersen</span><span class="at">@</span><span class="h">tech</span><span class="p">:~$</span><span class="cur" aria-hidden="true"></span></a>
+<nav aria-label="Navigation">
+<form class="nsearch" action="/en/" role="search"><input type="search" name="q" placeholder="⌕ Search" aria-label="Search tools" autocomplete="off" spellcheck="false"></form>
+<a href="/en/#tools">./tools</a>
+<a href="https://github.com/burnersen" rel="noopener noreferrer">github</a>
+<a class="lang" href="/tools/xrdp-xfce-installer/" hreflang="de" lang="de">DE</a>
+</nav>
+</div></header>
+<main id="main">
+
+<article class="project"><div class="wrap">
+<p class="crumb"><a href="/en/#tools">← All tools</a></p>
+<header class="p-head">
+<p class="prompt"><span class="p">$</span> cat ./tools/xrdp-xfce-installer</p>
+<h1>xrdp-xfce-installer</h1>
+<p class="lead">Turns a bare Ubuntu VPS into a usable remote desktop: XFCE over XRDP with sessions that survive disconnects, UFW + fail2ban hardening, and an optional second desktop streamed to Moonlight for smooth video</p>
+<p class="actions">
+
+<a class="btn" href="https://github.com/burnersen/xrdp-xfce-installer" rel="noopener noreferrer">View on GitHub</a>
+
+</p>
+<p class="starask"><span>Using xrdp-xfce-installer and happy with it? A ⭐ on GitHub is the easiest way to let me know. Stars are how other people find small projects like this one.</span> <a class="btn star" href="https://github.com/burnersen/xrdp-xfce-installer" rel="noopener noreferrer">★ Give it a star</a></p>
+</header>
+<dl class="facts"><div><dt>Version</dt><dd><span class="muted">no release yet</span></dd></div><div><dt>Updated</dt><dd>19 Dec 2026</dd></div><div><dt>Runs on</dt><dd><span class="plat">Linux</span></dd></div><div><dt>Stars</dt><dd>★ 0</dd></div><div><dt>Language</dt><dd>Shell</dd></div><div><dt>Topics</dt><dd><span class="topic">bash</span> <span class="topic">fail2ban</span> <span class="topic">installer</span> <span class="topic">moonlight</span> <span class="topic">rdp</span> <span class="topic">remote-desktop</span> <span class="topic">sunshine</span> <span class="topic">ubuntu</span> <span class="topic">ufw</span> <span class="topic">vps</span> <span class="topic">xcfe</span> <span class="topic">xrdp</span></dd></div></dl>
+
+<section class="readme">
+<h2><span class="p">#</span> Description</h2>
+
+<div class="md">
+<p dir="auto">Interactive installer for a XFCE remote desktop on Ubuntu, with persistent sessions, a configurable RDP port, firewall hardening and fail2ban.</p>
+<p dir="auto">The script installs a lightweight XFCE desktop, makes it reachable over RDP, creates a non-root sudo user, installs browsers and secures the server. It is written for clean Ubuntu installations, for example on a fresh VPS.</p>
+<p dir="auto">🌐 Website: <a  href="https://tech.burnersen.de/en/tools/xrdp-xfce-installer-en/" rel="noopener noreferrer">tech.burnersen.de/en/tools/xrdp-xfce-installer-en</a> · 🇩🇪 Auf Deutsch: <a  href="https://tech.burnersen.de/tools/xrdp-xfce-installer/" rel="noopener noreferrer">tech.burnersen.de/tools/xrdp-xfce-installer</a></p>
+<p dir="auto">Two optional companion scripts complete the setup: <code class="notranslate">german.sh</code> for a German system, and <code class="notranslate">sunshine.sh</code> for a second desktop that can be streamed with Moonlight. Run them in that order — <code class="notranslate">install.sh</code>, then <code class="notranslate">german.sh</code>, then <code class="notranslate">sunshine.sh</code> — so the streamed desktop comes up with the right language and keyboard from its very first start.</p>
+<hr>
+<blockquote>
+<p dir="auto"><g-emoji class="g-emoji" alias="warning">⚠️</g-emoji> <strong>Before you start:</strong> this is free hobby software without any warranty, and you use it at your own risk. The installer runs as root and changes the firewall, SSH, user accounts and services. Use it on a fresh server and keep another way in, such as your provider's web console. Details in the disclaimer at the end.</p>
+</blockquote>
+<h2 dir="auto">What it does</h2>
+<ul dir="auto">
+<li><strong>XFCE desktop over RDP</strong> on a port of your choice, with <strong>persistent sessions</strong>: reconnect from any device and find everything still running.</li>
+<li><strong>Secured from the start:</strong> UFW firewall before XRDP goes live, RDP optionally limited to one IP, fail2ban for SSH and XRDP, your SSH port is detected and kept open.</li>
+<li><strong>Ready to use:</strong> Chrome or Chromium, Firefox from Mozilla (no Snap), AppImage support, optional JDownloader 2, faster DNS, updates at boot instead of during work.</li>
+<li><strong>Companion scripts:</strong> <code class="notranslate">ssh-port.sh</code> moves SSH off port 22 safely, <code class="notranslate">german.sh</code> makes it a German system, <code class="notranslate">sunshine.sh</code> adds a second desktop for smooth video over Moonlight.</li>
+</ul>
+<p dir="auto">Runs on <strong>Ubuntu 20.04 or newer</strong> (tested on 24.04 and 26.04), amd64 and arm64.</p>
+<h2 dir="auto">Installation</h2>
+<p dir="auto">As root (if needed, run <code class="notranslate">sudo -i</code> first, as a separate step):</p>
+<div class="highlight highlight-source-shell" dir="auto"><pre class="notranslate">curl -fsSLo install.sh https://raw.githubusercontent.com/burnersen/xrdp-xfce-installer/refs/heads/main/install.sh
+bash install.sh</pre></div>
+<p dir="auto">The installer asks all its questions first (user, RDP port, allowed IP, extras, password) and only then changes anything, so <code class="notranslate">Ctrl+C</code> during the questions is safe. On a shaky connection, start <code class="notranslate">tmux</code> first. Afterwards reboot and connect with any RDP client to <code class="notranslate">SERVER_IP:PORT</code>.</p>
+<p dir="auto">Optional, in this order: <code class="notranslate">german.sh</code>, then <code class="notranslate">sunshine.sh</code>. Download and run them the same way.</p>
+<p dir="auto">Everything else, from DNS and firewall details to stuck sessions and the companion scripts, is in the <strong><a  href="https://github.com/burnersen/xrdp-xfce-installer/blob/main/MANUAL.md" rel="noopener noreferrer">full manual</a></strong>.</p>
+<h2 dir="auto">Credits and license</h2>
+<p dir="auto">Based on the <a  href="https://github.com/Alishka1408/xrdp-xfce-installer" rel="noopener noreferrer">xrdp-xfce-installer</a> by Alishka1408. <code class="notranslate">german.sh</code>, <code class="notranslate">ssh-port.sh</code> and <code class="notranslate">sunshine.sh</code> are <a  href="https://github.com/burnersen/xrdp-xfce-installer/blob/main/LICENSES/GPL-3.0-only.txt" rel="noopener noreferrer">GPLv3</a>. <code class="notranslate">install.sh</code> builds on the original script, which was published without a license, so no license is granted for that file until this is clarified. Free hobby software, without warranty and at your own risk.</p></div>
+</section>
+
+</div></article>
+<dialog class="lightbox" aria-label="Screenshots">
+<img alt="">
+<p class="cap"></p>
+<button type="button" class="lb-prev" aria-label="Previous">‹</button>
+<button type="button" class="lb-next" aria-label="Next">›</button>
+<button type="button" class="lb-close" aria-label="Close">×</button>
+</dialog>
+</main>
+<footer class="foot"><div class="wrap">
+<p>© 2026 burnersen · <a href="/impressum/">Legal notice</a> · <a href="/datenschutz/">Privacy</a> · <a href="/kontakt.php?lang=en">Contact</a> · <a href="https://ko-fi.com/burnersen" rel="noopener noreferrer">Ko-fi</a></p>
+<p class="muted">All tools are free and come without warranty, use at your own risk. Updated: 22 Dec 2026</p>
+</div></footer>
+</body>
+</html>

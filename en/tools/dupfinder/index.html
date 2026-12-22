@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DupFinder · burnersen@tech</title>
+<meta name="description" content="Find duplicate videos by what they look like, not just by name or size.">
+<link rel="canonical" href="https://tech.burnersen.de/en/tools/dupfinder/">
+<link rel="alternate" hreflang="en" href="https://tech.burnersen.de/en/tools/dupfinder/">
+<link rel="alternate" hreflang="de" href="https://tech.burnersen.de/tools/dupfinder/">
+<meta name="color-scheme" content="dark light">
+<meta property="og:title" content="DupFinder">
+<meta property="og:description" content="Find duplicate videos by what they look like, not just by name or size.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tech.burnersen.de/en/tools/dupfinder/">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+<script src="/assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="logo" href="/en/"><span class="u">burnersen</span><span class="at">@</span><span class="h">tech</span><span class="p">:~$</span><span class="cur" aria-hidden="true"></span></a>
+<nav aria-label="Navigation">
+<form class="nsearch" action="/en/" role="search"><input type="search" name="q" placeholder="⌕ Search" aria-label="Search tools" autocomplete="off" spellcheck="false"></form>
+<a href="/en/#tools">./tools</a>
+<a href="https://github.com/burnersen" rel="noopener noreferrer">github</a>
+<a class="lang" href="/tools/dupfinder/" hreflang="de" lang="de">DE</a>
+</nav>
+</div></header>
+<main id="main">
+
+<article class="project"><div class="wrap">
+<p class="crumb"><a href="/en/#tools">← All tools</a></p>
+<header class="p-head">
+<p class="prompt"><span class="p">$</span> cat ./tools/dupfinder</p>
+<h1>DupFinder</h1>
+<p class="lead">Find duplicate videos by what they look like, not just by name or size.</p>
+<p class="actions">
+<a class="btn primary" href="https://github.com/burnersen/DupFinder/releases/tag/v1.2.4" rel="noopener noreferrer">⬇ Download latest release</a>
+<a class="btn" href="https://github.com/burnersen/DupFinder" rel="noopener noreferrer">View on GitHub</a>
+
+</p>
+<p class="starask"><span>Using DupFinder and happy with it? A ⭐ on GitHub is the easiest way to let me know. Stars are how other people find small projects like this one.</span> <a class="btn star" href="https://github.com/burnersen/DupFinder" rel="noopener noreferrer">★ Give it a star</a></p>
+</header>
+<dl class="facts"><div><dt>Version</dt><dd><a href="https://github.com/burnersen/DupFinder/releases/tag/v1.2.4" rel="noopener noreferrer">v1.2.4</a> <span class="muted">(11 Dec 2026)</span></dd></div><div><dt>Updated</dt><dd>19 Dec 2026</dd></div><div><dt>Runs on</dt><dd><span class="plat">Windows</span></dd></div><div><dt>Downloads</dt><dd>612</dd></div><div><dt>Stars</dt><dd>★ 0</dd></div><div><dt>Language</dt><dd>Go</dd></div><div><dt>License</dt><dd>GPL-3.0</dd></div><div><dt>Topics</dt><dd><span class="topic">cli</span> <span class="topic">deduplication</span> <span class="topic">duplicate-detection</span> <span class="topic">duplicate-files</span> <span class="topic">duplicate-finder</span> <span class="topic">duplicate-video-finder</span> <span class="topic">ffmpeg</span> <span class="topic">ffprobe</span> <span class="topic">file-management</span> <span class="topic">go</span> <span class="topic">golang</span> <span class="topic">media-tools</span> <span class="topic">perceptual-hash</span> <span class="topic">phash</span> <span class="topic">video</span> <span class="topic">video-comparison</span> <span class="topic">video-deduplication</span> <span class="topic">video-processing</span> <span class="topic">web-ui</span> <span class="topic">windows</span></dd></div></dl>
+
+<section class="readme">
+<h2><span class="p">#</span> Description</h2>
+
+<div class="md"><div align="center" dir="auto">
+
+
+<p dir="auto"><strong>A content-aware duplicate video finder with a local web UI, for Windows. One EXE, nothing to install.</strong></p>
+<p dir="auto"><em>Powered by FFmpeg, which does the frame decoding. DupFinder is the detection, comparison and review layer around it.</em></p>
+
+<p dir="auto"><strong><a  href="https://github.com/burnersen/DupFinder/releases/latest" rel="noopener noreferrer">⬇️ Download the latest release</a></strong> · <strong><a  href="https://tech.burnersen.de/en/tools/dupfinder-en/" rel="noopener noreferrer">🌐 Website</a></strong> · <strong><a  href="https://github.com/burnersen/DupFinder/blob/main/CODE_SIGNING.md" rel="noopener noreferrer">🔏 Code signing policy</a></strong> · <strong><a  href="https://ko-fi.com/burnersen" rel="noopener noreferrer">☕ Buy me a coffee</a></strong></p>
+<p dir="auto"><sub>🇩🇪 Auf Deutsch: <a  href="https://tech.burnersen.de/tools/dupfinder/" rel="noopener noreferrer">tech.burnersen.de/tools/dupfinder</a></sub></p>
+<a target="_blank" rel="noopener noreferrer" href="/img/dupfinder/1c4b453f0a0bf2eb.png"><img src="/img/dupfinder/1c4b453f0a0bf2eb.png" alt="The DupFinder web UI with one duplicate group: the same holiday video as 1080p H.264, 720p HEVC and 480p H.264 side by side, with size, bitrate, resolution and codec compared, the largest file preselected as Keep and the other two as Delete" width="860" loading="lazy" decoding="async"></a>
+</div>
+<blockquote>
+<p dir="auto">💜 <strong>Using DupFinder and happy with it?</strong> A ⭐ on GitHub is the easiest way to let me know,<br>
+and it does more than you'd think: stars are how small projects like this one qualify for<br>
+free code signing, which makes the Windows warning go away for everyone. Or<br>
+<a  href="https://github.com/burnersen/DupFinder/issues/new" rel="noopener noreferrer">tell me what you use it for</a>, I read every message.<br>
+Thanks for being here!</p>
+</blockquote>
+<hr>
+<blockquote>
+<p dir="auto"><g-emoji class="g-emoji" alias="warning">⚠️</g-emoji> <strong>Before you start:</strong> DupFinder is free hobby software without any warranty, and you use it at your own risk. Check each group before you delete, and keep backups of anything irreplaceable. Details in the disclaimer at the end.</p>
+</blockquote>
+<h2 dir="auto">⚡ 30 seconds, no manual</h2>
+<ol dir="auto">
+<li>Download <code class="notranslate">DupFinder.exe</code>, a single file with nothing to install.</li>
+<li>Run it with one or more folders:
+<pre class="notranslate"><code class="notranslate">DupFinder.exe "D:\Movies" "E:\Backup\Clips"
+</code></pre>
+</li>
+<li>Your browser opens automatically. Review the duplicate groups and decide what to keep.</li>
+</ol>
+<p dir="auto">On first run DupFinder fetches FFmpeg automatically: no setup, no PATH fiddling, no dependencies.</p>
+<hr>
+<h2 dir="auto">✨ What DupFinder does</h2>
+<ul dir="auto">
+<li>🧠 <strong>Content-based, not name-based.</strong> It samples a handful of frames per video and compares them with a perceptual hash (pHash). That catches duplicates even across <strong>different containers, resolutions or re-encodes</strong>, not just byte-identical copies (though those are detected too, without decoding).</li>
+<li>🪟 <strong>Local web UI.</strong> Side-by-side comparison of each group: thumbnails, size, bitrate, resolution, codec and duration. The best value per column is highlighted, and the largest file is pre-selected as "keep".</li>
+<li>⌨️ <strong>Fast keyboard review.</strong> Walk through groups and decide in seconds (see the <a  href="https://github.com/burnersen/DupFinder/blob/main/MANUAL.md#keyboard-shortcuts" rel="noopener noreferrer">shortcuts</a>).</li>
+<li>🛡️ <strong>Careful with your files.</strong> "Delete" moves a file to the <strong>Windows recycle bin</strong> (recoverable), not a hard delete. If the recycle bin cannot take a file (bigger than its size limit, on a network drive or USB stick, or the bin is switched off for that drive), DupFinder keeps the file and tells you why, because Windows would otherwise delete it for good without asking. Decisions are remembered between runs and can be undone.</li>
+<li>💾 <strong>Cached.</strong> Results are stored, so a second scan of the same files is near-instant: only new or changed files are re-examined.</li>
+<li>🔒 <strong>Stays on your machine.</strong> The UI is served on this computer only (<code class="notranslate">127.0.0.1</code>), protected by a one-time key; nothing is uploaded anywhere.</li>
+</ul>
+<hr>
+<h2 dir="auto">💻 Requirements</h2>
+<ul dir="auto">
+<li>Windows 10/11 x64</li>
+<li>FFmpeg: downloaded automatically on first run into a <code class="notranslate">bin\</code> folder next to the EXE (or drop your own <code class="notranslate">ffmpeg.exe</code> / <code class="notranslate">ffprobe.exe</code> there)</li>
+<li>An internet connection on first run (for that one-time FFmpeg download)</li>
+</ul>
+<hr>
+<h2 dir="auto">🛡️ Windows SmartScreen / antivirus warnings</h2>
+<p dir="auto">Windows or your antivirus may warn you the first time you run <code class="notranslate">DupFinder.exe</code>. The honest reason: <strong>the EXE is not code-signed yet</strong> (signing certificates cost hundreds of euros per year, and this is a free hobby project). Free code signing through the <a  href="https://signpath.org" rel="noopener noreferrer">SignPath Foundation</a> is planned and already prepared, as soon as DupFinder is known well enough to qualify; see the <a  href="https://github.com/burnersen/DupFinder/blob/main/CODE_SIGNING.md" rel="noopener noreferrer">code signing policy</a>. Until then, unsigned Go binaries are common false-positive targets.</p>
+<p dir="auto">Every release is built by GitHub Actions from this repository (<a  href="https://github.com/burnersen/DupFinder/blob/main/.github/workflows/release.yml" rel="noopener noreferrer">release workflow</a>), never on a private PC.</p>
+<p dir="auto">You don't have to trust it blindly:</p>
+<ul dir="auto">
+<li><strong>Scan it:</strong> upload the EXE to <a  href="https://www.virustotal.com" rel="noopener noreferrer">VirusTotal</a> before running.</li>
+<li><strong>Read it:</strong> the complete source code is in this repository.</li>
+<li><strong>Build it yourself:</strong> see <a  href="https://github.com/burnersen/DupFinder/blob/main/MANUAL.md#-building-from-source" rel="noopener noreferrer">building from source</a>.</li>
+</ul>
+<p dir="auto">If SmartScreen blocks the start: click <strong>"More info" → "Run anyway"</strong>.</p>
+<hr>
+<h2 dir="auto">📖 More</h2>
+<p dir="auto"><strong><a  href="https://github.com/burnersen/DupFinder/blob/main/MANUAL.md" rel="noopener noreferrer">Full guide</a>:</strong> command line and exit codes, keyboard shortcuts, tuning for large libraries, where the files are, and building from source.</p>
+<p dir="auto">Found a bug or have a wish? <a  href="https://github.com/burnersen/DupFinder/issues" rel="noopener noreferrer">Open an issue</a>, feedback is genuinely welcome.</p>
+<h2 dir="auto">☕ Support</h2>
+<p dir="auto">DupFinder is free and made in my spare time. If it helped you, a ⭐ or a <a  href="https://ko-fi.com/burnersen" rel="noopener noreferrer">coffee on Ko-fi</a> is very welcome, but completely optional.</p>
+<h2 dir="auto"><g-emoji class="g-emoji" alias="warning">⚠️</g-emoji> Disclaimer</h2>
+<p dir="auto">DupFinder is free hobby software, provided "as is", without any warranty, at your own risk. Look at a group before you delete, and keep backups of anything irreplaceable. As far as the law allows, the author is not liable for any damages or data loss. See sections 15 and 16 of the <a  href="https://github.com/burnersen/DupFinder/blob/main/LICENSE" rel="noopener noreferrer">license</a>.</p>
+<h2 dir="auto">📜 License</h2>
+<p dir="auto">DupFinder is free software under the <a  href="https://github.com/burnersen/DupFinder/blob/main/LICENSE" rel="noopener noreferrer">GNU General Public License, version 3</a>, that version only (<code class="notranslate">GPL-3.0-only</code>).</p>
+<ul dir="auto">
+<li><strong>Use it:</strong> Anyone may use DupFinder free of charge, at home or at work, and read, change and share its source code.</li>
+<li><strong>The one condition:</strong> Whoever passes on DupFinder or parts of it (unchanged, changed or built into a program of their own) must include the complete source code and pass everything on under the same license. A closed, paid product with DupFinder inside is therefore not possible.</li>
+<li><strong>Free of charge:</strong> DupFinder is and stays free. The official source is <a  href="https://github.com/burnersen/DupFinder" rel="noopener noreferrer">github.com/burnersen/DupFinder</a>: anyone asking money for DupFinder is selling you what you can get here for free.</li>
+</ul>
+<p dir="auto">Versions up to and including 1.0.1 were released under the PolyForm Noncommercial License 1.0.0; every later version is under the GPLv3.</p>
+<h3 dir="auto">Code signing and privacy</h3>
+<p dir="auto">What is signed, who approves it and what DupFinder sends over the network (only the FFmpeg download): <a  href="https://github.com/burnersen/DupFinder/blob/main/CODE_SIGNING.md" rel="noopener noreferrer">code signing policy</a>. To uninstall, delete the folder; nothing is written to the registry.</p>
+<h3 dir="auto">FFmpeg</h3>
+<p dir="auto">DupFinder does <strong>not</strong> bundle FFmpeg. On first run it downloads one fixed build of the FFmpeg release 9.0.2 onto your machine (the "full" build of <a  href="https://www.gyan.dev/ffmpeg/builds/" rel="noopener noreferrer">gyan.dev</a>, about 250 MB, pinned by size and SHA-256 in <a  href="https://github.com/burnersen/DupFinder/blob/main/runtime.json" rel="noopener noreferrer"><code class="notranslate">runtime.json</code></a>, mirrored in the release <a  href="https://github.com/burnersen/DupFinder/releases/tag/runtime-v1" rel="noopener noreferrer"><code class="notranslate">runtime-v1</code></a>), or you provide your own copy. FFmpeg is a separate work by the <a  href="https://ffmpeg.org" rel="noopener noreferrer">FFmpeg project</a> under its own license; DupFinder invokes it as an external program.</p></div>
+</section>
+<section class="rels">
+<h2><span class="p">#</span> Releases</h2>
+<ul><li><a href="https://github.com/burnersen/DupFinder/releases/tag/v1.2.4" rel="noopener noreferrer">v1.2.4</a> <span class="muted">DupFinder 1.2.4</span> <time datetime="2026-12-11T21:20:19Z">11 Dec 2026</time></li><li><a href="https://github.com/burnersen/DupFinder/releases/tag/v1.2.3" rel="noopener noreferrer">v1.2.3</a> <span class="muted">DupFinder 1.2.3</span> <time datetime="2026-11-22T10:51:50Z">22 Nov 2026</time></li><li><a href="https://github.com/burnersen/DupFinder/releases/tag/v1.2.2" rel="noopener noreferrer">v1.2.2</a> <span class="muted">DupFinder 1.2.2</span> <time datetime="2026-11-08T11:30:21Z">8 Nov 2026</time></li><li><a href="https://github.com/burnersen/DupFinder/releases/tag/v1.2.1" rel="noopener noreferrer">v1.2.1</a> <span class="muted">DupFinder 1.2.1</span> <time datetime="2026-11-08T07:55:50Z">8 Nov 2026</time></li><li><a href="https://github.com/burnersen/DupFinder/releases/tag/v1.2.0" rel="noopener noreferrer">v1.2.0</a> <span class="muted">DupFinder 1.2.0</span> <time datetime="2026-11-07T11:55:28Z">7 Nov 2026</time></li><li><a href="https://github.com/burnersen/DupFinder/releases/tag/runtime-v1" rel="noopener noreferrer">runtime-v1</a> <span class="muted">Runtime files (FFmpeg)</span> <time datetime="2026-11-07T11:52:32Z">7 Nov 2026</time> <span class="topic">pre-release</span></li></ul>
+</section>
+</div></article>
+<dialog class="lightbox" aria-label="Screenshots">
+<img alt="">
+<p class="cap"></p>
+<button type="button" class="lb-prev" aria-label="Previous">‹</button>
+<button type="button" class="lb-next" aria-label="Next">›</button>
+<button type="button" class="lb-close" aria-label="Close">×</button>
+</dialog>
+</main>
+<footer class="foot"><div class="wrap">
+<p>© 2026 burnersen · <a href="/impressum/">Legal notice</a> · <a href="/datenschutz/">Privacy</a> · <a href="/kontakt.php?lang=en">Contact</a> · <a href="https://ko-fi.com/burnersen" rel="noopener noreferrer">Ko-fi</a></p>
+<p class="muted">All tools are free and come without warranty, use at your own risk. Updated: 22 Dec 2026</p>
+</div></footer>
+</body>
+</html>

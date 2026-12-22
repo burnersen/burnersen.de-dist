@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>calendar · burnersen@tech</title>
+<meta name="description" content="Ein selbst gehosteter Kalender für Browser und Handy, installierbar als App (PWA). Er speichert deine Termine nicht selbst, sondern liest und schreibt sie direkt bei deinem Anbieter: iCloud, Google oder jeder CalDAV-Server (Nextcloud, mailbox.org, Posteo, …">
+<link rel="canonical" href="https://tech.burnersen.de/tools/calendar/">
+<link rel="alternate" hreflang="de" href="https://tech.burnersen.de/tools/calendar/">
+<link rel="alternate" hreflang="en" href="https://tech.burnersen.de/en/tools/calendar/">
+<meta name="color-scheme" content="dark light">
+<meta property="og:title" content="calendar">
+<meta property="og:description" content="Ein selbst gehosteter Kalender für Browser und Handy, installierbar als App (PWA). Er speichert deine Termine nicht selbst, sondern liest und schreibt sie direkt bei deinem Anbieter: iCloud, Google oder jeder CalDAV-Server (Nextcloud, mailbox.org, Posteo, …">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tech.burnersen.de/tools/calendar/">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+<script src="/assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="top"><div class="wrap">
+<a class="logo" href="/"><span class="u">burnersen</span><span class="at">@</span><span class="h">tech</span><span class="p">:~$</span><span class="cur" aria-hidden="true"></span></a>
+<nav aria-label="Navigation">
+<form class="nsearch" action="/" role="search"><input type="search" name="q" placeholder="⌕ Suchen" aria-label="Tools durchsuchen" autocomplete="off" spellcheck="false"></form>
+<a href="/#tools">./tools</a>
+<a href="https://github.com/burnersen" rel="noopener noreferrer">github</a>
+<a class="lang" href="/en/tools/calendar/" hreflang="en" lang="en">EN</a>
+</nav>
+</div></header>
+<main id="main">
+
+<article class="project"><div class="wrap">
+<p class="crumb"><a href="/#tools">← Alle Tools</a></p>
+<header class="p-head">
+<p class="prompt"><span class="p">$</span> cat ./tools/calendar</p>
+<h1>calendar</h1>
+<p class="lead">Ein selbst gehosteter Kalender für Browser und Handy, installierbar als App (PWA). Er speichert deine Termine nicht selbst, sondern liest und schreibt sie direkt bei deinem Anbieter: iCloud, Google oder jeder CalDAV-Server (Nextcloud, mailbox.org, Posteo, …</p>
+<p class="actions">
+<a class="btn primary" href="https://github.com/burnersen/calendar/releases/tag/v1.1.22" rel="noopener noreferrer">⬇ Neueste Version herunterladen</a>
+<a class="btn" href="https://github.com/burnersen/calendar" rel="noopener noreferrer">Auf GitHub ansehen</a>
+
+</p>
+<p class="starask"><span>Gefällt dir calendar? Ein ⭐ auf GitHub ist die einfachste Art, mir das zu sagen. Sterne sind der Weg, über den andere kleine Projekte wie dieses finden.</span> <a class="btn star" href="https://github.com/burnersen/calendar" rel="noopener noreferrer">★ Stern geben</a></p>
+</header>
+<dl class="facts"><div><dt>Version</dt><dd><a href="https://github.com/burnersen/calendar/releases/tag/v1.1.22" rel="noopener noreferrer">v1.1.22</a> <span class="muted">(17.12.2026)</span></dd></div><div><dt>Aktualisiert</dt><dd>19.12.2026</dd></div><div><dt>Downloads</dt><dd>160</dd></div><div><dt>Sterne</dt><dd>★ 0</dd></div><div><dt>Sprache</dt><dd>PHP</dd></div><div><dt>Lizenz</dt><dd>AGPL-3.0</dd></div></dl>
+<section class="shots" aria-label="Screenshots">
+<h2><span class="p">#</span> Screenshots</h2>
+<ul class="gallery">
+<li><a class="shot" href="/img/calendar/02d819b29bfe85d9.png" data-caption="month"><img src="/img/calendar/02d819b29bfe85d9.png" alt="month" loading="lazy" decoding="async"></a></li>
+<li><a class="shot" href="/img/calendar/0f86e2f1d521e861.png" data-caption="phone"><img src="/img/calendar/0f86e2f1d521e861.png" alt="phone" loading="lazy" decoding="async"></a></li>
+<li><a class="shot" href="/img/calendar/d8b72d85609e5c06.png" data-caption="week"><img src="/img/calendar/d8b72d85609e5c06.png" alt="week" loading="lazy" decoding="async"></a></li>
+</ul>
+</section>
+<section class="readme">
+<h2><span class="p">#</span> Beschreibung</h2>
+
+<div class="md">
+<p dir="auto">Ein selbst gehosteter Kalender für Browser und Handy, installierbar als App (PWA).<br>
+Er speichert deine Termine nicht selbst, sondern liest und schreibt sie direkt<br>
+bei deinem Anbieter: <strong>iCloud</strong>, <strong>Google</strong> oder jeder <strong>CalDAV</strong>-Server<br>
+(Nextcloud, mailbox.org, Posteo, Fastmail, Synology, Radicale, Baïkal, …).<br>
+Alles, was du auf dem Handy schon nutzt, läuft weiter, und die App ergänzt, was<br>
+diesen Kalendern fehlt:</p>
+<ul dir="auto">
+<li>Tag, Woche, Monat, Jahr und Agenda, Umblättern, Ziehen und Ablegen, dunkles<br>
+Design und auf dem Handy ein Monatsraster oben mit scrollbarer Agenda darunter</li>
+<li>Serientermine mit „nur diesen", „diesen und folgende" und „alle", Zeitzonen<br>
+und Sommerzeit korrekt, Konfliktlösung, wenn ein Termin zwischendurch woanders<br>
+geändert wurde</li>
+<li>Feiertage aller 16 Bundesländer, Brückentag-Tipps, Schulferien<br>
+(OpenHolidays API) und ein Urlaubsplaner, der Urlaubstage je Bundesland zählt</li>
+<li>Geburtstage aus dem Adressbuch (CardDAV)</li>
+<li>funktioniert offline: verschlüsselte lokale Kopie und eine Warteschlange für<br>
+Änderungen, die verschickt werden, sobald du wieder online bist</li>
+<li>mehrere Konten pro Nutzer, mehrere Nutzer pro Installation</li>
+<li>Deutsch und Englisch, vorbereitet für weitere Sprachen</li>
+</ul>
+<p dir="auto"><strong>English:</strong> <a  href="https://github.com/burnersen/calendar/blob/main/README.md" rel="noopener noreferrer">README.md</a></p>
+<p align="center" dir="auto"><a target="_blank" rel="noopener noreferrer" href="/img/calendar/02d819b29bfe85d9.png"><img src="/img/calendar/02d819b29bfe85d9.png" alt="Monatsansicht mit Feiertagen" width="720" loading="lazy" decoding="async"></a></p>
+<p align="center" dir="auto"><a target="_blank" rel="noopener noreferrer" href="/img/calendar/d8b72d85609e5c06.png"><img src="/img/calendar/d8b72d85609e5c06.png" alt="Wochenansicht" width="470" loading="lazy" decoding="async"></a> <a target="_blank" rel="noopener noreferrer" href="/img/calendar/0f86e2f1d521e861.png"><img src="/img/calendar/0f86e2f1d521e861.png" alt="Auf dem Handy: Monatsraster mit Agenda" width="200" loading="lazy" decoding="async"></a></p>
+<h2 dir="auto">Datenschutz in Kürze</h2>
+<p dir="auto">Zugangsdaten, Einstellungen und zwischengespeicherte Termine jedes Nutzers sind mit einem Schlüssel verschlüsselt, den es nur gibt, solange er angemeldet ist. <strong>Der Administrator kann keine Kalenderdaten der Nutzer lesen.</strong> Details: <a  href="https://github.com/burnersen/calendar/blob/main/ANLEITUNG.md#datenschutz-und-sicherheit" rel="noopener noreferrer">Anleitung</a> und <a  href="https://github.com/burnersen/calendar/blob/main/SECURITY.md" rel="noopener noreferrer">SECURITY.md</a>.</p>
+<h2 dir="auto">Voraussetzungen</h2>
+<ul dir="auto">
+<li>PHP <strong>8.2</strong> oder neuer mit <code class="notranslate">curl</code>, <code class="notranslate">dom</code>, <code class="notranslate">json</code>, <code class="notranslate">mbstring</code>, <code class="notranslate">openssl</code>,<br>
+<code class="notranslate">sodium</code> und <code class="notranslate">pdo_sqlite</code> oder <code class="notranslate">pdo_mysql</code>; empfohlen <code class="notranslate">zip</code> (Installer und<br>
+Updates in der App) und <code class="notranslate">intl</code></li>
+<li>HTTPS (nötig für sichere Cookies, die PWA und den Offline-Speicher)</li>
+<li>Apache mit <code class="notranslate">mod_rewrite</code> (jedes Webhosting) oder ein anderer Webserver, der<br>
+alle unbekannten Pfade an <code class="notranslate">public/index.php</code> gibt</li>
+<li>SQLite (Standard, nichts einzurichten) oder MySQL/MariaDB</li>
+<li>Kein SSH, kein Node, kein Build-Schritt</li>
+</ul>
+<h2 dir="auto">Installation</h2>
+<h3 dir="auto">Weg A: Installer in einer Datei (empfohlen für Webhosting)</h3>
+<ol dir="auto">
+<li><code class="notranslate">calendar-installer.php</code> aus dem <a  href="https://github.com/burnersen/calendar/releases/latest" rel="noopener noreferrer">neuesten Release</a> herunterladen.</li>
+<li>Per FTP in den Ordner hochladen, auf den deine (Sub-)Domain zeigt.</li>
+<li><code class="notranslate">https://deine-domain/calendar-installer.php</code> aufrufen. Der Installer legt<br>
+daneben die Datei <code class="notranslate">calendar-installer-token.php</code> an. Öffne sie per FTP und<br>
+kopiere den Einmal-Code aus der zweiten Zeile. So kann niemand sonst eine<br>
+frische Installation übernehmen.</li>
+<li>Code eingeben. Der Installer enthält das ganze Programm (kein Download<br>
+nötig), prüft die SHA-256-Prüfsumme, legt das Programm <strong>eine Ebene über dem Web-Ordner</strong> ab<br>
+(<code class="notranslate">calendar-app/</code>, oder einen gesperrten Ordner im Web-Ordner, wenn der<br>
+Hoster das nicht erlaubt) und die öffentlichen Dateien in den Web-Ordner.</li>
+<li>Die Einrichtung geht von selbst weiter: Server-Prüfung, Datenbank, dein<br>
+Admin-Konto. Den angezeigten Wiederherstellungscode aufschreiben!</li>
+</ol>
+<p dir="auto">Der Web-Ordner sollte vorher leer sein, Reste früherer Versuche werden<br>
+überschrieben.</p>
+<h3 dir="auto">netcup Webhosting</h3>
+<ol dir="auto">
+<li>Im Webhosting Control Panel (WCP) unter PHP-Einstellungen PHP 8.2 oder neuer<br>
+wählen.</li>
+<li>Unter SSL/TLS-Zertifikate ein Let's-Encrypt-Zertifikat für die Domain<br>
+anlegen und HTTPS erzwingen.</li>
+<li>Für eine Subdomain wie <code class="notranslate">kalender.example.de</code> unter Domains einen eigenen<br>
+Ordner als Dokumentenstamm angeben, zum Beispiel <code class="notranslate">/kalender/web</code>. Dann landet<br>
+das Programm in <code class="notranslate">/kalender/calendar-app</code> außerhalb des Web-Ordners.</li>
+<li>Weiter mit Weg A.</li>
+</ol>
+<h3 dir="auto">Weg B: Release-ZIP</h3>
+<ol dir="auto">
+<li><code class="notranslate">calendar-vX.Y.Z.zip</code> entpacken, darin liegt ein Ordner <code class="notranslate">calendar/</code>.</li>
+<li>So hochladen, dass nur <code class="notranslate">calendar/public/</code> aus dem Web erreichbar ist: Den<br>
+Dokumentenstamm der (Sub-)Domain auf <code class="notranslate">…/calendar/public</code> stellen.</li>
+<li><code class="notranslate">https://deine-domain/install.php</code> aufrufen und den Schritten folgen. Der<br>
+Einmal-Code steht in <code class="notranslate">data/install-token.txt</code>.</li>
+</ol>
+<h3 dir="auto">Weg C: aus Git (Entwicklung)</h3>
+<div class="highlight highlight-source-shell" dir="auto"><pre class="notranslate">git clone https://github.com/burnersen/calendar.git
+<span class="pl-c1">cd</span> calendar
+composer install
+php -S 127.0.0.1:8080 -t public tools/dev-router.php</pre></div>
+<p dir="auto">Dann <code class="notranslate">http://localhost:8080/install.php</code> öffnen. Auf <code class="notranslate">localhost</code> reicht für die<br>
+Entwicklung einfaches HTTP.</p>
+<h2 dir="auto">Kalender verbinden</h2>
+<markdown-accessiblity-table><table role="table">
+<thead>
+<tr>
+<th>Anbieter</th>
+<th>So geht's</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>iCloud</td>
+<td>Apple-ID-E-Mail und ein <strong>app-spezifisches Passwort</strong> (appleid.apple.com, Anmeldung und Sicherheit, App-spezifische Passwörter). Kalender und Geburtstage aus den Kontakten.</td>
+</tr>
+<tr>
+<td>Google</td>
+<td>Mit Google anmelden. Der Administrator richtet einmal einen OAuth-Client ein, siehe unten.</td>
+</tr>
+<tr>
+<td>Nextcloud</td>
+<td>Serveradresse, Benutzername, ein App-Passwort (Einstellungen, Sicherheit).</td>
+</tr>
+<tr>
+<td>mailbox.org, Posteo, Fastmail</td>
+<td>Benutzername (E-Mail) und Passwort oder App-Passwort, die Adressen sind eingebaut.</td>
+</tr>
+<tr>
+<td>Synology, Radicale, Baïkal</td>
+<td>Serveradresse, Benutzername, Passwort.</td>
+</tr>
+<tr>
+<td>Jeder andere CalDAV-Server</td>
+<td>Meist reicht die Serveradresse, die App findet die Kalender selbst (Well-Known-Adressen, DNS-SRV-Einträge).</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto">Weitere Vorlagen kannst du in <code class="notranslate">config/provider-templates.php</code> ergänzen (gleiches<br>
+Format wie <code class="notranslate">src/Providers/templates.php</code>).</p>
+<h3 dir="auto">Google: OAuth-Client einrichten (einmal, durch den Administrator)</h3>
+<ol dir="auto">
+<li><a  href="https://console.cloud.google.com/" rel="noopener noreferrer">Google Cloud Console</a>, Projekt anlegen.</li>
+<li>APIs und Dienste, Bibliothek: <strong>CalDAV API</strong>, <strong>Google Calendar API</strong> und<br>
+<strong>Google Contacts CardDAV API</strong> aktivieren.</li>
+<li>OAuth-Zustimmungsbildschirm: Nutzertyp „Extern", App-Name und deine E-Mail<br>
+eintragen. Bereiche: <code class="notranslate">.../auth/calendar</code> und <code class="notranslate">.../auth/carddav</code>. Solange die<br>
+App im Status „Test" ist, jedes Google-Konto, das sie nutzen soll, als<br>
+Testnutzer eintragen (oder die App veröffentlichen).</li>
+<li>Anmeldedaten, Anmeldedaten erstellen, OAuth-Client-ID, Typ<br>
+<strong>Webanwendung</strong>. Autorisierte Weiterleitungs-URI:<br>
+<code class="notranslate">https://deine-domain/oauth/google/callback</code> (die genaue Adresse steht im<br>
+Admin-Bereich).</li>
+<li>Client-ID und Clientschlüssel in der App eintragen: Verwaltung,<br>
+Einstellungen. Der Schlüssel wird verschlüsselt gespeichert.</li>
+</ol>
+<h2 dir="auto">Mehr</h2>
+<p dir="auto"><strong><a  href="https://github.com/burnersen/calendar/blob/main/ANLEITUNG.md" rel="noopener noreferrer">Ausführliche Anleitung</a>:</strong> Datenschutz und Sicherheit im Detail, Updates, Cron, Konfiguration, Offline und iPhone, die Test-Checkliste vor einem Release und Entwicklung.</p>
+<h2 dir="auto">Haftungsausschluss</h2>
+<p dir="auto">Calendar ist kostenlose Hobby-Software ohne jede Gewähr, Nutzung auf eigene Gefahr. Deine Termine bleiben bei deinem Anbieter; soweit gesetzlich zulässig, haftet der Autor nicht für Schäden oder Datenverlust. Siehe <a  href="https://github.com/burnersen/calendar/blob/main/LICENSE" rel="noopener noreferrer">Lizenz</a>.</p>
+<h2 dir="auto">Lizenz</h2>
+<p dir="auto"><a  href="https://github.com/burnersen/calendar/blob/main/LICENSE" rel="noopener noreferrer">GNU Affero General Public License v3.0</a>. Wer eine geänderte Fassung<br>
+für andere übers Netz betreibt, muss ihnen den Quellcode anbieten.</p></div>
+</section>
+<section class="rels">
+<h2><span class="p">#</span> Versionen</h2>
+<ul><li><a href="https://github.com/burnersen/calendar/releases/tag/v1.1.22" rel="noopener noreferrer">v1.1.22</a> <span class="muted">Calendar v1.1.22</span> <time datetime="2026-12-17T04:05:59Z">17.12.2026</time></li><li><a href="https://github.com/burnersen/calendar/releases/tag/v1.1.21" rel="noopener noreferrer">v1.1.21</a> <span class="muted">Calendar v1.1.21</span> <time datetime="2026-12-16T22:44:35Z">16.12.2026</time></li><li><a href="https://github.com/burnersen/calendar/releases/tag/v1.1.20" rel="noopener noreferrer">v1.1.20</a> <span class="muted">Calendar v1.1.20</span> <time datetime="2026-12-16T22:16:14Z">16.12.2026</time></li><li><a href="https://github.com/burnersen/calendar/releases/tag/v1.1.19" rel="noopener noreferrer">v1.1.19</a> <span class="muted">Calendar v1.1.19</span> <time datetime="2026-12-16T22:07:09Z">16.12.2026</time></li><li><a href="https://github.com/burnersen/calendar/releases/tag/v1.1.18" rel="noopener noreferrer">v1.1.18</a> <span class="muted">Calendar v1.1.18</span> <time datetime="2026-12-13T20:34:22Z">13.12.2026</time></li><li><a href="https://github.com/burnersen/calendar/releases/tag/v1.1.17" rel="noopener noreferrer">v1.1.17</a> <span class="muted">Calendar v1.1.17</span> <time datetime="2026-12-13T20:28:19Z">13.12.2026</time></li></ul>
+</section>
+</div></article>
+<dialog class="lightbox" aria-label="Screenshots">
+<img alt="">
+<p class="cap"></p>
+<button type="button" class="lb-prev" aria-label="Zurück">‹</button>
+<button type="button" class="lb-next" aria-label="Weiter">›</button>
+<button type="button" class="lb-close" aria-label="Schließen">×</button>
+</dialog>
+</main>
+<footer class="foot"><div class="wrap">
+<p>© 2026 burnersen · <a href="/impressum/">Impressum</a> · <a href="/datenschutz/">Datenschutz</a> · <a href="/kontakt.php">Kontakt</a> · <a href="https://ko-fi.com/burnersen" rel="noopener noreferrer">Ko-fi</a></p>
+<p class="muted">Alle Tools sind kostenlos und ohne Gewähr, Nutzung auf eigene Gefahr. Stand: 22.12.2026</p>
+</div></footer>
+</body>
+</html>

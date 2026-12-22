@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ShrinkURL · burnersen@tech</title>
+<meta name="description" content="Datenschutzfreundlicher, selbstgehosteter URL-Shortener &amp; E2E-verschlüsselter Datei-/Notizversand in reinem PHP &amp; SQLite. Kein Tracking, läuft auf jedem Webspace.">
+<link rel="canonical" href="https://tech.burnersen.de/tools/shrinkurl/">
+<link rel="alternate" hreflang="de" href="https://tech.burnersen.de/tools/shrinkurl/">
+<link rel="alternate" hreflang="en" href="https://tech.burnersen.de/en/tools/shrinkurl/">
+<meta name="color-scheme" content="dark light">
+<meta property="og:title" content="ShrinkURL">
+<meta property="og:description" content="Datenschutzfreundlicher, selbstgehosteter URL-Shortener &amp; E2E-verschlüsselter Datei-/Notizversand in reinem PHP &amp; SQLite. Kein Tracking, läuft auf jedem Webspace.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tech.burnersen.de/tools/shrinkurl/">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+<script src="/assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="top"><div class="wrap">
+<a class="logo" href="/"><span class="u">burnersen</span><span class="at">@</span><span class="h">tech</span><span class="p">:~$</span><span class="cur" aria-hidden="true"></span></a>
+<nav aria-label="Navigation">
+<form class="nsearch" action="/" role="search"><input type="search" name="q" placeholder="⌕ Suchen" aria-label="Tools durchsuchen" autocomplete="off" spellcheck="false"></form>
+<a href="/#tools">./tools</a>
+<a href="https://github.com/burnersen" rel="noopener noreferrer">github</a>
+<a class="lang" href="/en/tools/shrinkurl/" hreflang="en" lang="en">EN</a>
+</nav>
+</div></header>
+<main id="main">
+
+<article class="project"><div class="wrap">
+<p class="crumb"><a href="/#tools">← Alle Tools</a></p>
+<header class="p-head">
+<p class="prompt"><span class="p">$</span> cat ./tools/shrinkurl</p>
+<h1>ShrinkURL</h1>
+<p class="lead">Datenschutzfreundlicher, selbstgehosteter URL-Shortener &amp; E2E-verschlüsselter Datei-/Notizversand in reinem PHP &amp; SQLite. Kein Tracking, läuft auf jedem Webspace.</p>
+<p class="actions">
+<a class="btn primary" href="https://github.com/burnersen/ShrinkURL/releases/tag/ShrinkURL-3.0.0" rel="noopener noreferrer">⬇ Neueste Version herunterladen</a>
+<a class="btn" href="https://github.com/burnersen/ShrinkURL" rel="noopener noreferrer">Auf GitHub ansehen</a>
+
+</p>
+<p class="starask"><span>Gefällt dir ShrinkURL? Ein ⭐ auf GitHub ist die einfachste Art, mir das zu sagen. Sterne sind der Weg, über den andere kleine Projekte wie dieses finden.</span> <a class="btn star" href="https://github.com/burnersen/ShrinkURL" rel="noopener noreferrer">★ Stern geben</a></p>
+</header>
+<dl class="facts"><div><dt>Version</dt><dd><a href="https://github.com/burnersen/ShrinkURL/releases/tag/ShrinkURL-3.0.0" rel="noopener noreferrer">ShrinkURL-3.0.0</a> <span class="muted">(14.11.2026)</span></dd></div><div><dt>Aktualisiert</dt><dd>19.12.2026</dd></div><div><dt>Läuft auf</dt><dd><span class="plat">Server</span></dd></div><div><dt>Downloads</dt><dd>7</dd></div><div><dt>Sterne</dt><dd>★ 0</dd></div><div><dt>Sprache</dt><dd>PHP</dd></div><div><dt>Lizenz</dt><dd>AGPL-3.0</dd></div><div><dt>Themen</dt><dd><span class="topic">e2ee</span> <span class="topic">encrypted-file-sharing</span> <span class="topic">end-to-end-encryption</span> <span class="topic">file-sharing</span> <span class="topic">gdpr</span> <span class="topic">link-shortener</span> <span class="topic">no-dependencies</span> <span class="topic">pastebin</span> <span class="topic">php</span> <span class="topic">privacy</span> <span class="topic">privacy-focused</span> <span class="topic">self-hosted</span> <span class="topic">selfhosted</span> <span class="topic">shared-hosting</span> <span class="topic">single-file</span> <span class="topic">sqlite</span> <span class="topic">url-shortener</span></dd></div></dl>
+
+<section class="readme">
+<h2><span class="p">#</span> Beschreibung</h2>
+
+<div class="md">
+<p dir="auto">Ein Link-Kürzer zum Selbsthosten in <strong>reinem PHP</strong>, installiert mit einer einzigen Datei. Keine Abhängigkeiten, kein Build-Schritt, kein MySQL, keine Abrufe bei fremden Servern. Läuft auf einfachem Webspace, zum Beispiel einem Netcup Webhosting.</p>
+<p dir="auto">Kurzlinks funktionieren für jeden, ganz ohne Anmeldung. Anlegen und verwalten kann sie nur, wer ein Konto hat.</p>
+<p dir="auto">Dazu <strong>Dateien und Notizen zum Abholen</strong>: im Browser verschlüsselt, nach dem Abholen oder nach einer Frist vom Server gelöscht.</p>
+<p dir="auto"><code class="notranslate">shrinkurl-install.php</code> hochladen, im Browser öffnen, erstes Konto anlegen. Das ist die ganze Installation.</p>
+<p dir="auto"><strong>English version: <a  href="https://github.com/burnersen/ShrinkURL/blob/main/README.en.md" rel="noopener noreferrer">README.en.md</a></strong></p>
+<p dir="auto"><strong><a  href="https://tech.burnersen.de/tools/shrinkurl/" rel="noopener noreferrer">🌐 Webseite</a></strong> · <sub>🇬🇧 In English: <a  href="https://tech.burnersen.de/en/tools/shrinkurl-en/" rel="noopener noreferrer">tech.burnersen.de/en/tools/shrinkurl-en</a></sub></p>
+
+<p dir="auto"><strong><a  href="https://github.com/burnersen/ShrinkURL/releases/latest" rel="noopener noreferrer">⬇️ Neuestes Release herunterladen</a></strong> · <strong><a  href="https://ko-fi.com/burnersen" rel="noopener noreferrer">☕ Spendier mir einen Kaffee</a></strong></p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer" href="/img/shrinkurl/d41d5a3683ebcc88.png"><img src="/img/shrinkurl/d41d5a3683ebcc88.png" alt="ShrinkURL mit Beispieleinträgen" loading="lazy" decoding="async"></a></p>
+<p dir="auto"><em>Beispieldaten, erfunden für den Screenshot.</em></p>
+<blockquote>
+<p dir="auto">💜 <strong>Gefällt dir ShrinkURL?</strong> Ein ⭐ auf GitHub ist die einfachste Art, mir das zu sagen, und es bringt mehr, als man denkt: Sterne sind der sichtbare Beweis, dass ein Projekt gute Arbeit leistet, und genau darüber finden andere kleine Projekte wie dieses überhaupt erst Leute. Oder <a  href="https://github.com/burnersen/ShrinkURL/issues/new" rel="noopener noreferrer">erzähl mir, wofür du es nutzt</a>, ich lese jede Nachricht. Danke, dass du da bist!</p>
+</blockquote>
+<h2 dir="auto">Datenschutz in Kürze</h2>
+<p dir="auto">Beim Aufruf eines Kurzlinks wird nur ein Zähler pro Link und Tag erhöht: keine IP-Adressen, keine Cookies für Besucher, nichts wird von außen nachgeladen. Dateien und Notizen werden im Browser verschlüsselt, der Schlüssel erreicht den Server nie. Alles im Detail: <a  href="https://github.com/burnersen/ShrinkURL/blob/main/ANLEITUNG.md#datenschutz" rel="noopener noreferrer">Anleitung</a>.</p>
+<h2 dir="auto">Funktionen</h2>
+<ul dir="auto">
+<li>Links kürzen, mit zufälligem Kurzcode oder eigenem Wunschnamen (<code class="notranslate">kurz.example.org/urlaub</code>)</li>
+<li>Ablaufdatum, begrenzte Zahl an Aufrufen (auch „nur einmal“) und Passwortschutz pro Link</li>
+<li>Links mit Passwort oder Limit zeigen erst eine Zwischenseite. So verbraucht die Link-Vorschau eines Messengers keinen Aufruf.</li>
+<li>Vorschau: ein <code class="notranslate">+</code> hinter dem Kurzlink zeigt das Ziel, ohne weiterzuleiten und ohne zu zählen</li>
+<li>Tracking-Anhängsel (<code class="notranslate">utm_…</code>, <code class="notranslate">fbclid</code>, <code class="notranslate">gclid</code> und ähnliche) werden beim Kürzen auf Wunsch entfernt</li>
+<li>QR-Code zu jedem Link, im Browser berechnet, als SVG oder PNG zum Herunterladen</li>
+<li>Statistik pro Link: Aufrufe pro Tag für 30 Tage, 90 Tage oder ein Jahr</li>
+<li><strong>Dateien senden:</strong> eine oder mehrere Dateien auf einmal, im Browser verschlüsselt und in Stücken hochgeladen (passt so auch durch enge Upload-Grenzen des Hosters). Der Empfänger braucht nur den Link und kann jede Datei einzeln oder alle nacheinander abholen. Frist, Zahl der Abrufe und Passwort sind einstellbar, nach dem letzten Abruf wird sofort gelöscht.</li>
+<li><strong>Merkbare Links:</strong> Dateien und Notizen bekommen einen Abholcode aus drei Wörtern und einer Zahl, zum Beispiel <code class="notranslate">kurz.example.org/f#welle-apfel-tisch-87</code>. Den kann man auch durchsagen und unter <code class="notranslate">kurz.example.org/f</code> eintippen.</li>
+<li><strong>Notiz senden:</strong> dasselbe für Text, zum Beispiel ein Passwort, das nicht dauerhaft in einem Chat stehen soll</li>
+<li>Grenzen für Dateien in der Verwaltung: größte Datei, Platz insgesamt, längste Aufbewahrung</li>
+<li>Suchen, filtern, sortieren, bearbeiten, abschalten, löschen, Export als CSV</li>
+<li>Mehrere Benutzer. Der Administrator legt Konten an, es gibt keine offene Registrierung. Jeder sieht nur seine eigenen Links.</li>
+<li>Zwei-Faktor-Anmeldung (TOTP), Wiederherstellungscode, Bremse gegen Durchprobieren</li>
+<li>Schnell-Kürzen-Knopf für die Lesezeichen-Leiste, am Handy als App installierbar mit Eintrag im Teilen-Menü</li>
+<li>Heller und dunkler Modus mit drei Farben (Violett, Blau, Grün), Oberfläche auf Deutsch und Englisch</li>
+<li>Abgelaufene Links werden nach einer einstellbaren Frist automatisch gelöscht</li>
+<li>Eigener Name der Seite, Links zu Impressum und Datenschutzerklärung</li>
+</ul>
+<markdown-accessiblity-table><table role="table">
+<thead>
+<tr>
+<th>QR-Code</th>
+<th>Statistik</th>
+<th>Geschützter Link</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a target="_blank" rel="noopener noreferrer" href="/img/shrinkurl/ad481ff33b146ad8.png"><img src="/img/shrinkurl/ad481ff33b146ad8.png" alt="QR-Code" loading="lazy" decoding="async"></a></td>
+<td><a target="_blank" rel="noopener noreferrer" href="/img/shrinkurl/2960b97e66527a0c.png"><img src="/img/shrinkurl/2960b97e66527a0c.png" alt="Statistik" loading="lazy" decoding="async"></a></td>
+<td><a target="_blank" rel="noopener noreferrer" href="/img/shrinkurl/a86700c7dcfa87c7.png"><img src="/img/shrinkurl/a86700c7dcfa87c7.png" alt="Passwortabfrage" loading="lazy" decoding="async"></a></td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<markdown-accessiblity-table><table role="table">
+<thead>
+<tr>
+<th>Dateien senden</th>
+<th>Dateien abholen</th>
+<th>Abholcode eintippen</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a target="_blank" rel="noopener noreferrer" href="/img/shrinkurl/42b445a062a9f130.png"><img src="/img/shrinkurl/42b445a062a9f130.png" alt="Dateien senden" loading="lazy" decoding="async"></a></td>
+<td><a target="_blank" rel="noopener noreferrer" href="/img/shrinkurl/4a02a3b8387e1204.png"><img src="/img/shrinkurl/4a02a3b8387e1204.png" alt="Dateien abholen" loading="lazy" decoding="async"></a></td>
+<td><a target="_blank" rel="noopener noreferrer" href="/img/shrinkurl/a0829d7757650cf1.png"><img src="/img/shrinkurl/a0829d7757650cf1.png" alt="Abholcode" loading="lazy" decoding="async"></a></td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<h2 dir="auto">Voraussetzungen</h2>
+<ul dir="auto">
+<li>PHP 7.4 oder neuer (empfohlen 8.x) mit der Erweiterung <code class="notranslate">pdo_sqlite</code>. Die ist bei fast jedem Hoster von Haus aus an.</li>
+<li>Apache mit <code class="notranslate">mod_rewrite</code> und <code class="notranslate">.htaccess</code> (Standard bei Webhosting). Nginx braucht eine eigene Regel, siehe unten.</li>
+<li><strong>HTTPS.</strong> Ohne HTTPS geht dein Passwort im Klartext durchs Netz.</li>
+<li>Am besten eine eigene (Sub-)Domain, damit die Links kurz bleiben. Ein Unterordner geht auch.</li>
+</ul>
+<p dir="auto">Gespeichert wird in einer SQLite-Datei im Ordner <code class="notranslate">data/</code>, verschlüsselte Dateien liegen in <code class="notranslate">data/files/</code>. Dafür musst du nichts einrichten.</p>
+<p dir="auto">Für Dateien und Notizen braucht der Browser HTTPS (sonst steht die Verschlüsselung nicht zur Verfügung).</p>
+<h2 dir="auto">Installation</h2>
+<ol dir="auto">
+<li>Aus dem <a  href="https://github.com/burnersen/ShrinkURL/releases/latest" rel="noopener noreferrer">neuesten Release</a> die Datei <code class="notranslate">shrinkurl-install.php</code> herunterladen und in das Verzeichnis deiner (Sub-)Domain kopieren.</li>
+<li>PHP muss in dieses Verzeichnis schreiben dürfen (es legt dort <code class="notranslate">index.php</code>, <code class="notranslate">.htaccess</code>, den Ordner <code class="notranslate">app/</code> und später <code class="notranslate">data/</code> an).</li>
+<li><code class="notranslate">shrinkurl-install.php</code> <strong>sofort</strong> im Browser aufrufen und auf „Jetzt installieren“ klicken. Die Datei packt das Programm aus, löscht sich selbst und leitet weiter. Dort das erste Konto anlegen. Dieses Konto ist der Administrator.</li>
+<li>Prüfen, dass <code class="notranslate">data/</code> von außen nicht erreichbar ist: <code class="notranslate">https://deine-domain/data/config.php</code> muss „403“ oder „Forbidden“ zeigen.</li>
+<li>Unter <em>Konto</em> einen Wiederherstellungscode anlegen und die Zwei-Faktor-Anmeldung einschalten.</li>
+</ol>
+<blockquote>
+<p dir="auto">Wer ein frisch hochgeladenes, noch nicht eingerichtetes ShrinkURL als Erster aufruft, wird Administrator. Schritt 3 also direkt nach dem Hochladen erledigen.</p>
+</blockquote>
+<p dir="auto"><strong>Lieber von Hand?</strong> Im Release liegt auch <code class="notranslate">shrinkurl-&lt;Version&gt;.zip</code>. Entpacken und den Inhalt des Ordners <code class="notranslate">shrinkurl/</code> hochladen, also <code class="notranslate">index.php</code> <strong>und</strong> den Ordner <code class="notranslate">app/</code>. Die <code class="notranslate">.htaccess</code> legt ShrinkURL beim ersten Aufruf selbst an, eine vorhandene wird nie überschrieben.</p>
+<h3 dir="auto">Update</h3>
+<p dir="auto">Neue <code class="notranslate">shrinkurl-install.php</code> hochladen und aufrufen. Ersetzt werden nur die Programmdateien, der Ordner <code class="notranslate">data/</code> mit Konten und Links bleibt unangetastet.</p>
+<h3 dir="auto">Sicherung</h3>
+<p dir="auto">Der ganze Zustand steckt im Ordner <code class="notranslate">data/</code>. Wer den sichert, hat alles.</p>
+<div class="highlight highlight-source-shell" dir="auto"><pre class="notranslate"><span class="pl-c"><span class="pl-c">#</span> Sicherung anlegen (im Verzeichnis von ShrinkURL)</span>
+cp -a data <span class="pl-s"><span class="pl-pds">"</span>data-sicherung-<span class="pl-s"><span class="pl-pds">$(</span>date +%F<span class="pl-pds">)</span></span><span class="pl-pds">"</span></span>
+
+<span class="pl-c"><span class="pl-c">#</span> Zurückholen (Datum anpassen)</span>
+rm -rf data <span class="pl-k">&amp;&amp;</span> cp -a data-sicherung-2026-11-14 data</pre></div>
+<h3 dir="auto">Aufräumen per Cronjob (freiwillig)</h3>
+<p dir="auto">Ohne Cronjob räumt ShrinkURL einmal am Tag auf, sobald jemand die Verwaltung öffnet. Mit Cronjob passiert das auch, wenn niemand da ist. Einmal täglich reicht. Entweder die Adresse <code class="notranslate">https://deine-domain/?action=cron</code> aufrufen lassen oder die <code class="notranslate">index.php</code> als Skript starten:</p>
+<div class="highlight highlight-source-shell" dir="auto"><pre class="notranslate">php /pfad/zu/shrinkurl/index.php</pre></div>
+<h3 dir="auto">Nginx</h3>
+<p dir="auto">Nginx kennt keine <code class="notranslate">.htaccess</code>. Dort braucht es diese Regeln:</p>
+<div class="highlight highlight-source-nginx" dir="auto"><pre class="notranslate"><span class="pl-c1">location</span> <span class="pl-sr">~</span> ^/<span class="pl-c1">(</span>data|app<span class="pl-c1">)</span>/ <span class="pl-c1">{</span> <span class="pl-c1">deny</span> all<span class="pl-c1">;</span> <span class="pl-c1">}</span>
+<span class="pl-c1">location</span> / <span class="pl-c1">{</span> <span class="pl-c1">try_files</span> <span class="pl-v">$uri</span> /<span class="pl-c1">index</span>.php<span class="pl-v">$is_args$args</span><span class="pl-c1">;</span> <span class="pl-c1">}</span></pre></div>
+<h2 dir="auto">Mehr</h2>
+<p dir="auto"><strong><a  href="https://github.com/burnersen/ShrinkURL/blob/main/ANLEITUNG.md" rel="noopener noreferrer">Ausführliche Anleitung</a>:</strong> Datenschutz im Detail, Aufbau, Sicherheit, Dateien und Notizen im Detail und Entwickeln.</p>
+<h2 dir="auto">☕ Unterstützen</h2>
+<p dir="auto">ShrinkURL ist kostenlos und entsteht in meiner Freizeit. Wenn es dir hilft, freue ich mich über einen ⭐ oder einen <a  href="https://ko-fi.com/burnersen" rel="noopener noreferrer">Kaffee bei Ko-fi</a>, völlig freiwillig.</p>
+<h2 dir="auto"><g-emoji class="g-emoji" alias="warning">⚠️</g-emoji> Haftungsausschluss</h2>
+<p dir="auto">ShrinkURL ist kostenlose Hobby-Software ohne jede Gewähr, Nutzung auf eigene Gefahr. Sichere den Ordner <code class="notranslate">data/</code> regelmäßig selbst. Wer ShrinkURL betreibt, ist für seinen Server und die darüber geteilten Links und Dateien selbst verantwortlich. Soweit gesetzlich zulässig, haftet der Autor nicht für Schäden oder Datenverlust. Siehe Abschnitte 15 und 16 der <a  href="https://github.com/burnersen/ShrinkURL/blob/main/LICENSE" rel="noopener noreferrer">Lizenz</a>.</p>
+<h2 dir="auto">Lizenz</h2>
+<p dir="auto"><a  href="https://github.com/burnersen/ShrinkURL/blob/main/LICENSE" rel="noopener noreferrer">GNU Affero General Public License v3.0</a>. Schrift: <a  href="https://github.com/rsms/inter" rel="noopener noreferrer">Inter</a> (SIL Open Font License 1.1). Symbole: <a  href="https://lucide.dev" rel="noopener noreferrer">Lucide</a> (ISC-Lizenz). Wortlisten für die Abholcodes: deutsch aus <a  href="https://github.com/dys2p/wordlists-de" rel="noopener noreferrer">dys2p/wordlists-de</a> (Unlicense, CC0 oder BSD-3-Clause), englisch von der <a  href="https://www.eff.org/deeplinks/2016/07/new-wordlists-random-passphrases" rel="noopener noreferrer">Electronic Frontier Foundation</a> (CC BY 3.0 US), jeweils gefiltert. Alles ist eingebettet.</p>
+<p dir="auto">Aufbau, Installer und Teile des Codes stammen aus dem Schwesterprojekt <a  href="https://github.com/burnersen/LinkVault" rel="noopener noreferrer">LinkVault</a>.</p></div>
+</section>
+<section class="rels">
+<h2><span class="p">#</span> Versionen</h2>
+<ul><li><a href="https://github.com/burnersen/ShrinkURL/releases/tag/ShrinkURL-3.0.0" rel="noopener noreferrer">ShrinkURL-3.0.0</a> <span class="muted">ShrinkURL 3.0.0</span> <time datetime="2026-11-14T11:15:39Z">14.11.2026</time></li><li><a href="https://github.com/burnersen/ShrinkURL/releases/tag/ShrinkURL-2.0.0" rel="noopener noreferrer">ShrinkURL-2.0.0</a> <span class="muted">ShrinkURL 2.0.0</span> <time datetime="2026-11-14T10:39:45Z">14.11.2026</time></li><li><a href="https://github.com/burnersen/ShrinkURL/releases/tag/ShrinkURL-1.0.0" rel="noopener noreferrer">ShrinkURL-1.0.0</a> <span class="muted">ShrinkURL 1.0.0</span> <time datetime="2026-11-14T10:00:17Z">14.11.2026</time></li></ul>
+</section>
+</div></article>
+<dialog class="lightbox" aria-label="Screenshots">
+<img alt="">
+<p class="cap"></p>
+<button type="button" class="lb-prev" aria-label="Zurück">‹</button>
+<button type="button" class="lb-next" aria-label="Weiter">›</button>
+<button type="button" class="lb-close" aria-label="Schließen">×</button>
+</dialog>
+</main>
+<footer class="foot"><div class="wrap">
+<p>© 2026 burnersen · <a href="/impressum/">Impressum</a> · <a href="/datenschutz/">Datenschutz</a> · <a href="/kontakt.php">Kontakt</a> · <a href="https://ko-fi.com/burnersen" rel="noopener noreferrer">Ko-fi</a></p>
+<p class="muted">Alle Tools sind kostenlos und ohne Gewähr, Nutzung auf eigene Gefahr. Stand: 22.12.2026</p>
+</div></footer>
+</body>
+</html>

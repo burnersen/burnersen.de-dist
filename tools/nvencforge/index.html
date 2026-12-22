@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NVENCForge · burnersen@tech</title>
+<meta name="description" content="Drop a video, get it back smaller, never bigger. Originals kept safe (or keep them untouched if you want). Free H.265/AV1 NVENC batch encoder + lossless split/merge toolkit for Windows, with a DaVinci Resolve MKV &amp; audio-fix workflow.">
+<link rel="canonical" href="https://tech.burnersen.de/tools/nvencforge/">
+<link rel="alternate" hreflang="de" href="https://tech.burnersen.de/tools/nvencforge/">
+<link rel="alternate" hreflang="en" href="https://tech.burnersen.de/en/tools/nvencforge/">
+<meta name="color-scheme" content="dark light">
+<meta property="og:title" content="NVENCForge">
+<meta property="og:description" content="Drop a video, get it back smaller, never bigger. Originals kept safe (or keep them untouched if you want). Free H.265/AV1 NVENC batch encoder + lossless split/merge toolkit for Windows, with a DaVinci Resolve MKV &amp; audio-fix workflow.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tech.burnersen.de/tools/nvencforge/">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+<script src="/assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="top"><div class="wrap">
+<a class="logo" href="/"><span class="u">burnersen</span><span class="at">@</span><span class="h">tech</span><span class="p">:~$</span><span class="cur" aria-hidden="true"></span></a>
+<nav aria-label="Navigation">
+<form class="nsearch" action="/" role="search"><input type="search" name="q" placeholder="⌕ Suchen" aria-label="Tools durchsuchen" autocomplete="off" spellcheck="false"></form>
+<a href="/#tools">./tools</a>
+<a href="https://github.com/burnersen" rel="noopener noreferrer">github</a>
+<a class="lang" href="/en/tools/nvencforge/" hreflang="en" lang="en">EN</a>
+</nav>
+</div></header>
+<main id="main">
+
+<article class="project"><div class="wrap">
+<p class="crumb"><a href="/#tools">← Alle Tools</a></p>
+<header class="p-head">
+<p class="prompt"><span class="p">$</span> cat ./tools/nvencforge</p>
+<h1>NVENCForge</h1>
+<p class="lead">Drop a video, get it back smaller, never bigger. Originals kept safe (or keep them untouched if you want). Free H.265/AV1 NVENC batch encoder + lossless split/merge toolkit for Windows, with a DaVinci Resolve MKV &amp; audio-fix workflow.</p>
+<p class="actions">
+<a class="btn primary" href="https://github.com/burnersen/NVENCForge/releases/tag/v2.2.8" rel="noopener noreferrer">⬇ Neueste Version herunterladen</a>
+<a class="btn" href="https://github.com/burnersen/NVENCForge" rel="noopener noreferrer">Auf GitHub ansehen</a>
+
+</p>
+<p class="starask"><span>Gefällt dir NVENCForge? Ein ⭐ auf GitHub ist die einfachste Art, mir das zu sagen. Sterne sind der Weg, über den andere kleine Projekte wie dieses finden.</span> <a class="btn star" href="https://github.com/burnersen/NVENCForge" rel="noopener noreferrer">★ Stern geben</a></p>
+</header>
+<dl class="facts"><div><dt>Version</dt><dd><a href="https://github.com/burnersen/NVENCForge/releases/tag/v2.2.8" rel="noopener noreferrer">v2.2.8</a> <span class="muted">(18.12.2026)</span></dd></div><div><dt>Aktualisiert</dt><dd>19.12.2026</dd></div><div><dt>Läuft auf</dt><dd><span class="plat">Windows</span></dd></div><div><dt>Downloads</dt><dd>473</dd></div><div><dt>Sterne</dt><dd>★ 5</dd></div><div><dt>Sprache</dt><dd>Go</dd></div><div><dt>Lizenz</dt><dd>GPL-3.0</dd></div><div><dt>Themen</dt><dd><span class="topic">av1</span> <span class="topic">batch-encoder</span> <span class="topic">batch-processing</span> <span class="topic">davinci-resolve</span> <span class="topic">ffmpeg</span> <span class="topic">golang</span> <span class="topic">gpu-encoding</span> <span class="topic">h265</span> <span class="topic">hdr10</span> <span class="topic">hevc</span> <span class="topic">mkv</span> <span class="topic">nvenc</span> <span class="topic">nvidia</span> <span class="topic">remux</span> <span class="topic">transcoding</span> <span class="topic">video-compression</span> <span class="topic">video-converter</span> <span class="topic">video-encoding</span> <span class="topic">windows</span> <span class="topic">workflow-automation</span></dd></div></dl>
+
+<section class="readme">
+<h2><span class="p">#</span> Beschreibung</h2>
+<p class="note">Diese Beschreibung gibt es nur auf Englisch.</p>
+<div class="md"><div align="center" dir="auto">
+
+
+<p dir="auto"><strong>H.265 / AV1 NVENC batch encoder with a DaVinci Resolve workflow and lossless split/join, for Windows.</strong><br>
+HDR-aware. Resilient. DaVinci-Resolve-ready. One EXE.</p>
+<p dir="auto"><em>⚙️ Encoding uses an NVIDIA GPU with NVENC when you have one — or <code class="notranslate">-cpu</code> to encode on the processor instead, which works on <strong>any</strong> PC (as do the DaVinci Resolve, split and join tools).</em></p>
+<p dir="auto"><em>Powered by FFmpeg, which does the actual encoding. NVENCForge is the automation, validation and safety layer around it.</em></p>
+
+<p dir="auto"><strong><a  href="https://github.com/burnersen/NVENCForge/releases/latest" rel="noopener noreferrer">⬇️ Download the latest release</a></strong> · <strong><a  href="https://tech.burnersen.de/en/tools/nvencforge-en/" rel="noopener noreferrer">🌐 Website</a></strong> · <strong><a  href="https://github.com/burnersen/NVENCForge/blob/main/CODE_SIGNING.md" rel="noopener noreferrer">🔏 Code signing policy</a></strong> · <strong><a  href="https://ko-fi.com/burnersen" rel="noopener noreferrer">☕ Buy me a coffee</a></strong></p>
+<p dir="auto"><sub>🇩🇪 Auf Deutsch: <a  href="https://tech.burnersen.de/tools/nvencforge/" rel="noopener noreferrer">tech.burnersen.de/tools/nvencforge</a></sub></p>
+<p dir="auto"><em>Free for everyone, at home or at work — open source under the <a href="#-license">GPLv3</a>.</em></p>
+<a target="_blank" rel="noopener noreferrer" href="/img/nvencforge/5c2e3586d98a7c1a.png"><img src="/img/nvencforge/5c2e3586d98a7c1a.png" alt="NVENCForge converting a 1080p clip: Auto-CQ measures three sample windows, settles on CQ 32 for a VMAF target of 95.5, and the 263 MB source is heading for about 154 MB - 41 percent smaller" width="840" loading="lazy" decoding="async"></a>
+</div>
+<blockquote>
+<p dir="auto">💜 Happy with NVENCForge? A ⭐ on GitHub helps it qualify for free code signing, which makes the Windows warning go away for everyone.</p>
+</blockquote>
+<blockquote>
+<p dir="auto">🖥️ <strong>Rather click than type?</strong> <a  href="https://github.com/burnersen/NVENCForgeGUI" rel="noopener noreferrer">NVENCForgeGUI</a> is a desktop window around this converter: drag videos in, watch the progress, done.</p>
+</blockquote>
+<blockquote>
+<p dir="auto"><g-emoji class="g-emoji" alias="warning">⚠️</g-emoji> Free hobby software without warranty, use at your own risk. Re-encoding is lossy: keep independent backups of anything irreplaceable.</p>
+</blockquote>
+<h2 dir="auto">⚡ 30 seconds, no manual</h2>
+<ol dir="auto">
+<li>Download <code class="notranslate">NVENCForge.exe</code>, a single file with nothing to install.</li>
+<li>Drag a video (or a whole folder) onto it.</li>
+<li>Done. The smaller H.265 file lands in <code class="notranslate">output</code>, the original waits untouched in <code class="notranslate">originals</code>.</li>
+</ol>
+<p dir="auto">FFmpeg is fetched automatically on first run.</p>
+<h2 dir="auto">✨ What it does</h2>
+<ul dir="auto">
+<li>🎚️ <strong>Auto-CQ:</strong> measures the right quality level for each file with VMAF instead of guessing. Bulky files often come out 20 to 80 % smaller.</li>
+<li>🎯 <strong>Never bigger:</strong> if a file would not get at least 7 % smaller, it is repackaged losslessly instead of re-encoded.</li>
+<li>🌈 <strong>HDR-aware</strong>, 4K decoded and scaled on the GPU, bit-identical.</li>
+<li>🛡️ <strong>Careful with your files:</strong> originals are only moved after the output was checked, nothing is deleted or overwritten.</li>
+<li>🚦 <strong>Resilient:</strong> stall watchdog, fallbacks for broken streams, several instances can share one batch.</li>
+<li>🌍 <strong>Clean filenames:</strong> <code class="notranslate">Movie (2016) [BluRay] x264.mkv</code> → <code class="notranslate">Movie.2016.h265.mkv</code>.</li>
+</ul>
+<p dir="auto"><strong>More modes:</strong> <code class="notranslate">-av1</code> (RTX 40+), <code class="notranslate">-mp4</code> for iPhone and TVs, <code class="notranslate">-8bit</code> for older devices, <code class="notranslate">-cpu</code> without an NVIDIA card, <code class="notranslate">-davinci</code> so DaVinci Resolve gets its audio, <code class="notranslate">-split</code>/<code class="notranslate">-join</code> for lossless round-trips, <code class="notranslate">-crop</code> against black bars. <code class="notranslate">NVENCForge.exe -help</code> lists every option.</p>
+<p dir="auto">Settings live in <code class="notranslate">NVENCForge_Config.ini</code> next to the EXE. You don't have to touch it, the defaults are measured.</p>
+<h2 dir="auto">💻 Requirements</h2>
+<ul dir="auto">
+<li>Windows 10/11 x64</li>
+<li>For GPU encoding an NVIDIA card with 10-bit HEVC NVENC (GTX 10 series and newer), RTX 40+ for AV1. Without NVIDIA: <code class="notranslate">-cpu</code>.</li>
+<li><code class="notranslate">-davinci</code>, <code class="notranslate">-split</code> and <code class="notranslate">-join</code> run on any hardware.</li>
+</ul>
+<h2 dir="auto">📖 More</h2>
+<ul dir="auto">
+<li><strong><a  href="https://github.com/burnersen/NVENCForge/blob/main/MANUAL.md" rel="noopener noreferrer">Full guide</a>:</strong> real measurements, every flag, the modes and the configuration explained.</li>
+<li><strong><a  href="https://github.com/burnersen/NVENCForge/blob/main/TECHNICAL.md" rel="noopener noreferrer">Technical page</a>:</strong> every config key, all safety nets, building it yourself.</li>
+</ul>
+<h2 dir="auto">🛡️ Windows SmartScreen / antivirus warnings</h2>
+<p dir="auto">The EXE is not code-signed yet (free signing through the <a  href="https://signpath.org" rel="noopener noreferrer">SignPath Foundation</a> is prepared). Every release is built by GitHub Actions from this repository (<a  href="https://github.com/burnersen/NVENCForge/blob/main/.github/workflows/release.yml" rel="noopener noreferrer">release workflow</a>), never on a private PC. Scan it on <a  href="https://www.virustotal.com" rel="noopener noreferrer">VirusTotal</a>, read the source or <a  href="https://github.com/burnersen/NVENCForge/blob/main/TECHNICAL.md#building" rel="noopener noreferrer">build it yourself</a>. If SmartScreen blocks the start: <strong>"More info" → "Run anyway"</strong>.</p>
+<h2 dir="auto">📜 License</h2>
+<p dir="auto">Free software under the <a  href="https://github.com/burnersen/NVENCForge/blob/main/LICENSE" rel="noopener noreferrer">GPLv3</a> (<code class="notranslate">GPL-3.0-only</code>): free for everyone, at home or at work. Whoever passes it on must include the source under the same license. The official source is <a  href="https://github.com/burnersen/NVENCForge" rel="noopener noreferrer">github.com/burnersen/NVENCForge</a>.</p>
+<h3 dir="auto">Code signing and privacy</h3>
+<p dir="auto">What is signed, who approves it and what NVENCForge sends over the network (only the FFmpeg download): <a  href="https://github.com/burnersen/NVENCForge/blob/main/CODE_SIGNING.md" rel="noopener noreferrer">code signing policy</a>. To uninstall, delete the folder; nothing is written to the registry.</p>
+<h3 dir="auto">FFmpeg</h3>
+<p dir="auto">NVENCForge does <strong>not</strong> bundle FFmpeg. On first run it downloads an official static build from the <a  href="https://github.com/BtbN/FFmpeg-Builds" rel="noopener noreferrer">BtbN FFmpeg-Builds</a> project (GPL-licensed) onto your machine, or you provide your own copy. FFmpeg is a separate work by the <a  href="https://ffmpeg.org" rel="noopener noreferrer">FFmpeg project</a> under its own license; NVENCForge invokes it as an external program. This software uses libraries from the FFmpeg project under the GPL.</p>
+<h3 dir="auto">Third-party components</h3>
+<p dir="auto">The exe is built with these Go libraries. Each keeps its own license, and all of them are compatible with the GPLv3:</p>
+<ul dir="auto">
+<li><strong>MIT License:</strong> <a  href="https://github.com/pterm/pterm" rel="noopener noreferrer">pterm</a> with <a  href="https://github.com/atomicgo/cursor" rel="noopener noreferrer">atomicgo/cursor</a>, <a  href="https://github.com/atomicgo/keyboard" rel="noopener noreferrer">atomicgo/keyboard</a> and <a  href="https://github.com/atomicgo/schedule" rel="noopener noreferrer">atomicgo/schedule</a>, <a  href="https://github.com/gookit/color" rel="noopener noreferrer">gookit/color</a>, <a  href="https://github.com/lithammer/fuzzysearch" rel="noopener noreferrer">lithammer/fuzzysearch</a>, <a  href="https://github.com/mattn/go-runewidth" rel="noopener noreferrer">mattn/go-runewidth</a>, <a  href="https://github.com/rivo/uniseg" rel="noopener noreferrer">rivo/uniseg</a>, <a  href="https://github.com/xo/terminfo" rel="noopener noreferrer">xo/terminfo</a></li>
+<li><strong>Apache License 2.0:</strong> <a  href="https://github.com/containerd/console" rel="noopener noreferrer">containerd/console</a></li>
+<li><strong>BSD 3-Clause License:</strong> the <a  href="https://go.dev/LICENSE" rel="noopener noreferrer">Go standard library</a> and <a  href="https://github.com/golang/sys" rel="noopener noreferrer">golang.org/x/sys</a>, <a  href="https://github.com/golang/term" rel="noopener noreferrer">x/term</a>, <a  href="https://github.com/golang/text" rel="noopener noreferrer">x/text</a></li>
+</ul>
+<p dir="auto">Their copyright notices and full license texts are in the repositories linked above.</p>
+<hr>
+<h2 dir="auto">💬 Feedback, support and disclaimer</h2>
+<p dir="auto"><a  href="https://github.com/burnersen/NVENCForge/issues" rel="noopener noreferrer">Open an issue</a> for bugs, questions or just a "works, thanks", run with <code class="notranslate">-debug</code> for details. If it saved you time, you can <a  href="https://ko-fi.com/burnersen" rel="noopener noreferrer">buy me a coffee on Ko-fi</a>. ☕</p>
+<p dir="auto">Provided "as is", without any warranty, at your own risk. As far as the law allows, the author is not liable for damages or data loss. See sections 15 and 16 of the <a  href="https://github.com/burnersen/NVENCForge/blob/main/LICENSE" rel="noopener noreferrer">license</a>.</p></div>
+</section>
+<section class="rels">
+<h2><span class="p">#</span> Versionen</h2>
+<ul><li><a href="https://github.com/burnersen/NVENCForge/releases/tag/v2.2.8" rel="noopener noreferrer">v2.2.8</a> <span class="muted">NVENCForge v2.2.8</span> <time datetime="2026-12-18T05:17:16Z">18.12.2026</time></li><li><a href="https://github.com/burnersen/NVENCForge/releases/tag/v2.2.7" rel="noopener noreferrer">v2.2.7</a> <span class="muted">NVENCForge v2.2.7</span> <time datetime="2026-12-11T19:26:49Z">11.12.2026</time></li><li><a href="https://github.com/burnersen/NVENCForge/releases/tag/v2.2.6" rel="noopener noreferrer">v2.2.6</a> <span class="muted">NVENCForge v2.2.6</span> <time datetime="2026-11-22T11:06:28Z">22.11.2026</time></li><li><a href="https://github.com/burnersen/NVENCForge/releases/tag/v2.2.5" rel="noopener noreferrer">v2.2.5</a> <span class="muted">NVENCForge v2.2.5</span> <time datetime="2026-11-21T19:00:38Z">21.11.2026</time></li><li><a href="https://github.com/burnersen/NVENCForge/releases/tag/v2.2.4" rel="noopener noreferrer">v2.2.4</a> <span class="muted">NVENCForge v2.2.4</span> <time datetime="2026-11-15T06:34:14Z">15.11.2026</time></li><li><a href="https://github.com/burnersen/NVENCForge/releases/tag/v2.2.3" rel="noopener noreferrer">v2.2.3</a> <span class="muted">NVENCForge v2.2.3</span> <time datetime="2026-11-14T23:44:10Z">15.11.2026</time></li></ul>
+</section>
+</div></article>
+<dialog class="lightbox" aria-label="Screenshots">
+<img alt="">
+<p class="cap"></p>
+<button type="button" class="lb-prev" aria-label="Zurück">‹</button>
+<button type="button" class="lb-next" aria-label="Weiter">›</button>
+<button type="button" class="lb-close" aria-label="Schließen">×</button>
+</dialog>
+</main>
+<footer class="foot"><div class="wrap">
+<p>© 2026 burnersen · <a href="/impressum/">Impressum</a> · <a href="/datenschutz/">Datenschutz</a> · <a href="/kontakt.php">Kontakt</a> · <a href="https://ko-fi.com/burnersen" rel="noopener noreferrer">Ko-fi</a></p>
+<p class="muted">Alle Tools sind kostenlos und ohne Gewähr, Nutzung auf eigene Gefahr. Stand: 22.12.2026</p>
+</div></footer>
+</body>
+</html>

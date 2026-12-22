@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OTP-PWA · burnersen@tech</title>
+<meta name="description" content="Your two-factor codes as an app on your phone, encrypted and entirely on the device">
+<link rel="canonical" href="https://tech.burnersen.de/en/tools/otp-pwa/">
+<link rel="alternate" hreflang="en" href="https://tech.burnersen.de/en/tools/otp-pwa/">
+<link rel="alternate" hreflang="de" href="https://tech.burnersen.de/tools/otp-pwa/">
+<meta name="color-scheme" content="dark light">
+<meta property="og:title" content="OTP-PWA">
+<meta property="og:description" content="Your two-factor codes as an app on your phone, encrypted and entirely on the device">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tech.burnersen.de/en/tools/otp-pwa/">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+<script src="/assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="logo" href="/en/"><span class="u">burnersen</span><span class="at">@</span><span class="h">tech</span><span class="p">:~$</span><span class="cur" aria-hidden="true"></span></a>
+<nav aria-label="Navigation">
+<form class="nsearch" action="/en/" role="search"><input type="search" name="q" placeholder="⌕ Search" aria-label="Search tools" autocomplete="off" spellcheck="false"></form>
+<a href="/en/#tools">./tools</a>
+<a href="https://github.com/burnersen" rel="noopener noreferrer">github</a>
+<a class="lang" href="/tools/otp-pwa/" hreflang="de" lang="de">DE</a>
+</nav>
+</div></header>
+<main id="main">
+
+<article class="project"><div class="wrap">
+<p class="crumb"><a href="/en/#tools">← All tools</a></p>
+<header class="p-head">
+<p class="prompt"><span class="p">$</span> cat ./tools/otp-pwa</p>
+<h1>OTP-PWA</h1>
+<p class="lead">Your two-factor codes as an app on your phone, encrypted and entirely on the device</p>
+<p class="actions">
+<a class="btn primary" href="https://github.com/burnersen/OTP-PWA/releases/tag/v1.1.0" rel="noopener noreferrer">⬇ Download latest release</a>
+<a class="btn" href="https://github.com/burnersen/OTP-PWA" rel="noopener noreferrer">View on GitHub</a>
+
+</p>
+<p class="starask"><span>Using OTP-PWA and happy with it? A ⭐ on GitHub is the easiest way to let me know. Stars are how other people find small projects like this one.</span> <a class="btn star" href="https://github.com/burnersen/OTP-PWA" rel="noopener noreferrer">★ Give it a star</a></p>
+</header>
+<dl class="facts"><div><dt>Version</dt><dd><a href="https://github.com/burnersen/OTP-PWA/releases/tag/v1.1.0" rel="noopener noreferrer">v1.1.0</a> <span class="muted">(19 Nov 2026)</span></dd></div><div><dt>Updated</dt><dd>19 Dec 2026</dd></div><div><dt>Runs on</dt><dd><span class="plat">Web-App</span><span class="plat">Server</span></dd></div><div><dt>Downloads</dt><dd>2</dd></div><div><dt>Stars</dt><dd>★ 0</dd></div><div><dt>Language</dt><dd>JavaScript</dd></div><div><dt>License</dt><dd>GPL-3.0</dd></div><div><dt>Topics</dt><dd><span class="topic">2fa</span> <span class="topic">2fas</span> <span class="topic">argon2id</span> <span class="topic">authentificator</span> <span class="topic">bitwarden</span> <span class="topic">javascript</span> <span class="topic">mfa</span> <span class="topic">no-database</span> <span class="topic">offline-first</span> <span class="topic">passkeys</span> <span class="topic">php</span> <span class="topic">privacy</span> <span class="topic">progressive-web-app</span> <span class="topic">pwa</span> <span class="topic">self-hosted</span> <span class="topic">steam-guard</span> <span class="topic">totp</span> <span class="topic">vanilla-js</span> <span class="topic">xchacha20</span></dd></div></dl>
+
+<section class="readme">
+<h2><span class="p">#</span> Description</h2>
+
+<div class="md"><div align="center" dir="auto">
+<a target="_blank" rel="noopener noreferrer" href="/img/otp-pwa/38868f025e2f6331.png"><img src="/img/otp-pwa/38868f025e2f6331.png" alt="" width="96" loading="lazy" decoding="async"></a>
+
+
+
+<p dir="auto"><strong>The little brother of <a  href="https://github.com/burnersen/otp-vault" rel="noopener noreferrer">otp-vault</a>.</strong> Your own web space only shows the instructions "how to install the app". Once added to the Home Screen, everything runs on the phone only, even offline. Same vault format as otp-vault, the same imports and exports, plus Face ID.</p>
+
+<p dir="auto"><strong><a  href="https://github.com/burnersen/OTP-PWA/releases/latest" rel="noopener noreferrer">⬇️ Download the latest release</a></strong> · <strong><a  href="https://ko-fi.com/burnersen" rel="noopener noreferrer">☕ Buy me a coffee</a></strong></p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer" href="/img/otp-pwa/395f66bf2251fb0e.png"><img src="/img/otp-pwa/395f66bf2251fb0e.png" alt="The list of accounts: big codes with a countdown ring and the next code below" width="270" loading="lazy" decoding="async"></a> <a target="_blank" rel="noopener noreferrer" href="/img/otp-pwa/c8ee5e09c015288d.png"><img src="/img/otp-pwa/c8ee5e09c015288d.png" alt="The same list in the dark design" width="270" loading="lazy" decoding="async"></a></p>
+<p dir="auto"><sub>Made-up sample accounts.</sub></p>
+</div>
+<blockquote>
+<p dir="auto"><g-emoji class="g-emoji" alias="warning">⚠️</g-emoji> <strong>Before you start:</strong> OTP-PWA is free hobby software without any warranty, and you use it at your own risk. Keep an independent backup of your two-factor secrets and the recovery codes of your accounts: a lost master password cannot be recovered. Details in the disclaimer at the end.</p>
+</blockquote>
+<h2 dir="auto">What it does</h2>
+<ul dir="auto">
+<li><strong>All codes at a glance:</strong> big, readable codes with a countdown ring and the next code below. TOTP, HOTP and Steam, SHA1, SHA256 and SHA512, 6 to 8 digits, any period. Tap to copy.</li>
+<li><strong>Entirely on the device:</strong> the server only delivers the app; in the browser the page shows nothing but the installation instructions. Vault, key and accounts never leave the phone. There is no account, no login and no server password, only your master password in the app.</li>
+<li><strong>Face ID or fingerprint:</strong> if you like, Face ID unlocks the vault. Not just a checkbox: through a passkey (WebAuthn with PRF) Face ID releases a secret that encrypts the vault key. The master password keeps working.</li>
+<li><strong>Import from almost anything:</strong> QR codes straight from the camera (several in a row for the Google export), pictures and screenshots, otpauth links, a bare secret, Google Authenticator export, Aegis (also encrypted), 2FAS (also encrypted), andOTP, Bitwarden (JSON and CSV), KeePassXC CSV, any CSV with a secret column, otp-vault backups. Duplicates are recognised.</li>
+<li><strong>Export in every direction:</strong> encrypted backup (with the master password or its own), A4 recovery sheet as PDF with QR codes, QR codes for Google Authenticator, Aegis JSON, otpauth links, CSV. On iPhone the file goes through "Share" straight to Files, iCloud, AirDrop or Mail.</li>
+<li><strong>Icons of the services:</strong> when adding and importing, the app fetches the icon from the website of the service (through your own server, which only learns the name of the website). If the website does not fit, enter it yourself or choose an image or photo. Can be switched off; "Fetch missing icons" does all at once.</li>
+<li><strong>Same format as otp-vault:</strong> a backup from here opens in otp-vault on Windows and the other way round. Checked with real Go code.</li>
+<li><strong>Ten designs and your own colours:</strong> five light, five dark, plus one custom each from the colour mixer (hue, saturation, lightness, colour picker or colour code, with preview). Light and dark like the device or fixed. Font size and code size adjustable, compact list if you like.</li>
+<li><strong>Reminds you to back up</strong> when something changed since the last backup (interval adjustable).</li>
+<li><strong>Locks itself</strong> after a while without use and when the app goes to the background (both adjustable). Leaving the app blurs the codes.</li>
+<li><strong>Updates itself:</strong> the server fetches new versions from the GitHub release once a day (with checksum), the phones switch after a tap.</li>
+<li><strong>German and English.</strong></li>
+</ul>
+<markdown-accessiblity-table><table role="table">
+  <tbody><tr>
+    <td align="center" width="25%"><a target="_blank" rel="noopener noreferrer" href="/img/otp-pwa/8a5f7a78fb2b0df4.png"><img src="/img/otp-pwa/8a5f7a78fb2b0df4.png" alt="Lock screen with password field and Face ID button" width="190" loading="lazy" decoding="async"></a><br><sub>Unlock</sub></td>
+    <td align="center" width="25%"><a target="_blank" rel="noopener noreferrer" href="/img/otp-pwa/0a57e8a2efb0cb4e.png"><img src="/img/otp-pwa/0a57e8a2efb0cb4e.png" alt="Import preview with the accounts found" width="190" loading="lazy" decoding="async"></a><br><sub>Import with preview</sub></td>
+    <td align="center" width="25%"><a target="_blank" rel="noopener noreferrer" href="/img/otp-pwa/2c66cfa027881203.png"><img src="/img/otp-pwa/2c66cfa027881203.png" alt="Export kinds: backup, PDF, Google Authenticator, Aegis, links, CSV" width="190" loading="lazy" decoding="async"></a><br><sub>Export</sub></td>
+    <td align="center" width="25%"><a target="_blank" rel="noopener noreferrer" href="/img/otp-pwa/ea24e39044b1634d.png"><img src="/img/otp-pwa/ea24e39044b1634d.png" alt="Settings with language and designs" width="190" loading="lazy" decoding="async"></a><br><sub>Settings</sub></td>
+  </tr>
+</tbody></table></markdown-accessiblity-table>
+<h2 dir="auto">Requirements</h2>
+<ul dir="auto">
+<li>Web space or a server with <strong>PHP 7.4 or newer</strong>. No database, no extensions needed.</li>
+<li><strong>HTTPS with your own domain</strong> (Let's Encrypt is fine). Without HTTPS there is no Home Screen app, no offline and no Face ID.</li>
+<li>For automatic updates also: <code class="notranslate">curl</code> or <code class="notranslate">allow_url_fopen</code>, and PHP must be allowed to overwrite the program files. Without that everything still works, updates are then done by hand.</li>
+<li>For icons from the websites: <code class="notranslate">curl</code>. Without it only your own images work.</li>
+<li>On the phone: iPhone with iOS 16.4 or newer (Face ID from iOS 18), Android with Chrome. On a computer any current browser works.</li>
+</ul>
+<h2 dir="auto">Installation</h2>
+<ol dir="auto">
+<li>Download <code class="notranslate">otp-pwa-install.php</code> from the <a  href="https://github.com/burnersen/OTP-PWA/releases/latest" rel="noopener noreferrer">latest release</a> and copy it to a folder on your web space, for example <code class="notranslate">https://your-domain.com/otp/</code>.</li>
+<li>PHP must be allowed to write to this folder (it creates <code class="notranslate">index.php</code> and the folder <code class="notranslate">app/</code> there, later <code class="notranslate">data/</code>).</li>
+<li>Open <code class="notranslate">otp-pwa-install.php</code> in the browser and tap "Install now". The file unpacks the program and deletes itself afterwards. If it reports that this failed, please delete it by hand.</li>
+<li><strong>Check that the internal folders are locked:</strong> <code class="notranslate">https://your-domain.com/otp/app/lib/common.php</code> and <code class="notranslate">https://your-domain.com/otp/data/config.php</code> must show "403 Forbidden" or "404 Not Found". Under Apache and LiteSpeed the included <code class="notranslate">.htaccess</code> files do that. Under <strong>nginx</strong> add these lines to the <code class="notranslate">server</code> block (adjust the path):</li>
+</ol>
+<div class="highlight highlight-source-nginx" dir="auto"><pre class="notranslate"><span class="pl-c"># OTP-PWA lives in the folder /otp/ here. If it is in the web root, leave out /otp.</span>
+<span class="pl-c1">location</span> ^<span class="pl-sr">~</span> /otp/data/ <span class="pl-c1">{</span> <span class="pl-c1">deny</span> all<span class="pl-c1">;</span> <span class="pl-c1">}</span>
+<span class="pl-c1">location</span> ^<span class="pl-sr">~</span> /otp/app/  <span class="pl-c1">{</span> <span class="pl-c1">deny</span> all<span class="pl-c1">;</span> <span class="pl-c1">}</span></pre></div>
+<div class="highlight highlight-source-shell" dir="auto"><pre class="notranslate"><span class="pl-c"><span class="pl-c">#</span> Back up the configuration (path depends on the system)</span>
+sudo cp -a /etc/nginx/sites-available/default /etc/nginx/sites-available/default.bak
+<span class="pl-c"><span class="pl-c">#</span> Test and reload</span>
+sudo nginx -t <span class="pl-k">&amp;&amp;</span> sudo systemctl reload nginx
+<span class="pl-c"><span class="pl-c">#</span> If something goes wrong: restore and reload</span>
+sudo cp -a /etc/nginx/sites-available/default.bak /etc/nginx/sites-available/default <span class="pl-k">&amp;&amp;</span> sudo systemctl reload nginx</pre></div>
+<p dir="auto">OTP-PWA delivers everything in <code class="notranslate">app/</code> itself through <code class="notranslate">index.php</code>, direct access is never needed. Even if the lock is missing nothing secret is there: the server knows no accounts.</p>
+<blockquote>
+<p dir="auto"><strong>Plesk and other servers with nginx in front of Apache:</strong> if "Serve static files directly by nginx" is on, nginx delivers files like <code class="notranslate">.txt</code>, <code class="notranslate">.html</code> or <code class="notranslate">.zip</code> past the <code class="notranslate">.htaccess</code>. Then either untick it or put the nginx lines above into "Additional nginx directives". Test: <code class="notranslate">https://your-domain.com/otp/data/index.html</code> must show "403", not an empty page (<code class="notranslate">data/</code> appears with the first update check).</p>
+</blockquote>
+<p dir="auto"><strong>Prefer doing it by hand?</strong> The release also has <code class="notranslate">otp-pwa-&lt;version&gt;.zip</code>. Upload the contents of the folder <code class="notranslate">otp-pwa/</code>, that is <code class="notranslate">index.php</code> <strong>and</strong> the folder <code class="notranslate">app/</code>, then continue with step 4.</p>
+<p dir="auto">There is no password for the server: the website accepts nothing and only shows the installation instructions in the browser.</p>
+<h2 dir="auto">On the phone</h2>
+<p dir="auto">In the browser the page only shows the instructions for your device. The program itself starts only as an installed app, so the vault never ends up in the browser by mistake.</p>
+<p dir="auto"><strong>iPhone:</strong> open the address in <strong>Safari</strong> (not in private mode), tap the Share icon, then "Add to Home Screen" and "Add". Start OTP-PWA from the Home Screen.</p>
+<p dir="auto"><strong>Android:</strong> open the address in Chrome, tap "Install app" (or "Install app" in the menu).</p>
+<p dir="auto"><strong>Computer:</strong> in Chrome or Edge click the install icon in the address bar, in Safari on the Mac "File" and "Add to Dock". Firefox cannot install apps.</p>
+<p dir="auto">Then: choose a master password, add accounts (scan the QR code with the camera, paste a link or secret) or import them. Turn on Face ID in the settings.</p>
+<h2 dir="auto">📖 More</h2>
+<p dir="auto"><strong><a  href="https://github.com/burnersen/OTP-PWA/blob/main/MANUAL.md" rel="noopener noreferrer">Full guide</a>:</strong> backup and restore, whether the data stays on the phone, security in detail, updating and structure.</p>
+<p dir="auto"><strong>Important:</strong> make an encrypted backup under <em>Export</em> regularly. Deleting the app from the home screen deletes the vault too.</p>
+<h2 dir="auto">☕ Support</h2>
+<p dir="auto">OTP-PWA is free and made in my spare time. If it helps you, a ⭐ or a <a  href="https://ko-fi.com/burnersen" rel="noopener noreferrer">coffee on Ko-fi</a> is very welcome, but completely optional.</p>
+<h2 dir="auto"><g-emoji class="g-emoji" alias="warning">⚠️</g-emoji> Disclaimer</h2>
+<p dir="auto">OTP-PWA is free hobby software without any warranty, at your own risk. Keep an independent backup of your two-factor secrets and the recovery codes of your accounts: a lost master password cannot be recovered. As far as the law allows, the author is not liable for any damages or data loss. See sections 15 and 16 of the <a  href="https://github.com/burnersen/OTP-PWA/blob/main/LICENSE" rel="noopener noreferrer">license</a>.</p>
+<h2 dir="auto">License</h2>
+<p dir="auto">GNU General Public License v3.0, see <a  href="https://github.com/burnersen/OTP-PWA/blob/main/LICENSE" rel="noopener noreferrer">LICENSE</a>. Included: <a  href="https://github.com/Daninet/hash-wasm" rel="noopener noreferrer">hash-wasm</a>, <a  href="https://paulmillr.com/noble/" rel="noopener noreferrer">@noble/ciphers and @noble/hashes</a>, <a  href="https://github.com/kazuhikoarase/qrcode-generator" rel="noopener noreferrer">qrcode-generator</a> (all MIT) and <a  href="https://github.com/cozmo/jsQR" rel="noopener noreferrer">jsQR</a> (Apache-2.0), see <code class="notranslate">app/assets/THIRD-PARTY-LICENSES.txt</code>.</p></div>
+</section>
+<section class="rels">
+<h2><span class="p">#</span> Releases</h2>
+<ul><li><a href="https://github.com/burnersen/OTP-PWA/releases/tag/v1.1.0" rel="noopener noreferrer">v1.1.0</a> <span class="muted">OTP-PWA 1.1.0</span> <time datetime="2026-11-19T05:00:18Z">19 Nov 2026</time></li><li><a href="https://github.com/burnersen/OTP-PWA/releases/tag/v1.0.1" rel="noopener noreferrer">v1.0.1</a> <span class="muted">OTP-PWA 1.0.1</span> <time datetime="2026-11-19T04:37:33Z">19 Nov 2026</time></li></ul>
+</section>
+</div></article>
+<dialog class="lightbox" aria-label="Screenshots">
+<img alt="">
+<p class="cap"></p>
+<button type="button" class="lb-prev" aria-label="Previous">‹</button>
+<button type="button" class="lb-next" aria-label="Next">›</button>
+<button type="button" class="lb-close" aria-label="Close">×</button>
+</dialog>
+</main>
+<footer class="foot"><div class="wrap">
+<p>© 2026 burnersen · <a href="/impressum/">Legal notice</a> · <a href="/datenschutz/">Privacy</a> · <a href="/kontakt.php?lang=en">Contact</a> · <a href="https://ko-fi.com/burnersen" rel="noopener noreferrer">Ko-fi</a></p>
+<p class="muted">All tools are free and come without warranty, use at your own risk. Updated: 22 Dec 2026</p>
+</div></footer>
+</body>
+</html>

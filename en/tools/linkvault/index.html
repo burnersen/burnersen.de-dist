@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LinkVault · burnersen@tech</title>
+<meta name="description" content="Your bookmarks, encrypted on your own server.">
+<link rel="canonical" href="https://tech.burnersen.de/en/tools/linkvault/">
+<link rel="alternate" hreflang="en" href="https://tech.burnersen.de/en/tools/linkvault/">
+<link rel="alternate" hreflang="de" href="https://tech.burnersen.de/tools/linkvault/">
+<meta name="color-scheme" content="dark light">
+<meta property="og:title" content="LinkVault">
+<meta property="og:description" content="Your bookmarks, encrypted on your own server.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tech.burnersen.de/en/tools/linkvault/">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+<script src="/assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="logo" href="/en/"><span class="u">burnersen</span><span class="at">@</span><span class="h">tech</span><span class="p">:~$</span><span class="cur" aria-hidden="true"></span></a>
+<nav aria-label="Navigation">
+<form class="nsearch" action="/en/" role="search"><input type="search" name="q" placeholder="⌕ Search" aria-label="Search tools" autocomplete="off" spellcheck="false"></form>
+<a href="/en/#tools">./tools</a>
+<a href="https://github.com/burnersen" rel="noopener noreferrer">github</a>
+<a class="lang" href="/tools/linkvault/" hreflang="de" lang="de">DE</a>
+</nav>
+</div></header>
+<main id="main">
+
+<article class="project"><div class="wrap">
+<p class="crumb"><a href="/en/#tools">← All tools</a></p>
+<header class="p-head">
+<p class="prompt"><span class="p">$</span> cat ./tools/linkvault</p>
+<h1>LinkVault</h1>
+<p class="lead">Your bookmarks, encrypted on your own server.</p>
+<p class="actions">
+<a class="btn primary" href="https://github.com/burnersen/LinkVault/releases/tag/LinkVault-3.7.0" rel="noopener noreferrer">⬇ Download latest release</a>
+<a class="btn" href="https://github.com/burnersen/LinkVault" rel="noopener noreferrer">View on GitHub</a>
+
+</p>
+<p class="starask"><span>Using LinkVault and happy with it? A ⭐ on GitHub is the easiest way to let me know. Stars are how other people find small projects like this one.</span> <a class="btn star" href="https://github.com/burnersen/LinkVault" rel="noopener noreferrer">★ Give it a star</a></p>
+</header>
+<dl class="facts"><div><dt>Version</dt><dd><a href="https://github.com/burnersen/LinkVault/releases/tag/LinkVault-3.7.0" rel="noopener noreferrer">LinkVault-3.7.0</a> <span class="muted">(13 Nov 2026)</span></dd></div><div><dt>Updated</dt><dd>19 Dec 2026</dd></div><div><dt>Runs on</dt><dd><span class="plat">Server</span></dd></div><div><dt>Downloads</dt><dd>8</dd></div><div><dt>Stars</dt><dd>★ 0</dd></div><div><dt>Language</dt><dd>PHP</dd></div><div><dt>License</dt><dd>AGPL-3.0</dd></div><div><dt>Topics</dt><dd><span class="topic">bookmark-manager</span> <span class="topic">bookmarks</span> <span class="topic">dashboard</span> <span class="topic">encryption</span> <span class="topic">flat-file</span> <span class="topic">link-manager</span> <span class="topic">minimalist</span> <span class="topic">no-database</span> <span class="topic">open-source</span> <span class="topic">php</span> <span class="topic">privacy</span> <span class="topic">self-hosted</span> <span class="topic">selfhosted</span> <span class="topic">single-file</span> <span class="topic">startpage</span></dd></div></dl>
+<section class="shots" aria-label="Screenshots">
+<h2><span class="p">#</span> Screenshots</h2>
+<ul class="gallery">
+<li><a class="shot" href="/img/linkvault/758b6b5b5bcdd1b1.png" data-caption="Overview of the keyboard shortcuts"><img src="/img/linkvault/758b6b5b5bcdd1b1.png" alt="Overview of the keyboard shortcuts" loading="lazy" decoding="async"></a></li>
+</ul>
+</section>
+<section class="readme">
+<h2><span class="p">#</span> Description</h2>
+
+<div class="md">
+
+<p dir="auto">A self-hosted bookmark manager in <strong>plain PHP</strong>, installed with one single file. No database, no dependencies, no build step, no requests to third-party servers. Every user's bookmarks are stored encrypted with AES-256-GCM, and the key that opens them is protected by that user's password.</p>
+<p dir="auto">Upload <code class="notranslate">linkvault-install.php</code>, open it in the browser, create the first account. That's the whole installation.</p>
+<blockquote>
+<p dir="auto">The interface is available in German and English (switchable in the app). The code comments are German.</p>
+</blockquote>
+<p dir="auto"><strong>Deutsche Fassung: <a  href="https://github.com/burnersen/LinkVault/blob/main/README.md" rel="noopener noreferrer">README.md</a></strong></p>
+<p dir="auto"><strong><a  href="https://tech.burnersen.de/en/tools/linkvault-en/" rel="noopener noreferrer">🌐 Website</a></strong> · <sub>🇩🇪 Auf Deutsch: <a  href="https://tech.burnersen.de/tools/linkvault/" rel="noopener noreferrer">tech.burnersen.de/tools/linkvault</a></sub></p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer" href="/img/linkvault/540152ff4785b053.png"><img src="/img/linkvault/540152ff4785b053.png" alt="LinkVault with sample entries" loading="lazy" decoding="async"></a></p>
+<p dir="auto"><em>Sample data, made up for the screenshot.</em></p>
+<blockquote>
+<p dir="auto"><g-emoji class="g-emoji" alias="warning">⚠️</g-emoji> <strong>Before you start:</strong> LinkVault is free hobby software without any warranty, and you use it at your own risk. Make your own <code class="notranslate">.lvbak</code> backups regularly and keep the recovery code safe. Details in the disclaimer at the end.</p>
+</blockquote>
+<h2 dir="auto">Requirements</h2>
+<ul dir="auto">
+<li>PHP 7.4 or newer (8.x recommended) with the <code class="notranslate">openssl</code> extension</li>
+<li>A web server that runs PHP (Apache works out of the box, Nginx needs one extra rule, see below)</li>
+<li><strong>HTTPS.</strong> Without it your password travels in clear text and the rest of this document is moot.</li>
+<li>Optional: <code class="notranslate">sodium</code> (sealed login history), <code class="notranslate">curl</code> (title fetch, link check), <code class="notranslate">dom</code> (bookmark import), <code class="notranslate">mbstring</code>, <code class="notranslate">intl</code></li>
+</ul>
+<h2 dir="auto">Installation</h2>
+<ol dir="auto">
+<li>Download <code class="notranslate">linkvault-install.php</code> from the <a  href="https://github.com/burnersen/LinkVault/releases/latest" rel="noopener noreferrer">latest release</a> and copy it into a directory on your web server.</li>
+<li>Make sure PHP may write to that directory (it creates <code class="notranslate">index.php</code>, the folder <code class="notranslate">app/</code> and later <code class="notranslate">data/</code> there).</li>
+<li>Open <code class="notranslate">linkvault-install.php</code> in the browser <strong>immediately</strong> and click "Install now". The file unpacks the program, deletes itself and redirects. Create the first account there. This account is the administrator.</li>
+<li>Check that <code class="notranslate">data/</code> is not reachable from outside (see "Protect the data directory").</li>
+<li>In <em>Tools → Account &amp; security</em>: create a recovery code and switch on two-factor login.</li>
+</ol>
+<blockquote>
+<p dir="auto">The first visitor who opens a freshly uploaded, not yet configured LinkVault becomes the administrator. Do step 3 right after uploading.</p>
+</blockquote>
+<p dir="auto"><strong>Prefer doing it by hand?</strong> The release also contains <code class="notranslate">linkvault-&lt;version&gt;.zip</code>. Unpack it and upload the contents of the folder <code class="notranslate">linkvault/</code>, that is <code class="notranslate">index.php</code> <strong>and</strong> the folder <code class="notranslate">app/</code>. If you clone the repository, those two are all you need.</p>
+<h3 dir="auto">Layout</h3>
+<pre class="notranslate"><code class="notranslate">index.php      entry point and settings
+app/lib/       functions (storage, accounts, encryption, login, outbound requests, import, interface)
+app/routes/    font, icon, manifest, favicons and all JSON actions
+app/views/     login page and main page (HTML, CSS, JavaScript)
+data/          created at first start, everything secret lives here
+</code></pre>
+<p dir="auto">The files in <code class="notranslate">app/</code> do nothing when requested directly, everything goes through <code class="notranslate">index.php</code>. On Apache an <code class="notranslate">.htaccess</code> locks the folder as well.</p>
+<h3 dir="auto">Protect the data directory</h3>
+<p dir="auto">LinkVault writes <code class="notranslate">.htaccess</code> files that block all access to <code class="notranslate">data/</code>. That works on Apache if <code class="notranslate">AllowOverride</code> is enabled. Nginx ignores <code class="notranslate">.htaccess</code>, so add this to your <code class="notranslate">server { }</code> block (the same snippet is written to <code class="notranslate">data/nginx-deny.conf</code>):</p>
+<div class="highlight highlight-source-nginx" dir="auto"><pre class="notranslate"><span class="pl-c1">location</span> ^<span class="pl-sr">~</span> /linkvault/data/ <span class="pl-c1">{</span>
+    <span class="pl-c1">deny</span> all<span class="pl-c1">;</span>
+    <span class="pl-k">return</span> <span class="pl-c1">404</span><span class="pl-c1">;</span>
+<span class="pl-c1">}</span></pre></div>
+<p dir="auto">The path has to match the folder LinkVault lives in, <code class="notranslate">/linkvault/</code> in this example. If it sits directly in the web root, use <code class="notranslate">location ^~ /data/ {</code>. If the path is wrong, the rule never matches and <code class="notranslate">data/</code> is open. LinkVault writes the matching path into <code class="notranslate">data/nginx-deny.conf</code> for you.</p>
+<p dir="auto">Test it. This must <strong>not</strong> return 200:</p>
+<div class="highlight highlight-source-shell" dir="auto"><pre class="notranslate">curl -sS -o /dev/null -w <span class="pl-s"><span class="pl-pds">'</span>%{http_code}\n<span class="pl-pds">'</span></span> https://your-domain.example/linkvault/data/lv_auth.json</pre></div>
+<p dir="auto">LinkVault checks this itself as well: if <code class="notranslate">data/</code> can be fetched from outside, the administrator gets a clear warning after signing in, every time, until the folder is locked.</p>
+<p dir="auto">Everything in <code class="notranslate">data/</code> is encrypted or hashed, so a leak is not an instant disaster. But it would hand an attacker the material for offline password guessing, and that is exactly what you don't want.</p>
+<h2 dir="auto">Updating</h2>
+<p dir="auto">Upload the new <code class="notranslate">linkvault-install.php</code> and open it. It detects the existing installation, replaces only <code class="notranslate">index.php</code> and <code class="notranslate">app/</code> and deletes itself again. <code class="notranslate">data/</code> stays untouched. Older data formats are migrated automatically at the next login.</p>
+<p dir="auto">By hand it works the same way: replace <code class="notranslate">index.php</code> and the folder <code class="notranslate">app/</code> with the new version.</p>
+<p dir="auto"><strong>Coming from 3.5.0 or older:</strong> Until then LinkVault was just <code class="notranslate">index.php</code>. Since then the folder <code class="notranslate">app/</code> belongs to it. If you only swap <code class="notranslate">index.php</code>, you get a message that <code class="notranslate">app/</code> is missing. Re-apply your own values for the constants at the top of <code class="notranslate">index.php</code> afterwards.</p>
+<h3 dir="auto">Building a release</h3>
+<p dir="auto">Only for people who want to distribute LinkVault themselves, nobody needs this to use it:</p>
+<div class="highlight highlight-source-shell" dir="auto"><pre class="notranslate">php tools/build-release.php</pre></div>
+<p dir="auto">This creates <code class="notranslate">dist/linkvault-install.php</code> and <code class="notranslate">dist/linkvault-&lt;version&gt;.zip</code>. In the repository a workflow does this: by button under <em>Actions → Release → Run workflow</em>, or automatically whenever a tag like <code class="notranslate">LinkVault-3.6.0</code> is pushed.</p>
+<h2 dir="auto">Never publish <code class="notranslate">data/</code></h2>
+<p dir="auto">The code contains no credentials, keys or personal data. Everything secret is created at first start and lives in <code class="notranslate">data/</code>. The <code class="notranslate">.gitignore</code> in this repository excludes it. Keep it that way.</p>
+<h2 dir="auto">Reporting security issues</h2>
+<p dir="auto">Please open an issue. If the problem is exploitable, describe it without a working exploit first.</p>
+<h2 dir="auto">📖 More</h2>
+<p dir="auto"><strong><a  href="https://github.com/burnersen/LinkVault/blob/main/MANUAL.md" rel="noopener noreferrer">Full guide</a>:</strong> all features and keyboard shortcuts, accounts and roles, how your data is protected (key structure, sessions, sign-in), what this does not protect against, backups and configuration.</p>
+<h2 dir="auto"><g-emoji class="g-emoji" alias="warning">⚠️</g-emoji> Disclaimer</h2>
+<p dir="auto">LinkVault is free hobby software provided as is, without any warranty, at your own risk. Make <code class="notranslate">.lvbak</code> backups regularly and keep the recovery code safe: without password and code nobody can restore the data. As far as the law allows, the author is not liable for damages or data loss. See sections 15 and 16 of the <a  href="https://github.com/burnersen/LinkVault/blob/main/LICENSE" rel="noopener noreferrer">license</a>.</p>
+<h2 dir="auto">License</h2>
+<p dir="auto">GNU Affero General Public License v3.0, see <a  href="https://github.com/burnersen/LinkVault/blob/main/LICENSE" rel="noopener noreferrer">LICENSE</a>. You may use, study, change and share LinkVault freely, privately or commercially. If you pass it on or sell it, changed or unchanged, you must do so under the same license and include the source. The same applies if you offer a modified version to others as a service over a network: you have to publish your source as well.</p>
+<h2 dir="auto">Credits</h2>
+<p dir="auto">Typeface: <a  href="https://github.com/rsms/inter" rel="noopener noreferrer">Inter</a> by Rasmus Andersson, SIL Open Font License 1.1, embedded as a subset.<br>
+CSS utilities generated with <a  href="https://tailwindcss.com" rel="noopener noreferrer">Tailwind CSS</a> (MIT License), embedded.</p></div>
+</section>
+<section class="rels">
+<h2><span class="p">#</span> Releases</h2>
+<ul><li><a href="https://github.com/burnersen/LinkVault/releases/tag/LinkVault-3.7.0" rel="noopener noreferrer">LinkVault-3.7.0</a> <span class="muted">LinkVault 3.7.0</span> <time datetime="2026-11-13T19:25:24Z">13 Nov 2026</time></li><li><a href="https://github.com/burnersen/LinkVault/releases/tag/LinkVault-3.6.0" rel="noopener noreferrer">LinkVault-3.6.0</a> <span class="muted">LinkVault 3.6.0</span> <time datetime="2026-11-13T19:07:52Z">13 Nov 2026</time></li><li><a href="https://github.com/burnersen/LinkVault/releases/tag/LinkVault-3.5.0" rel="noopener noreferrer">LinkVault-3.5.0</a> <span class="muted">First</span> <time datetime="2026-11-13T17:44:37Z">13 Nov 2026</time></li></ul>
+</section>
+</div></article>
+<dialog class="lightbox" aria-label="Screenshots">
+<img alt="">
+<p class="cap"></p>
+<button type="button" class="lb-prev" aria-label="Previous">‹</button>
+<button type="button" class="lb-next" aria-label="Next">›</button>
+<button type="button" class="lb-close" aria-label="Close">×</button>
+</dialog>
+</main>
+<footer class="foot"><div class="wrap">
+<p>© 2026 burnersen · <a href="/impressum/">Legal notice</a> · <a href="/datenschutz/">Privacy</a> · <a href="/kontakt.php?lang=en">Contact</a> · <a href="https://ko-fi.com/burnersen" rel="noopener noreferrer">Ko-fi</a></p>
+<p class="muted">All tools are free and come without warranty, use at your own risk. Updated: 22 Dec 2026</p>
+</div></footer>
+</body>
+</html>

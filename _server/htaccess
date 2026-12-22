@@ -1,0 +1,43 @@
+# tech.burnersen.de · wird von deploy.php in den Webordner gelegt, NICHT dort direkt ändern
+Options -Indexes -MultiViews
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+AddDefaultCharset utf-8
+
+<IfModule mod_headers.c>
+  Header always set Content-Security-Policy "default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; form-action 'self'; base-uri 'none'; frame-ancestors 'none'; manifest-src 'self'"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "DENY"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()"
+  Header always set Cross-Origin-Opener-Policy "same-origin"
+  Header always unset X-Powered-By
+  <FilesMatch "\.(html|php)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+  <FilesMatch "\.(css|js|svg)$">
+    Header set Cache-Control "public, max-age=3600"
+  </FilesMatch>
+  <FilesMatch "\.(png|jpe?g|gif|webp|avif|ico|woff2)$">
+    Header set Cache-Control "public, max-age=604800"
+  </FilesMatch>
+</IfModule>
+
+# PHP ist hier aus. Einzige Ausnahme: das Kontaktformular.
+<FilesMatch "\.(php\d?|phtml|phar|phps|inc|cgi|pl|py|sh)$">
+  Require all denied
+</FilesMatch>
+<Files "kontakt.php">
+  Require all granted
+</Files>
+<Files "build.json">
+  Require all denied
+</Files>
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  # alte englische WordPress-Adressen (/en/tools/name-en/) auf die neuen umleiten
+  RewriteRule ^en/tools/([a-z0-9._-]+)-en/?$ /en/tools/$1/ [R=301,L]
+  # WordPress gibt es nicht mehr
+  RewriteRule ^(wp-admin|wp-includes|wp-content|wp-json|xmlrpc\.php|wp-login\.php|feed|comments/feed)(/|$) - [G,L]
+</IfModule>

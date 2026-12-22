@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>vault-player · burnersen@tech</title>
+<meta name="description" content="Your encrypted cloud films, in any browser">
+<link rel="canonical" href="https://tech.burnersen.de/en/tools/vault-player/">
+<link rel="alternate" hreflang="en" href="https://tech.burnersen.de/en/tools/vault-player/">
+<link rel="alternate" hreflang="de" href="https://tech.burnersen.de/tools/vault-player/">
+<meta name="color-scheme" content="dark light">
+<meta property="og:title" content="vault-player">
+<meta property="og:description" content="Your encrypted cloud films, in any browser">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tech.burnersen.de/en/tools/vault-player/">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+<script src="/assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="logo" href="/en/"><span class="u">burnersen</span><span class="at">@</span><span class="h">tech</span><span class="p">:~$</span><span class="cur" aria-hidden="true"></span></a>
+<nav aria-label="Navigation">
+<form class="nsearch" action="/en/" role="search"><input type="search" name="q" placeholder="⌕ Search" aria-label="Search tools" autocomplete="off" spellcheck="false"></form>
+<a href="/en/#tools">./tools</a>
+<a href="https://github.com/burnersen" rel="noopener noreferrer">github</a>
+<a class="lang" href="/tools/vault-player/" hreflang="de" lang="de">DE</a>
+</nav>
+</div></header>
+<main id="main">
+
+<article class="project"><div class="wrap">
+<p class="crumb"><a href="/en/#tools">← All tools</a></p>
+<header class="p-head">
+<p class="prompt"><span class="p">$</span> cat ./tools/vault-player</p>
+<h1>vault-player</h1>
+<p class="lead">Your encrypted cloud films, in any browser</p>
+<p class="actions">
+<a class="btn primary" href="https://github.com/burnersen/vault-player/releases/tag/v0.7.1" rel="noopener noreferrer">⬇ Download latest release</a>
+<a class="btn" href="https://github.com/burnersen/vault-player" rel="noopener noreferrer">View on GitHub</a>
+
+</p>
+<p class="starask"><span>Using vault-player and happy with it? A ⭐ on GitHub is the easiest way to let me know. Stars are how other people find small projects like this one.</span> <a class="btn star" href="https://github.com/burnersen/vault-player" rel="noopener noreferrer">★ Give it a star</a></p>
+</header>
+<dl class="facts"><div><dt>Version</dt><dd><a href="https://github.com/burnersen/vault-player/releases/tag/v0.7.1" rel="noopener noreferrer">v0.7.1</a> <span class="muted">(6 Dec 2026)</span></dd></div><div><dt>Updated</dt><dd>19 Dec 2026</dd></div><div><dt>Runs on</dt><dd><span class="plat">Web-App</span><span class="plat">Server</span></dd></div><div><dt>Downloads</dt><dd>146</dd></div><div><dt>Stars</dt><dd>★ 0</dd></div><div><dt>Language</dt><dd>JavaScript</dd></div><div><dt>License</dt><dd>AGPL-3.0</dd></div><div><dt>Topics</dt><dd><span class="topic">agplv3</span> <span class="topic">encryption</span> <span class="topic">ffmpeg</span> <span class="topic">file-manager</span> <span class="topic">media-server</span> <span class="topic">mkv</span> <span class="topic">mp4</span> <span class="topic">php</span> <span class="topic">privacy</span> <span class="topic">pwa</span> <span class="topic">self-hosted</span> <span class="topic">subtitles</span> <span class="topic">vault</span> <span class="topic">video-player</span> <span class="topic">web-player</span></dd></div></dl>
+
+<section class="readme">
+<h2><span class="p">#</span> Description</h2>
+
+<div class="md"><div align="center" dir="auto">
+
+
+<p dir="auto"><strong>A web player for the vaults of a <a  href="https://github.com/burnersen/CryptBridge" rel="noopener noreferrer">CryptBridge</a> Linux server: sign in, open a vault, play, on the PC and the iPhone. Administrators also manage files, cut films and turn MKV into MP4.</strong> Plain PHP, one file to install, runs on simple web space or right on the server.</p>
+
+<p dir="auto"><strong><a  href="https://github.com/burnersen/vault-player/releases/latest" rel="noopener noreferrer">⬇️ Download the latest release</a></strong> · <strong><a  href="https://ko-fi.com/burnersen" rel="noopener noreferrer">☕ Buy me a coffee</a></strong></p>
+<p dir="auto"><strong>English</strong> · <a  href="https://github.com/burnersen/vault-player/blob/main/README.de.md" rel="noopener noreferrer">Deutsch</a></p>
+<p dir="auto"><em>Free for everyone, at home or at work. Open source under the <a href="#-license">AGPLv3</a>.</em></p>
+</div>
+<blockquote>
+<p dir="auto">💜 <strong>Using vault-player and happy with it?</strong> A ⭐ on GitHub is the easiest way to let me know,<br>
+and it does more than you'd think: stars are how other people find small projects like this one. Or<br>
+<a  href="https://github.com/burnersen/vault-player/issues/new" rel="noopener noreferrer">tell me what you use it for</a>, I read every message.<br>
+Thanks for being here!</p>
+</blockquote>
+<hr>
+<h2 dir="auto">⚡ 30 seconds, no manual</h2>
+<ol dir="auto">
+<li>Download <code class="notranslate">vault-player-install.php</code> from the <a  href="https://github.com/burnersen/vault-player/releases/latest" rel="noopener noreferrer">latest release</a>.</li>
+<li>Upload it into an empty folder of your web space and open it in the browser.</li>
+<li>Click "Install now", then create the first account. It is the administrator.</li>
+<li>On your CryptBridge server run <code class="notranslate">sudo cryptbridge player add</code>, type the address of this web player and paste the pairing code it shows into <em>Menu &gt; Servers &gt; Add a server</em>. Your vaults appear at once.</li>
+</ol>
+<p dir="auto">An update works the same way: upload the new installer into the same folder and open it. Your data stays untouched.</p>
+<h2 dir="auto">✨ What it does</h2>
+<ul dir="auto">
+<li><strong>Plays your films in the browser</strong>, straight from your CryptBridge server: no app, no download, no film goes through the web space. A big bar under the film: time line, 10 seconds back and ahead, previous and next file of the folder, sound, volume, speed, subtitles, picture in picture, full screen. On the desktop the keys too: Space, ← →, ↑ ↓, M, F, C, &lt; &gt;, N and P, and 1 to 9 jump to 10 to 90 % of the film; volume, speed and the subtitle language stay on the device. A tap on the time shows the time left or the time the film ends.</li>
+<li><strong>Comfort in the player, all optional</strong> (<em>Options</em> in the bar, off until you switch them on): play the next file of the folder by itself (with 8 seconds to cancel), a double tap on the left or right of the film skips 10 seconds on phones and tablets, after a pause of more than a minute the film goes on 3 seconds earlier, and a sleep timer pauses after 15 to 90 minutes or at the end of the file. On the lock screen, in the Control Center, with headphones and media keys you see the file and can pause and skip. In the picture viewer a swipe goes to the picture before or after.</li>
+<li><strong>Throw out what is bad, right in the player</strong>: <em>Delete</em> twice (or Delete twice on the keyboard) deletes the film and the next one starts.</li>
+<li><strong>An app on every device (PWA)</strong>: <em>Menu &gt; Install as app</em> puts it on the home screen of the phone or, in Chrome and Edge, into a window of its own on the desktop, with its own icon, without the bars of the browser. Needs https.</li>
+<li><strong>On the iPhone and iPad too</strong>: made for small screens and touch, plays inline, can be added to the home screen. It tells you plainly when a file cannot play there (MKV, AC-3 sound) and turns it into MP4 with one click.</li>
+<li><strong>Continue watching</strong>: every account remembers where it stopped, on every device; the start page lists the films you have not finished; past 90 % a film counts as seen and leaves the list. Take one out with its ×, or fold the whole row away.</li>
+<li><strong>Like a file manager</strong>: a row <em>Up to …</em> always sits over the files and stays in sight while you scroll. On the desktop: arrow keys through the list, Enter opens, Backspace or Alt+↑ goes one folder up, <code class="notranslate">/</code> jumps into the search.</li>
+<li><strong>Search</strong>: parts of a name are enough, in the order you type them; case, accents and dots do not matter (<code class="notranslate">break bad</code> finds <code class="notranslate">Breaking.Bad.S01E01.mkv</code>). In this folder, or with one click through the <strong>whole vault</strong> with all subfolders (at the top of a server through all its vaults): folders on top, sorted like a folder, each hit with its folder. Close the player or press back, and the hits are still there; <em>Open the folder</em> in the player goes to where the file lies.</li>
+<li><strong>Subtitles</strong> next to the film (<code class="notranslate">Film.srt</code>, <code class="notranslate">Film.vtt</code>, <code class="notranslate">Film.de.srt</code>) are shown by themselves.</li>
+<li><strong>Load videos from the internet</strong> (administrators): paste the address of a video file or of a page of a video portal, and your server loads it straight into the folder, also with the page closed. Only a real video of at least 5 MB arrives; a failed download leaves nothing behind. For videos you only see when logged in, save the portal's login once under <em>Portal logins</em> (see <a  href="https://github.com/burnersen/vault-player/blob/main/MANUAL.md#-browser-extension-cookiestxt" rel="noopener noreferrer">the browser extension</a>). Needs CryptBridge 0.18.0 or newer.</li>
+<li><strong>Your folders your way</strong>: list, compact table or big tiles, sorted by name, date, size or type; folders stay on top and "Episode 2" comes before "Episode 10". Every device keeps your choice.</li>
+<li><strong>Two kinds of accounts</strong>: users only watch; administrators also create folders, rename, move, upload (large files in parts, an interrupted upload goes on where it stopped) and delete, also in the hits of a search, several at once (<em>Choose several</em>) and with Delete pressed twice.</li>
+<li><strong>You decide what every account sees</strong>: tick folders and single films per account, everything there is or nothing. Go into a folder as in the file manager and leave single subfolders or films out; every folder shows whether it is shared, partly or hidden. A ticked folder brings its films along, also new ones; a folder made later stays hidden until you tick it. Renaming or moving keeps the ticks. New accounts see nothing until you choose.</li>
+<li><strong>Deleting is for good, your cloud keeps a copy</strong>: from CryptBridge 0.19.0 on, <em>Delete</em> removes files and folders at once (twice to tap or press, or a question in the menu); clouds like pCloud keep them in their own trash for a while, from where you restore them. <em>Read afresh</em> in a folder makes the server read it fresh from the cloud, so a restored file shows up at once. A file the server still uploads to the cloud says so in the list; renaming, moving or deleting it waits until it is done. What is still in the old trash of a vault can be restored or emptied under <em>Trash</em>; with an older CryptBridge, deleting moves into that trash as before, with <em>Undo</em> for 10 seconds.</li>
+<li><strong>Cut films without loss of quality</strong>: mark the parts to keep or to remove and see them on a bar under the film (green stays, red goes, drag the edges, tap to jump), the server cuts them with ffmpeg (no re-encoding, done in seconds) and saves <code class="notranslate">Film-cut.mp4</code>; the original can go to the trash right away. <strong>MKV to MP4</strong> in one click the same way.</li>
+<li><strong>Several servers</strong> in one web player, and German or English, light, dark or black (pure black for OLED screens), or like the system, switchable at any time with one button in the bar. The whole web player follows the choice: pages, settings, the player, cutting.</li>
+<li><strong>Your data stays yours:</strong> nothing is loaded from other servers, no tracking. The browser talks only to this web player and to your own CryptBridge server.</li>
+</ul>
+<h2 dir="auto">💻 Requirements</h2>
+<p dir="auto">PHP 7.4 or newer with <code class="notranslate">pdo_sqlite</code> and <code class="notranslate">openssl</code> (on almost every web space), and a <a  href="https://github.com/burnersen/CryptBridge" rel="noopener noreferrer">CryptBridge</a> Linux server, version 0.17.0 or newer, with its vaults. Cutting and converting need ffmpeg on that server; CryptBridge installs it. Loading from the internet needs CryptBridge 0.18.0 or newer (with yt-dlp for video portals, which it installs). Apache reads the shipped <code class="notranslate">.htaccess</code> files; on nginx deny access to <code class="notranslate">app/</code> and <code class="notranslate">data/</code> in the server settings. HTTPS strongly recommended.</p>
+<h2 dir="auto">📖 More</h2>
+<p dir="auto"><strong><a  href="https://github.com/burnersen/vault-player/blob/main/MANUAL.md" rel="noopener noreferrer">Full guide</a>:</strong> the two ways to run it, what plays, security, the browser extension for cookies.txt, where the files live, and building it yourself.</p>
+<h2 dir="auto">📜 License</h2>
+<p dir="auto">AGPL-3.0-only, see <a  href="https://github.com/burnersen/vault-player/blob/main/LICENSE" rel="noopener noreferrer">LICENSE</a>. Free to use, at home and at work. If you run a changed version for others over the network, you have to offer them its source code.</p>
+<h2 dir="auto">💬 Feedback</h2>
+<p dir="auto">Found a bug or have an idea? <a  href="https://github.com/burnersen/vault-player/issues" rel="noopener noreferrer">Open an issue</a>. Please say what you did, what happened, and the lines of <code class="notranslate">data/logs/app.log</code> from that moment.</p></div>
+</section>
+<section class="rels">
+<h2><span class="p">#</span> Releases</h2>
+<ul><li><a href="https://github.com/burnersen/vault-player/releases/tag/v0.7.1" rel="noopener noreferrer">v0.7.1</a> <span class="muted">vault-player 0.7.1</span> <time datetime="2026-12-06T10:03:19Z">6 Dec 2026</time></li><li><a href="https://github.com/burnersen/vault-player/releases/tag/v0.7.0" rel="noopener noreferrer">v0.7.0</a> <span class="muted">vault-player 0.7.0</span> <time datetime="2026-12-06T09:40:46Z">6 Dec 2026</time></li><li><a href="https://github.com/burnersen/vault-player/releases/tag/v0.6.0" rel="noopener noreferrer">v0.6.0</a> <span class="muted">vault-player 0.6.0</span> <time datetime="2026-12-06T08:57:28Z">6 Dec 2026</time></li><li><a href="https://github.com/burnersen/vault-player/releases/tag/v0.5.4" rel="noopener noreferrer">v0.5.4</a> <span class="muted">vault-player 0.5.4</span> <time datetime="2026-12-05T13:23:38Z">5 Dec 2026</time></li><li><a href="https://github.com/burnersen/vault-player/releases/tag/v0.5.3" rel="noopener noreferrer">v0.5.3</a> <span class="muted">vault-player 0.5.3</span> <time datetime="2026-12-05T13:12:39Z">5 Dec 2026</time></li><li><a href="https://github.com/burnersen/vault-player/releases/tag/v0.5.2" rel="noopener noreferrer">v0.5.2</a> <span class="muted">vault-player 0.5.2</span> <time datetime="2026-12-05T13:03:34Z">5 Dec 2026</time></li></ul>
+</section>
+</div></article>
+<dialog class="lightbox" aria-label="Screenshots">
+<img alt="">
+<p class="cap"></p>
+<button type="button" class="lb-prev" aria-label="Previous">‹</button>
+<button type="button" class="lb-next" aria-label="Next">›</button>
+<button type="button" class="lb-close" aria-label="Close">×</button>
+</dialog>
+</main>
+<footer class="foot"><div class="wrap">
+<p>© 2026 burnersen · <a href="/impressum/">Legal notice</a> · <a href="/datenschutz/">Privacy</a> · <a href="/kontakt.php?lang=en">Contact</a> · <a href="https://ko-fi.com/burnersen" rel="noopener noreferrer">Ko-fi</a></p>
+<p class="muted">All tools are free and come without warranty, use at your own risk. Updated: 22 Dec 2026</p>
+</div></footer>
+</body>
+</html>
