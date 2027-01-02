@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TunnelSwitch · burnersen@tech</title>
+<meta name="description" content="Mit der Adresse deines eigenen Servers ins Internet, per Schalter">
+<link rel="canonical" href="https://tech.burnersen.de/tools/tunnelswitch/">
+<link rel="alternate" hreflang="de" href="https://tech.burnersen.de/tools/tunnelswitch/">
+<link rel="alternate" hreflang="en" href="https://tech.burnersen.de/en/tools/tunnelswitch/">
+<meta name="color-scheme" content="dark light">
+<meta property="og:title" content="TunnelSwitch">
+<meta property="og:description" content="Mit der Adresse deines eigenen Servers ins Internet, per Schalter">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tech.burnersen.de/tools/tunnelswitch/">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+<script src="/assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="top"><div class="wrap">
+<a class="logo" href="/"><span class="u">burnersen</span><span class="at">@</span><span class="h">tech</span><span class="p">:~$</span><span class="cur" aria-hidden="true"></span></a>
+<nav aria-label="Navigation">
+<form class="nsearch" action="/" role="search"><input type="search" name="q" placeholder="⌕ Suchen" aria-label="Tools durchsuchen" autocomplete="off" spellcheck="false"></form>
+<a href="/#tools">./tools</a>
+<a href="https://github.com/burnersen" rel="noopener noreferrer">github</a>
+<a class="lang" href="/en/tools/tunnelswitch/" hreflang="en" lang="en">EN</a>
+</nav>
+</div></header>
+<main id="main">
+
+<article class="project"><div class="wrap">
+<p class="crumb"><a href="/#tools">← Alle Tools</a></p>
+<header class="p-head">
+<p class="prompt"><span class="p">$</span> cat ./tools/tunnelswitch</p>
+<h1>TunnelSwitch</h1>
+<p class="lead">Mit der Adresse deines eigenen Servers ins Internet, per Schalter</p>
+<p class="actions">
+<a class="btn primary" href="https://github.com/burnersen/TunnelSwitch/releases/tag/v0.1.0" rel="noopener noreferrer">⬇ Neueste Version herunterladen</a>
+<a class="btn" href="https://github.com/burnersen/TunnelSwitch" rel="noopener noreferrer">Auf GitHub ansehen</a>
+
+</p>
+<p class="starask"><span>Gefällt dir TunnelSwitch? Ein ⭐ auf GitHub ist die einfachste Art, mir das zu sagen. Sterne sind der Weg, über den andere kleine Projekte wie dieses finden.</span> <a class="btn star" href="https://github.com/burnersen/TunnelSwitch" rel="noopener noreferrer">★ Stern geben</a></p>
+</header>
+<dl class="facts"><div><dt>Version</dt><dd><a href="https://github.com/burnersen/TunnelSwitch/releases/tag/v0.1.0" rel="noopener noreferrer">v0.1.0</a> <span class="muted">(27.12.2026)</span></dd></div><div><dt>Aktualisiert</dt><dd>27.12.2026</dd></div><div><dt>Downloads</dt><dd>36</dd></div><div><dt>Sterne</dt><dd>★ 0</dd></div><div><dt>Sprache</dt><dd>Go</dd></div><div><dt>Lizenz</dt><dd>GPL-3.0</dd></div></dl>
+
+<section class="readme">
+<h2><span class="p">#</span> Beschreibung</h2>
+
+<div class="md"><div align="center" dir="auto">
+
+
+
+<p dir="auto">Ein kleines Windows-Programm, das einen SSH-Tunnel zu einem Server deiner Wahl öffnet und dir eine Adresse für den Browser gibt. Eine EXE, nichts zu installieren.</p>
+<p dir="auto"><strong><a  href="https://github.com/burnersen/TunnelSwitch/releases/latest" rel="noopener noreferrer">⬇️ Herunterladen</a></strong> · <strong><a  href="https://github.com/burnersen/TunnelSwitch/blob/main/ANLEITUNG.md" rel="noopener noreferrer">📖 Anleitung</a></strong> · <strong><a  href="https://ko-fi.com/burnersen" rel="noopener noreferrer">☕ Kaffee ausgeben</a></strong></p>
+<a target="_blank" rel="noopener noreferrer" href="/img/tunnelswitch/3ce62cee1308eb81.png"><img src="/img/tunnelswitch/3ce62cee1308eb81.png" alt="TunnelSwitch mit einem verbundenen Server: die Adresse für den Browser, die Adresse, die Webseiten sehen, und sein Remotedesktop" width="760" loading="lazy" decoding="async"></a>
+</div>
+<h2 id="-in-30-sekunden" dir="auto">⚡ In 30 Sekunden</h2>
+<ol dir="auto">
+<li><code class="notranslate">TunnelSwitch.exe</code> herunterladen und starten. Es fragt, in welchem Browser seine Seite aufgehen soll, das Symbol sitzt unten rechts in der Taskleiste.</li>
+<li><strong>Server hinzufügen</strong>: Adresse eingeben, Fingerabdruck vergleichen, einmal anmelden.</li>
+<li><strong>Browser durch den Tunnel öffnen</strong>. Webseiten sehen jetzt die Adresse deines Servers.</li>
+</ol>
+<h2 id="-was-es-kann" dir="auto">✨ Was es kann</h2>
+<ul dir="auto">
+<li><strong>Jeder Server, den du per SSH erreichst</strong>, auch mehrere gleichzeitig, jeder mit eigenem Schalter.</li>
+<li><strong>Jeder Browser:</strong> ein Fenster mit eigenen Logins per Klick (Chrome, Edge, Firefox, Brave, Vivaldi und andere), oder du trägst die Adresse <code class="notranslate">127.0.0.1:1080</code> in den Browser oder das Programm deiner Wahl ein. SOCKS5 und HTTP, ohne Passwort.</li>
+<li><strong>Dein normaler Firefox:</strong> eine <a  href="https://github.com/burnersen/TunnelSwitch/blob/main/extension/src" rel="noopener noreferrer">kleine Erweiterung</a> stellt ihn mit einem Klick auf den Server um und wieder zurück. Sie darf nur die Proxy-Einstellung ändern, sonst nichts: kein Zugriff auf Seiten, keine Daten.</li>
+<li><strong>Alles andere bleibt, wie es ist:</strong> Nur was die Adresse benutzt, geht durch den Tunnel.</li>
+<li><strong>Nichts geht daran vorbei:</strong> Ist der Tunnel aus, lehnt die Adresse ab, statt direkt rauszugehen.</li>
+<li><strong>Remotedesktop ohne offenen Port:</strong> der Remotedesktop, eine Webseite oder ein anderer Dienst des Servers, nur auf deinem PC.</li>
+<li><strong>Ein Benutzer auf dem Server, der nur tunneln darf</strong>, beim ersten Anmelden für dich angelegt. Oder eine vorhandene Anmeldung, auch root. Oder du fügst die Befehle selbst ein.</li>
+<li><strong>Verbindet von selbst neu</strong> nach Standby, WLAN-Wechsel oder Neustart des Servers.</li>
+<li><strong>Updates per Klick,</strong> vor dem Tausch geprüft, die vorherige Version bleibt als Sicherung da.</li>
+<li><strong>Deutsch und Englisch.</strong></li>
+</ul>
+<h2 id="-voraussetzungen" dir="auto">💻 Voraussetzungen</h2>
+<ul dir="auto">
+<li>Windows 10 oder 11 (x64 oder ARM64), keine Adminrechte.</li>
+<li>Ein Server mit SSH, zum Beispiel ein kleiner Linux-Server. TunnelSwitch bringt keinen Server mit und ist kein VPN-Dienst.</li>
+</ul>
+<p dir="auto"><strong>Windows SmartScreen</strong> warnt vielleicht, weil die Dateien noch nicht digital signiert sind. Wähle „Weitere Informationen“ und dann „Trotzdem ausführen“. Jede Version wird von GitHub Actions aus diesem Repository gebaut, die Prüfsummen stehen in <code class="notranslate">SHA256SUMS.txt</code>.</p>
+<p dir="auto">Alles Weitere steht in der <a  href="https://github.com/burnersen/TunnelSwitch/blob/main/ANLEITUNG.md" rel="noopener noreferrer">Anleitung</a>. Lizenz: GPL-3.0-only (<a  href="https://github.com/burnersen/TunnelSwitch/blob/main/LICENSE" rel="noopener noreferrer">LICENSE</a>), ohne Gewähr. Fehler oder Idee? <a  href="https://github.com/burnersen/TunnelSwitch/issues" rel="noopener noreferrer">Schreib ein Issue</a>.</p></div>
+</section>
+<section class="rels">
+<h2><span class="p">#</span> Versionen</h2>
+<ul><li><a href="https://github.com/burnersen/TunnelSwitch/releases/tag/v0.1.0" rel="noopener noreferrer">v0.1.0</a> <span class="muted">TunnelSwitch 0.1.0</span> <time datetime="2026-12-27T12:51:47Z">27.12.2026</time></li><li><a href="https://github.com/burnersen/TunnelSwitch/releases/tag/v0.1.0-beta.3" rel="noopener noreferrer">v0.1.0-beta.3</a> <span class="muted">TunnelSwitch 0.1.0-beta.3</span> <time datetime="2026-12-27T12:15:00Z">27.12.2026</time> <span class="topic">Vorabversion</span></li><li><a href="https://github.com/burnersen/TunnelSwitch/releases/tag/v0.1.0-beta.2" rel="noopener noreferrer">v0.1.0-beta.2</a> <span class="muted">TunnelSwitch 0.1.0-beta.2</span> <time datetime="2026-12-27T11:22:06Z">27.12.2026</time> <span class="topic">Vorabversion</span></li><li><a href="https://github.com/burnersen/TunnelSwitch/releases/tag/v0.1.0-beta.1" rel="noopener noreferrer">v0.1.0-beta.1</a> <span class="muted">TunnelSwitch 0.1.0-beta.1</span> <time datetime="2026-12-27T11:03:54Z">27.12.2026</time> <span class="topic">Vorabversion</span></li></ul>
+</section>
+</div></article>
+<dialog class="lightbox" aria-label="Screenshots">
+<img alt="">
+<p class="cap"></p>
+<button type="button" class="lb-prev" aria-label="Zurück">‹</button>
+<button type="button" class="lb-next" aria-label="Weiter">›</button>
+<button type="button" class="lb-close" aria-label="Schließen">×</button>
+</dialog>
+</main>
+<footer class="foot"><div class="wrap">
+<p>© 2027 burnersen · <a href="/impressum/">Impressum</a> · <a href="/datenschutz/">Datenschutz</a> · <a href="/kontakt.php">Kontakt</a> · <a href="https://ko-fi.com/burnersen" rel="noopener noreferrer">Ko-fi</a></p>
+<p class="muted">Alle Tools sind kostenlos und ohne Gewähr, Nutzung auf eigene Gefahr. Stand: 02.01.2027</p>
+</div></footer>
+</body>
+</html>

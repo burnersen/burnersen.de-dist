@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>xrdp-xfce · burnersen@tech</title>
+<meta name="description" content="Macht aus einem Ubuntu-Server einen Desktop, den du per RDP von überall erreichst">
+<link rel="canonical" href="https://tech.burnersen.de/tools/xrdp-xfce/">
+<link rel="alternate" hreflang="de" href="https://tech.burnersen.de/tools/xrdp-xfce/">
+<link rel="alternate" hreflang="en" href="https://tech.burnersen.de/en/tools/xrdp-xfce/">
+<meta name="color-scheme" content="dark light">
+<meta property="og:title" content="xrdp-xfce">
+<meta property="og:description" content="Macht aus einem Ubuntu-Server einen Desktop, den du per RDP von überall erreichst">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tech.burnersen.de/tools/xrdp-xfce/">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+<script src="/assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="top"><div class="wrap">
+<a class="logo" href="/"><span class="u">burnersen</span><span class="at">@</span><span class="h">tech</span><span class="p">:~$</span><span class="cur" aria-hidden="true"></span></a>
+<nav aria-label="Navigation">
+<form class="nsearch" action="/" role="search"><input type="search" name="q" placeholder="⌕ Suchen" aria-label="Tools durchsuchen" autocomplete="off" spellcheck="false"></form>
+<a href="/#tools">./tools</a>
+<a href="https://github.com/burnersen" rel="noopener noreferrer">github</a>
+<a class="lang" href="/en/tools/xrdp-xfce/" hreflang="en" lang="en">EN</a>
+</nav>
+</div></header>
+<main id="main">
+
+<article class="project"><div class="wrap">
+<p class="crumb"><a href="/#tools">← Alle Tools</a></p>
+<header class="p-head">
+<p class="prompt"><span class="p">$</span> cat ./tools/xrdp-xfce</p>
+<h1>xrdp-xfce</h1>
+<p class="lead">Macht aus einem Ubuntu-Server einen Desktop, den du per RDP von überall erreichst</p>
+<p class="actions">
+<a class="btn primary" href="https://github.com/burnersen/xrdp-xfce/releases/tag/v1.0.0" rel="noopener noreferrer">⬇ Neueste Version herunterladen</a>
+<a class="btn" href="https://github.com/burnersen/xrdp-xfce" rel="noopener noreferrer">Auf GitHub ansehen</a>
+
+</p>
+<p class="starask"><span>Gefällt dir xrdp-xfce? Ein ⭐ auf GitHub ist die einfachste Art, mir das zu sagen. Sterne sind der Weg, über den andere kleine Projekte wie dieses finden.</span> <a class="btn star" href="https://github.com/burnersen/xrdp-xfce" rel="noopener noreferrer">★ Stern geben</a></p>
+</header>
+<dl class="facts"><div><dt>Version</dt><dd><a href="https://github.com/burnersen/xrdp-xfce/releases/tag/v1.0.0" rel="noopener noreferrer">v1.0.0</a> <span class="muted">(28.12.2026)</span></dd></div><div><dt>Aktualisiert</dt><dd>31.12.2026</dd></div><div><dt>Läuft auf</dt><dd><span class="plat">Linux</span></dd></div><div><dt>Downloads</dt><dd>14</dd></div><div><dt>Sterne</dt><dd>★ 0</dd></div><div><dt>Sprache</dt><dd>Shell</dd></div><div><dt>Lizenz</dt><dd>MIT</dd></div><div><dt>Themen</dt><dd><span class="topic">bash</span> <span class="topic">fail2ban</span> <span class="topic">installer</span> <span class="topic">linux</span> <span class="topic">moonlight</span> <span class="topic">rdp</span> <span class="topic">remote-desktop</span> <span class="topic">sunshine</span> <span class="topic">ubuntu</span> <span class="topic">ufw</span> <span class="topic">vps</span> <span class="topic">xcfe</span> <span class="topic">xrdp</span></dd></div></dl>
+<section class="shots" aria-label="Screenshots">
+<h2><span class="p">#</span> Screenshots</h2>
+<ul class="gallery">
+<li><a class="shot" href="/img/xrdp-xfce/29c83917a3ed1cc9.png" data-caption="desktop de"><img src="/img/xrdp-xfce/29c83917a3ed1cc9.png" alt="desktop de" loading="lazy" decoding="async"></a></li>
+</ul>
+</section>
+<section class="readme">
+<h2><span class="p">#</span> Beschreibung</h2>
+
+<div class="md">
+
+
+<p dir="auto">xrdp-xfce richtet auf deinem Ubuntu-Server einen vollständigen Desktop ein, den du mit jedem RDP-Programm öffnest. Fenster zumachen, an einem anderen Gerät weitermachen, alles ist noch offen.</p>
+<p dir="auto">Ein Script stellt ein paar Fragen und richtet dann XFCE, XRDP, den Desktop-Benutzer, Browser, Firewall und fail2ban ein. Gedacht für ein frisches Ubuntu, zum Beispiel auf einem VPS.</p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer" href="/img/xrdp-xfce/29c83917a3ed1cc9.png"><img src="/img/xrdp-xfce/29c83917a3ed1cc9.png" alt="XFCE-Desktop auf einem Ubuntu-Server, geöffnet über RDP, mit Dateimanager und Terminal" loading="lazy" decoding="async"></a></p>
+<blockquote>
+<p dir="auto"><g-emoji class="g-emoji" alias="warning">⚠️</g-emoji> <strong>Vorher lesen:</strong> Das hier ist kostenlose Hobby-Software ohne jede Garantie, du nutzt sie auf eigene Gefahr. Das Script läuft als root und ändert Firewall, SSH, Benutzerkonten und Dienste. Nimm einen frischen Server und halte dir einen zweiten Zugang offen, etwa die Web-Konsole deines Anbieters. Mehr dazu in der <a  href="https://github.com/burnersen/xrdp-xfce/blob/main/LICENSE" rel="noopener noreferrer">Lizenz</a> und im Handbuch.</p>
+</blockquote>
+<h2 id="was-es-macht" dir="auto">Was es macht</h2>
+<ul dir="auto">
+<li><strong>XFCE-Desktop über RDP</strong> auf einem Port deiner Wahl, mit <strong>dauerhaften Sitzungen</strong>: von jedem Gerät verbinden, alles läuft noch.</li>
+<li><strong>Kein Aussperren mehr:</strong> Ein eingefrorener, kaputter oder verwaister Desktop wird beim Login repariert oder ersetzt, ganz ohne Befehle über SSH.</li>
+<li><strong>Von Anfang an abgesichert:</strong> Die Firewall steht, bevor XRDP startet. RDP geht auf Wunsch nur von einer IP-Adresse, fail2ban schützt SSH und XRDP, dein SSH-Port wird erkannt und bleibt offen.</li>
+<li><strong>Sofort benutzbar:</strong> Chrome oder Chromium, Firefox direkt von Mozilla (kein Snap), AppImages, Ton über RDP, auf Wunsch JDownloader 2, schnellere Namensserver und Updates beim Booten statt während der Arbeit.</li>
+</ul>
+<p dir="auto">Läuft auf <strong>Ubuntu 20.04 und neuer</strong> (getestet auf 24.04 und 26.04), amd64 und arm64.</p>
+<h2 id="installation" dir="auto">Installation</h2>
+<p dir="auto">Als root (falls nötig vorher <code class="notranslate">sudo -i</code>, als eigener Schritt):</p>
+<div class="highlight highlight-source-shell" dir="auto"><pre class="notranslate">curl -fsSLo install.sh https://raw.githubusercontent.com/burnersen/xrdp-xfce/refs/heads/main/install.sh
+bash install.sh</pre></div>
+<p dir="auto">Erst kommen alle Fragen, danach wird etwas geändert. Während der Fragen kannst du also gefahrlos mit <code class="notranslate">Strg+C</code> abbrechen. Bei wackliger Verbindung vorher <code class="notranslate">tmux</code> starten. Danach den Server neu starten und mit einem RDP-Programm zu <code class="notranslate">SERVER_IP:PORT</code> verbinden.</p>
+<h2 id="weitere-scripte" dir="auto">Weitere Scripte</h2>
+<p dir="auto">Alle werden genauso geladen und gestartet wie <code class="notranslate">install.sh</code>.</p>
+<markdown-accessiblity-table><table role="table">
+<thead>
+<tr>
+<th>Script</th>
+<th>Wofür</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code class="notranslate">german.sh</code></td>
+<td>Deutsche Sprache, Tastatur und Zeitzone. Nach <code class="notranslate">install.sh</code> ausführen</td>
+</tr>
+<tr>
+<td><code class="notranslate">sunshine.sh</code></td>
+<td>Zweiter Desktop für flüssige Videos über Moonlight. Zuletzt ausführen</td>
+</tr>
+<tr>
+<td><code class="notranslate">ssh-port.sh</code></td>
+<td>SSH sicher auf einen anderen Port legen</td>
+</tr>
+<tr>
+<td><code class="notranslate">tuning.sh</code></td>
+<td>Sitzungsreparatur, Ton, Swap und echte Browser auf einem schon laufenden Server nachrüsten</td>
+</tr>
+<tr>
+<td><code class="notranslate">firefox.sh</code></td>
+<td>Firefox reparieren, wenn Erweiterungen und Lesezeichen verschwunden sind</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto">Alles Weitere steht im <strong><a  href="https://github.com/burnersen/xrdp-xfce/blob/main/MANUAL.md" rel="noopener noreferrer">ausführlichen Handbuch</a></strong> (Englisch).</p>
+<h2 id="lizenz" dir="auto">Lizenz</h2>
+<p dir="auto"><a  href="https://github.com/burnersen/xrdp-xfce/blob/main/LICENSE" rel="noopener noreferrer">MIT</a>. Kostenlose Hobby-Software, ohne Garantie und auf eigene Gefahr.</p></div>
+</section>
+<section class="rels">
+<h2><span class="p">#</span> Versionen</h2>
+<ul><li><a href="https://github.com/burnersen/xrdp-xfce/releases/tag/v1.0.0" rel="noopener noreferrer">v1.0.0</a> <span class="muted">xrdp-xfce 1.0.0</span> <time datetime="2026-12-28T18:09:47Z">28.12.2026</time></li></ul>
+</section>
+</div></article>
+<dialog class="lightbox" aria-label="Screenshots">
+<img alt="">
+<p class="cap"></p>
+<button type="button" class="lb-prev" aria-label="Zurück">‹</button>
+<button type="button" class="lb-next" aria-label="Weiter">›</button>
+<button type="button" class="lb-close" aria-label="Schließen">×</button>
+</dialog>
+</main>
+<footer class="foot"><div class="wrap">
+<p>© 2027 burnersen · <a href="/impressum/">Impressum</a> · <a href="/datenschutz/">Datenschutz</a> · <a href="/kontakt.php">Kontakt</a> · <a href="https://ko-fi.com/burnersen" rel="noopener noreferrer">Ko-fi</a></p>
+<p class="muted">Alle Tools sind kostenlos und ohne Gewähr, Nutzung auf eigene Gefahr. Stand: 02.01.2027</p>
+</div></footer>
+</body>
+</html>

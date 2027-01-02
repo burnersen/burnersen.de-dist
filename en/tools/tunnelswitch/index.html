@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TunnelSwitch · burnersen@tech</title>
+<meta name="description" content="Use the internet with the address of your own server, at the flick of a switch">
+<link rel="canonical" href="https://tech.burnersen.de/en/tools/tunnelswitch/">
+<link rel="alternate" hreflang="en" href="https://tech.burnersen.de/en/tools/tunnelswitch/">
+<link rel="alternate" hreflang="de" href="https://tech.burnersen.de/tools/tunnelswitch/">
+<meta name="color-scheme" content="dark light">
+<meta property="og:title" content="TunnelSwitch">
+<meta property="og:description" content="Use the internet with the address of your own server, at the flick of a switch">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tech.burnersen.de/en/tools/tunnelswitch/">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+<script src="/assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="logo" href="/en/"><span class="u">burnersen</span><span class="at">@</span><span class="h">tech</span><span class="p">:~$</span><span class="cur" aria-hidden="true"></span></a>
+<nav aria-label="Navigation">
+<form class="nsearch" action="/en/" role="search"><input type="search" name="q" placeholder="⌕ Search" aria-label="Search tools" autocomplete="off" spellcheck="false"></form>
+<a href="/en/#tools">./tools</a>
+<a href="https://github.com/burnersen" rel="noopener noreferrer">github</a>
+<a class="lang" href="/tools/tunnelswitch/" hreflang="de" lang="de">DE</a>
+</nav>
+</div></header>
+<main id="main">
+
+<article class="project"><div class="wrap">
+<p class="crumb"><a href="/en/#tools">← All tools</a></p>
+<header class="p-head">
+<p class="prompt"><span class="p">$</span> cat ./tools/tunnelswitch</p>
+<h1>TunnelSwitch</h1>
+<p class="lead">Use the internet with the address of your own server, at the flick of a switch</p>
+<p class="actions">
+<a class="btn primary" href="https://github.com/burnersen/TunnelSwitch/releases/tag/v0.1.0" rel="noopener noreferrer">⬇ Download latest release</a>
+<a class="btn" href="https://github.com/burnersen/TunnelSwitch" rel="noopener noreferrer">View on GitHub</a>
+
+</p>
+<p class="starask"><span>Using TunnelSwitch and happy with it? A ⭐ on GitHub is the easiest way to let me know. Stars are how other people find small projects like this one.</span> <a class="btn star" href="https://github.com/burnersen/TunnelSwitch" rel="noopener noreferrer">★ Give it a star</a></p>
+</header>
+<dl class="facts"><div><dt>Version</dt><dd><a href="https://github.com/burnersen/TunnelSwitch/releases/tag/v0.1.0" rel="noopener noreferrer">v0.1.0</a> <span class="muted">(27 Dec 2026)</span></dd></div><div><dt>Updated</dt><dd>27 Dec 2026</dd></div><div><dt>Downloads</dt><dd>36</dd></div><div><dt>Stars</dt><dd>★ 0</dd></div><div><dt>Language</dt><dd>Go</dd></div><div><dt>License</dt><dd>GPL-3.0</dd></div></dl>
+
+<section class="readme">
+<h2><span class="p">#</span> Description</h2>
+
+<div class="md"><div align="center" dir="auto">
+
+
+
+<p dir="auto">A small Windows program that opens an SSH tunnel to any server of yours and gives you an address for your browser. One EXE, nothing to install.</p>
+
+<p dir="auto"><strong><a  href="https://github.com/burnersen/TunnelSwitch/releases/latest" rel="noopener noreferrer">⬇️ Download</a></strong> · <strong><a  href="https://github.com/burnersen/TunnelSwitch/blob/main/MANUAL.md" rel="noopener noreferrer">📖 Manual</a></strong> · <strong><a  href="https://ko-fi.com/burnersen" rel="noopener noreferrer">☕ Buy me a coffee</a></strong></p>
+<a target="_blank" rel="noopener noreferrer" href="/img/tunnelswitch/fe85e04d4eedd11d.png"><img src="/img/tunnelswitch/fe85e04d4eedd11d.png" alt="TunnelSwitch with one connected server: its address for the browser, the address web pages see, and its Remote Desktop" width="760" loading="lazy" decoding="async"></a>
+</div>
+<blockquote>
+<p dir="auto">💜 <strong>Using TunnelSwitch and happy with it?</strong> A ⭐ on GitHub is the easiest way to let me know.</p>
+</blockquote>
+<h2 id="-30-seconds-no-manual" dir="auto">⚡ 30 seconds, no manual</h2>
+<ol dir="auto">
+<li>Download <code class="notranslate">TunnelSwitch.exe</code> and start it. It asks in which browser its page should open, its icon sits at the bottom right of the taskbar.</li>
+<li><strong>Add server</strong>: type in its address, compare the fingerprint, sign in once.</li>
+<li><strong>Open browser through the tunnel</strong>. Web pages now see the address of your server.</li>
+</ol>
+<h2 id="-what-it-does" dir="auto">✨ What it does</h2>
+<ul dir="auto">
+<li><strong>Any server you reach with SSH</strong>, several at once, each with a switch of its own.</li>
+<li><strong>Any browser:</strong> a window with its own logins on a click (Chrome, Edge, Firefox, Brave, Vivaldi and others), or type the address <code class="notranslate">127.0.0.1:1080</code> into the browser or program you like. SOCKS5 and HTTP, no password.</li>
+<li><strong>Your normal Firefox:</strong> a <a  href="https://github.com/burnersen/TunnelSwitch/blob/main/extension/src" rel="noopener noreferrer">small extension</a> switches it to the server and back with one click. It can change the proxy setting and nothing else: no access to pages, no data.</li>
+<li><strong>Everything else stays as it is:</strong> only what uses the address goes through the tunnel.</li>
+<li><strong>Nothing slips past it:</strong> when the tunnel is off, the address refuses instead of going out directly.</li>
+<li><strong>Remote Desktop without an open port:</strong> the Remote Desktop, a web page or any other service of the server, on your PC only.</li>
+<li><strong>A user on the server that may only tunnel,</strong> made for you on the first sign-in. Or use a login you have, root too. Or paste the commands yourself.</li>
+<li><strong>Comes back by itself</strong> after sleep, a new WLAN or a restart of the server.</li>
+<li><strong>Updates on a click,</strong> checked before the swap, the version before stays as a backup.</li>
+<li><strong>German and English.</strong></li>
+</ul>
+<h2 id="-requirements" dir="auto">💻 Requirements</h2>
+<ul dir="auto">
+<li>Windows 10 or 11 (x64 or ARM64), no admin rights.</li>
+<li>A server with SSH, for example a small Linux server. TunnelSwitch brings no server and is no VPN service.</li>
+</ul>
+<p dir="auto"><span id="smartscreen"></span><br>
+<strong>Windows SmartScreen</strong> may warn because the files are not digitally signed yet. Choose "More info", then "Run anyway". Every release is built by GitHub Actions from this repository, and <code class="notranslate">SHA256SUMS.txt</code> lists the checksum of every file. More in <a  href="https://github.com/burnersen/TunnelSwitch/blob/main/CODE_SIGNING.md" rel="noopener noreferrer">CODE_SIGNING.md</a>.</p>
+<h2 id="-more" dir="auto">📚 More</h2>
+<p dir="auto"><a  href="https://github.com/burnersen/TunnelSwitch/blob/main/MANUAL.md" rel="noopener noreferrer">Manual</a>: every setting, what is stored where, how it is protected, what to do when something does not work, building it yourself.</p>
+<h2 id="-license" dir="auto">📜 License</h2>
+<p dir="auto">GPL-3.0-only, see <a  href="https://github.com/burnersen/TunnelSwitch/blob/main/LICENSE" rel="noopener noreferrer">LICENSE</a>. Free to use, at home and at work, without any warranty. The Go libraries inside are listed in <a  href="https://github.com/burnersen/TunnelSwitch/blob/main/THIRD_PARTY_NOTICES.md" rel="noopener noreferrer">THIRD_PARTY_NOTICES.md</a>.</p>
+<h2 id="-feedback" dir="auto">💬 Feedback</h2>
+<p dir="auto">Found a bug or have an idea? <a  href="https://github.com/burnersen/TunnelSwitch/issues" rel="noopener noreferrer">Open an issue</a>. Look through the log before you attach it: it holds the addresses of your servers.</p></div>
+</section>
+<section class="rels">
+<h2><span class="p">#</span> Releases</h2>
+<ul><li><a href="https://github.com/burnersen/TunnelSwitch/releases/tag/v0.1.0" rel="noopener noreferrer">v0.1.0</a> <span class="muted">TunnelSwitch 0.1.0</span> <time datetime="2026-12-27T12:51:47Z">27 Dec 2026</time></li><li><a href="https://github.com/burnersen/TunnelSwitch/releases/tag/v0.1.0-beta.3" rel="noopener noreferrer">v0.1.0-beta.3</a> <span class="muted">TunnelSwitch 0.1.0-beta.3</span> <time datetime="2026-12-27T12:15:00Z">27 Dec 2026</time> <span class="topic">pre-release</span></li><li><a href="https://github.com/burnersen/TunnelSwitch/releases/tag/v0.1.0-beta.2" rel="noopener noreferrer">v0.1.0-beta.2</a> <span class="muted">TunnelSwitch 0.1.0-beta.2</span> <time datetime="2026-12-27T11:22:06Z">27 Dec 2026</time> <span class="topic">pre-release</span></li><li><a href="https://github.com/burnersen/TunnelSwitch/releases/tag/v0.1.0-beta.1" rel="noopener noreferrer">v0.1.0-beta.1</a> <span class="muted">TunnelSwitch 0.1.0-beta.1</span> <time datetime="2026-12-27T11:03:54Z">27 Dec 2026</time> <span class="topic">pre-release</span></li></ul>
+</section>
+</div></article>
+<dialog class="lightbox" aria-label="Screenshots">
+<img alt="">
+<p class="cap"></p>
+<button type="button" class="lb-prev" aria-label="Previous">‹</button>
+<button type="button" class="lb-next" aria-label="Next">›</button>
+<button type="button" class="lb-close" aria-label="Close">×</button>
+</dialog>
+</main>
+<footer class="foot"><div class="wrap">
+<p>© 2027 burnersen · <a href="/impressum/">Legal notice</a> · <a href="/datenschutz/">Privacy</a> · <a href="/kontakt.php?lang=en">Contact</a> · <a href="https://ko-fi.com/burnersen" rel="noopener noreferrer">Ko-fi</a></p>
+<p class="muted">All tools are free and come without warranty, use at your own risk. Updated: 2 Jan 2027</p>
+</div></footer>
+</body>
+</html>

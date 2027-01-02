@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>otp-vault · burnersen@tech</title>
+<meta name="description" content="Deine Zwei-Faktor-Codes unter Windows, verschlüsselt">
+<link rel="canonical" href="https://tech.burnersen.de/tools/otp-vault/">
+<link rel="alternate" hreflang="de" href="https://tech.burnersen.de/tools/otp-vault/">
+<link rel="alternate" hreflang="en" href="https://tech.burnersen.de/en/tools/otp-vault/">
+<meta name="color-scheme" content="dark light">
+<meta property="og:title" content="otp-vault">
+<meta property="og:description" content="Deine Zwei-Faktor-Codes unter Windows, verschlüsselt">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tech.burnersen.de/tools/otp-vault/">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+<script src="/assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="top"><div class="wrap">
+<a class="logo" href="/"><span class="u">burnersen</span><span class="at">@</span><span class="h">tech</span><span class="p">:~$</span><span class="cur" aria-hidden="true"></span></a>
+<nav aria-label="Navigation">
+<form class="nsearch" action="/" role="search"><input type="search" name="q" placeholder="⌕ Suchen" aria-label="Tools durchsuchen" autocomplete="off" spellcheck="false"></form>
+<a href="/#tools">./tools</a>
+<a href="https://github.com/burnersen" rel="noopener noreferrer">github</a>
+<a class="lang" href="/en/tools/otp-vault/" hreflang="en" lang="en">EN</a>
+</nav>
+</div></header>
+<main id="main">
+
+<article class="project"><div class="wrap">
+<p class="crumb"><a href="/#tools">← Alle Tools</a></p>
+<header class="p-head">
+<p class="prompt"><span class="p">$</span> cat ./tools/otp-vault</p>
+<h1>otp-vault</h1>
+<p class="lead">Deine Zwei-Faktor-Codes unter Windows, verschlüsselt</p>
+<p class="actions">
+<a class="btn primary" href="https://github.com/burnersen/otp-vault/releases/tag/v0.3.3" rel="noopener noreferrer">⬇ Neueste Version herunterladen</a>
+<a class="btn" href="https://github.com/burnersen/otp-vault" rel="noopener noreferrer">Auf GitHub ansehen</a>
+
+</p>
+<p class="starask"><span>Gefällt dir otp-vault? Ein ⭐ auf GitHub ist die einfachste Art, mir das zu sagen. Sterne sind der Weg, über den andere kleine Projekte wie dieses finden.</span> <a class="btn star" href="https://github.com/burnersen/otp-vault" rel="noopener noreferrer">★ Stern geben</a></p>
+</header>
+<dl class="facts"><div><dt>Version</dt><dd><a href="https://github.com/burnersen/otp-vault/releases/tag/v0.3.3" rel="noopener noreferrer">v0.3.3</a> <span class="muted">(26.12.2026)</span></dd></div><div><dt>Aktualisiert</dt><dd>31.12.2026</dd></div><div><dt>Läuft auf</dt><dd><span class="plat">Windows</span></dd></div><div><dt>Downloads</dt><dd>37</dd></div><div><dt>Sterne</dt><dd>★ 0</dd></div><div><dt>Sprache</dt><dd>Go</dd></div><div><dt>Lizenz</dt><dd>GPL-3.0</dd></div><div><dt>Themen</dt><dd><span class="topic">2fa</span> <span class="topic">aegis</span> <span class="topic">argon2</span> <span class="topic">authentificator</span> <span class="topic">backup</span> <span class="topic">encryption</span> <span class="topic">golang</span> <span class="topic">google-authenticator</span> <span class="topic">hotp</span> <span class="topic">offline</span> <span class="topic">otp</span> <span class="topic">privacy</span> <span class="topic">qr-code</span> <span class="topic">totp</span> <span class="topic">tray-app</span> <span class="topic">two-factor-authentication</span> <span class="topic">wails</span> <span class="topic">windows</span> <span class="topic">xchacha20-poly1305</span></dd></div></dl>
+
+<section class="readme">
+<h2><span class="p">#</span> Beschreibung</h2>
+
+<div class="md"><div align="center" dir="auto">
+<a target="_blank" rel="noopener noreferrer" href="/img/otp-vault/d98f64bf2ba0eded.png"><img src="/img/otp-vault/d98f64bf2ba0eded.png" alt="" width="96" loading="lazy" decoding="async"></a>
+
+
+
+<p dir="auto"><strong>Ein Fenster und ein Symbol in der Taskleiste für alle deine TOTP-Codes: Code anklicken, schon ist er kopiert.</strong> Import aus fast jeder Authenticator-App, Export in alle Richtungen und A4-Notfallblätter mit QR-Codes zum Ausdrucken. Eine EXE, nichts zu installieren.</p>
+
+<p dir="auto"><strong><a  href="https://github.com/burnersen/otp-vault/releases/latest" rel="noopener noreferrer">⬇️ Neuestes Release herunterladen</a></strong> · <strong><a  href="https://tech.burnersen.de/tools/otp-vault/" rel="noopener noreferrer">🌐 Webseite</a></strong> · <strong><a  href="https://ko-fi.com/burnersen" rel="noopener noreferrer">☕ Spendier mir einen Kaffee</a></strong></p>
+<a target="_blank" rel="noopener noreferrer" href="/img/otp-vault/7f5d05abdf8ddbfb.png"><img src="/img/otp-vault/7f5d05abdf8ddbfb.png" alt="otp-vault mit acht Beispielkonten: große Codes mit Countdown-Ring und dem nächsten Code darunter, Suchfeld und Knöpfe für Hinzufügen, Importieren, Exportieren, Icons, Einstellungen und Sperren" width="840" loading="lazy" decoding="async"></a>
+<p dir="auto"><sub>Das Fenster mit erfundenen Beispielkonten.</sub></p>
+</div>
+<blockquote>
+<p dir="auto">💜 <strong>Gefällt dir otp-vault?</strong> Ein ⭐ auf GitHub ist die einfachste Art, mir das zu sagen, und bringt mehr, als man denkt: Sterne zeigen, dass ein Projekt gute Arbeit macht, und über sie finden andere kleine Projekte wie dieses überhaupt erst. Oder <a  href="https://github.com/burnersen/otp-vault/issues/new" rel="noopener noreferrer">erzähl mir, wofür du es nutzt</a>, ich lese jede Nachricht. Schön, dass du da bist!</p>
+</blockquote>
+<hr>
+<blockquote>
+<p dir="auto"><g-emoji class="g-emoji" alias="warning">⚠️</g-emoji> <strong>Vorher lesen:</strong> otp-vault ist kostenlose Hobby-Software ohne jede Gewähr, die Nutzung erfolgt auf eigene Gefahr. Bewahre eine unabhängige Sicherung deiner Zwei-Faktor-Geheimnisse und die Wiederherstellungscodes deiner Konten auf: Ein verlorenes Master-Passwort kann niemand wiederherstellen. Mehr im Haftungsausschluss am Ende.</p>
+</blockquote>
+<h2 id="-30-sekunden-ohne-anleitung" dir="auto">⚡ 30 Sekunden, ohne Anleitung</h2>
+<ol dir="auto">
+<li><code class="notranslate">otp-vault.exe</code> aus dem neuesten Release herunterladen und starten.</li>
+<li>Ein Master-Passwort wählen. Es verschlüsselt alles.</li>
+<li>Ein Konto <strong>hinzufügen</strong> (Geheimnis oder <code class="notranslate">otpauth://</code>-Link einfügen) oder den Export deiner alten App <strong>importieren</strong>. Ein Klick auf einen Code kopiert ihn.</li>
+</ol>
+<h2 id="-was-es-kann" dir="auto">✨ Was es kann</h2>
+<ul dir="auto">
+<li><strong>Alle Codes auf einen Blick</strong>: große, gut lesbare Codes mit Countdown-Ring und dem nächsten Code darunter. TOTP, HOTP und Steam, SHA1, SHA256 und SHA512, 6, 7 oder 8 Stellen, jede Gültigkeit.</li>
+<li><strong>Klicken kopiert</strong>: Die Zwischenablage wird nach 30 Sekunden wieder geleert, und Windows hält den Code aus dem Verlauf der Zwischenablage (Win+V) und der Cloud-Zwischenablage heraus. Das gilt auch für Geheimnisse und Links, die du aus den Details kopierst, und beim Beenden wird die Zwischenablage ebenfalls geleert.</li>
+<li><strong>Import aus fast allem</strong>: ein bloßes Geheimnis, <code class="notranslate">otpauth://</code>-Links (mit oder ohne Aussteller, fehlende Namen werden erfragt), Export-QR-Codes von Google Authenticator, Aegis (offen und verschlüsselt), 2FAS (offen und verschlüsselt), andOTP, Bitwarden als JSON und CSV, KeePassXC CSV, jede CSV mit einer Spalte für das Geheimnis, Sicherungen von otp-vault. QR-Codes aus Bilddateien oder aus einem eingefügten Bildschirmfoto (Win+Umschalt+S, dann Strg+V). Doppelte werden erkannt.</li>
+<li><strong>Export in alle Richtungen</strong>: verschlüsselte Sicherung (mit dem Master-Passwort oder einem eigenen), A4-Notfallblatt (PDF) mit QR-Code, Dienst, Benutzername und Geheimnis, QR-Codes für Google Authenticator, Aegis JSON, <code class="notranslate">otpauth://</code>-Links, CSV. Vor unverschlüsselten Exporten kommt eine Warnung.</li>
+<li><strong>Icons</strong>: auf Wunsch direkt von der Webseite des Dienstes geholt und im Tresor gespeichert. Oder nimm ein eigenes Bild.</li>
+<li><strong>Taskleiste</strong>: Der Schließen-Knopf legt das Fenster in den Infobereich. Linksklick zeigt oder versteckt es, Rechtsklick sperrt oder beendet. Auf Wunsch startet es mit Windows. Stürzt es doch einmal ab (zum Beispiel, wenn die Web-Ansicht von Windows abstürzt), startet es von selbst wieder im Infobereich. Das Fenster öffnet in der Größe, in der du es verlassen hast.</li>
+<li><strong>Deutsch und Englisch</strong>, hell und dunkel wie Windows.</li>
+</ul>
+<h2 id="-ein-kurzer-blick" dir="auto">🖼️ Ein kurzer Blick</h2>
+<markdown-accessiblity-table><table role="table">
+<thead>
+<tr>
+<th>Entsperren</th>
+<th>Importieren</th>
+<th>Einstellungen</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a target="_blank" rel="noopener noreferrer" href="/img/otp-vault/46144e142add79f6.png"><img src="/img/otp-vault/46144e142add79f6.png" alt="Der Sperrbildschirm: Feld für das Master-Passwort und der Pfad der Tresor-Datei" width="280" loading="lazy" decoding="async"></a></td>
+<td><a target="_blank" rel="noopener noreferrer" href="/img/otp-vault/504804610ca41931.png"><img src="/img/otp-vault/504804610ca41931.png" alt="Das Import-Fenster: otpauth-Links einfügen, Dateien wählen oder Exporte hineinziehen, mit der Liste der unterstützten Apps" width="280" loading="lazy" decoding="async"></a></td>
+<td><a target="_blank" rel="noopener noreferrer" href="/img/otp-vault/07e7d6905cc54f4d.png"><img src="/img/otp-vault/07e7d6905cc54f4d.png" alt="Die Einstellungen: Sprache, Aussehen, automatisches Sperren, Leeren der Zwischenablage, Infobereich und Ändern des Master-Passworts" width="280" loading="lazy" decoding="async"></a></td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto">Hell und dunkel richten sich nach Windows:</p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer" href="/img/otp-vault/5c36073231b74602.png"><img src="/img/otp-vault/5c36073231b74602.png" alt="Dieselben acht Beispielkonten im dunklen Design" width="840" loading="lazy" decoding="async"></a></p>
+<hr>
+<h2 id="-sicherheit" dir="auto">🔒 Sicherheit</h2>
+<ul dir="auto">
+<li>Der Tresor ist eine einzige Datei, verschlüsselt mit <strong>XChaCha20-Poly1305</strong>. Der Schlüssel entsteht aus deinem Master-Passwort mit <strong>Argon2id</strong> (64 MiB, 3 Durchgänge). Ohne das Passwort ist nichts lesbar, nicht einmal die Namen der Konten.</li>
+<li><strong>Automatisches Sperren</strong> nach 5 Minuten ohne Benutzung (einstellbar), wenn Windows gesperrt wird (Win+L) und auf Wunsch, wenn das Fenster in den Infobereich geht.</li>
+<li>Jede Änderung wird sofort gespeichert, die vorherige Datei bleibt als <code class="notranslate">vault.otpv.bak</code> liegen. Das ist ein Sicherheitsnetz, keine Sicherung: Bewahre zusätzlich einen verschlüsselten Export an einem anderen Ort auf. Nach einem Passwortwechsel wird auch diese Kopie ersetzt, damit sich keine Datei mehr mit dem alten Passwort öffnen lässt.</li>
+<li><strong>Kein Netzwerk</strong>, außer du klickst auf „Icons holen“: Dann wird nur der Hostname des Dienstes angesprochen, nie ein Geheimnis oder Benutzername übertragen. Es ist auch kein Icon-Dienst dazwischen.</li>
+</ul>
+<h2 id="-wo-die-dateien-liegen" dir="auto">📁 Wo die Dateien liegen</h2>
+<markdown-accessiblity-table><table role="table">
+<thead>
+<tr>
+<th>Was</th>
+<th>Wo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tresor</td>
+<td><code class="notranslate">%LOCALAPPDATA%\otp-vault\vault.otpv</code> (und <code class="notranslate">vault.otpv.bak</code>)</td>
+</tr>
+<tr>
+<td>Einstellungen</td>
+<td><code class="notranslate">%LOCALAPPDATA%\otp-vault\settings.json</code></td>
+</tr>
+<tr>
+<td>Fenstergröße</td>
+<td><code class="notranslate">%LOCALAPPDATA%\otp-vault\window.json</code></td>
+</tr>
+<tr>
+<td>Protokoll</td>
+<td><code class="notranslate">%LOCALAPPDATA%\otp-vault\logs\otp-vault.log</code> (und <code class="notranslate">crash.log</code>, falls es einmal abgestürzt ist)</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto"><strong>Portabel:</strong> Leg eine leere Datei <code class="notranslate">portable.txt</code> neben die EXE, dann bleibt alles in diesem Ordner (der Tresor in <code class="notranslate">data\</code>). Das Protokoll wird nie größer als 2 MB und enthält keine Geheimnisse.</p>
+<p dir="auto"><strong>Tastatur:</strong> Strg+F sucht, Enter kopiert den ersten Treffer, Strg+N fügt hinzu, Strg+L sperrt, Esc schließt.</p>
+<h2 id="-voraussetzungen" dir="auto">💻 Voraussetzungen</h2>
+<p dir="auto">Windows 10 oder 11 (x64 oder ARM64). Das Fenster nutzt die Microsoft Edge WebView2-Laufzeit, die bei aktuellem Windows dabei ist.</p>
+<p dir="auto"><strong>Windows SmartScreen</strong> warnt vielleicht, weil die Dateien noch nicht digital signiert sind. Wähle „Weitere Informationen“ und dann „Trotzdem ausführen“. Jedes Release wird von GitHub Actions aus diesem Repository gebaut, und in <code class="notranslate">SHA256SUMS.txt</code> steht die Prüfsumme jeder Datei.</p>
+<h2 id="-selbst-bauen" dir="auto">🔧 Selbst bauen</h2>
+<p dir="auto">Go in der Version aus <code class="notranslate">go.mod</code> und die Wails-CLI (<code class="notranslate">go install github.com/wailsapp/wails/v2/cmd/wails@v2.17.1</code>):</p>
+<pre class="notranslate"><code class="notranslate">go test ./...
+node frontend/app_check.js
+wails build -platform windows/amd64 -skipbindings -trimpath
+</code></pre>
+<h2 id="-unterstützen" dir="auto">☕ Unterstützen</h2>
+<p dir="auto">otp-vault ist kostenlos und entsteht in meiner Freizeit. Wenn es dir geholfen hat, freue ich mich über einen ⭐ oder einen <a  href="https://ko-fi.com/burnersen" rel="noopener noreferrer">Kaffee auf Ko-fi</a>, beides ist völlig freiwillig.</p>
+<h2 id="-haftungsausschluss" dir="auto"><g-emoji class="g-emoji" alias="warning">⚠️</g-emoji> Haftungsausschluss</h2>
+<p dir="auto">otp-vault ist kostenlose Hobby-Software, bereitgestellt wie sie ist, ohne jede Gewähr, auf eigene Gefahr. Bewahre eine unabhängige Sicherung deiner Zwei-Faktor-Geheimnisse (einen verschlüsselten Export oder das gedruckte Notfallblatt) und die Wiederherstellungscodes deiner Konten auf: Ein verlorenes Master-Passwort kann niemand wiederherstellen. Soweit das Gesetz es erlaubt, haftet der Autor nicht für Schäden oder Datenverlust. Siehe Abschnitte 15 und 16 der <a  href="https://github.com/burnersen/otp-vault/blob/main/LICENSE" rel="noopener noreferrer">Lizenz</a>.</p>
+<h2 id="-lizenz" dir="auto">📜 Lizenz</h2>
+<p dir="auto">GPL-3.0-only, siehe <a  href="https://github.com/burnersen/otp-vault/blob/main/LICENSE" rel="noopener noreferrer">LICENSE</a>. Enthalten sind der QR-Encoder von <a  href="https://github.com/rsc/qr" rel="noopener noreferrer">rsc.io/qr</a> (BSD-3-Clause, <code class="notranslate">internal/qr/LICENSE</code>) und <a  href="https://github.com/cozmo/jsQR" rel="noopener noreferrer">jsQR</a> 1.4.0 zum Lesen von QR-Codes (Apache-2.0, <code class="notranslate">frontend/dist/vendor/jsQR.LICENSE.txt</code>).</p></div>
+</section>
+<section class="rels">
+<h2><span class="p">#</span> Versionen</h2>
+<ul><li><a href="https://github.com/burnersen/otp-vault/releases/tag/v0.3.3" rel="noopener noreferrer">v0.3.3</a> <span class="muted">otp-vault 0.3.3</span> <time datetime="2026-12-26T13:34:17Z">26.12.2026</time></li><li><a href="https://github.com/burnersen/otp-vault/releases/tag/v0.3.2" rel="noopener noreferrer">v0.3.2</a> <span class="muted">otp-vault 0.3.2</span> <time datetime="2026-12-25T20:24:03Z">25.12.2026</time></li><li><a href="https://github.com/burnersen/otp-vault/releases/tag/v0.3.1" rel="noopener noreferrer">v0.3.1</a> <span class="muted">otp-vault 0.3.1</span> <time datetime="2026-12-11T20:09:54Z">11.12.2026</time></li><li><a href="https://github.com/burnersen/otp-vault/releases/tag/v0.3.0" rel="noopener noreferrer">v0.3.0</a> <span class="muted">otp-vault 0.3.0</span> <time datetime="2026-11-22T20:11:13Z">22.11.2026</time></li><li><a href="https://github.com/burnersen/otp-vault/releases/tag/v0.2.1" rel="noopener noreferrer">v0.2.1</a> <span class="muted">otp-vault 0.2.1</span> <time datetime="2026-11-22T10:46:42Z">22.11.2026</time></li><li><a href="https://github.com/burnersen/otp-vault/releases/tag/v0.2.0" rel="noopener noreferrer">v0.2.0</a> <span class="muted">otp-vault 0.2.0</span> <time datetime="2026-11-14T18:25:42Z">14.11.2026</time></li></ul>
+</section>
+</div></article>
+<dialog class="lightbox" aria-label="Screenshots">
+<img alt="">
+<p class="cap"></p>
+<button type="button" class="lb-prev" aria-label="Zurück">‹</button>
+<button type="button" class="lb-next" aria-label="Weiter">›</button>
+<button type="button" class="lb-close" aria-label="Schließen">×</button>
+</dialog>
+</main>
+<footer class="foot"><div class="wrap">
+<p>© 2027 burnersen · <a href="/impressum/">Impressum</a> · <a href="/datenschutz/">Datenschutz</a> · <a href="/kontakt.php">Kontakt</a> · <a href="https://ko-fi.com/burnersen" rel="noopener noreferrer">Ko-fi</a></p>
+<p class="muted">Alle Tools sind kostenlos und ohne Gewähr, Nutzung auf eigene Gefahr. Stand: 02.01.2027</p>
+</div></footer>
+</body>
+</html>

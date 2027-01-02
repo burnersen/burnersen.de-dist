@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TimeSync · burnersen@tech</title>
+<meta name="description" content="Hält deine Windows-Uhr genau und sagt dir verständlich, was los ist, wenn sie falsch geht">
+<link rel="canonical" href="https://tech.burnersen.de/tools/timesync/">
+<link rel="alternate" hreflang="de" href="https://tech.burnersen.de/tools/timesync/">
+<link rel="alternate" hreflang="en" href="https://tech.burnersen.de/en/tools/timesync/">
+<meta name="color-scheme" content="dark light">
+<meta property="og:title" content="TimeSync">
+<meta property="og:description" content="Hält deine Windows-Uhr genau und sagt dir verständlich, was los ist, wenn sie falsch geht">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tech.burnersen.de/tools/timesync/">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+<script src="/assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="top"><div class="wrap">
+<a class="logo" href="/"><span class="u">burnersen</span><span class="at">@</span><span class="h">tech</span><span class="p">:~$</span><span class="cur" aria-hidden="true"></span></a>
+<nav aria-label="Navigation">
+<form class="nsearch" action="/" role="search"><input type="search" name="q" placeholder="⌕ Suchen" aria-label="Tools durchsuchen" autocomplete="off" spellcheck="false"></form>
+<a href="/#tools">./tools</a>
+<a href="https://github.com/burnersen" rel="noopener noreferrer">github</a>
+<a class="lang" href="/en/tools/timesync/" hreflang="en" lang="en">EN</a>
+</nav>
+</div></header>
+<main id="main">
+
+<article class="project"><div class="wrap">
+<p class="crumb"><a href="/#tools">← Alle Tools</a></p>
+<header class="p-head">
+<p class="prompt"><span class="p">$</span> cat ./tools/timesync</p>
+<h1>TimeSync</h1>
+<p class="lead">Hält deine Windows-Uhr genau und sagt dir verständlich, was los ist, wenn sie falsch geht</p>
+<p class="actions">
+<a class="btn primary" href="https://github.com/burnersen/TimeSync/releases/tag/v2.0.3" rel="noopener noreferrer">⬇ Neueste Version herunterladen</a>
+<a class="btn" href="https://github.com/burnersen/TimeSync" rel="noopener noreferrer">Auf GitHub ansehen</a>
+
+</p>
+<p class="starask"><span>Gefällt dir TimeSync? Ein ⭐ auf GitHub ist die einfachste Art, mir das zu sagen. Sterne sind der Weg, über den andere kleine Projekte wie dieses finden.</span> <a class="btn star" href="https://github.com/burnersen/TimeSync" rel="noopener noreferrer">★ Stern geben</a></p>
+</header>
+<dl class="facts"><div><dt>Version</dt><dd><a href="https://github.com/burnersen/TimeSync/releases/tag/v2.0.3" rel="noopener noreferrer">v2.0.3</a> <span class="muted">(11.12.2026)</span></dd></div><div><dt>Aktualisiert</dt><dd>31.12.2026</dd></div><div><dt>Läuft auf</dt><dd><span class="plat">Windows</span></dd></div><div><dt>Downloads</dt><dd>55</dd></div><div><dt>Sterne</dt><dd>★ 1</dd></div><div><dt>Sprache</dt><dd>Go</dd></div><div><dt>Lizenz</dt><dd>MIT</dd></div><div><dt>Themen</dt><dd><span class="topic">background-service</span> <span class="topic">cli</span> <span class="topic">clock-sync</span> <span class="topic">dual-boot</span> <span class="topic">golang</span> <span class="topic">gui</span> <span class="topic">ntp</span> <span class="topic">ntp-client</span> <span class="topic">portable</span> <span class="topic">system-clock</span> <span class="topic">time-sync</span> <span class="topic">time-synchronization</span> <span class="topic">w32time</span> <span class="topic">wails</span> <span class="topic">windows-10</span> <span class="topic">windows-11</span> <span class="topic">windows-service</span></dd></div></dl>
+
+<section class="readme">
+<h2><span class="p">#</span> Beschreibung</h2>
+
+<div class="md">
+
+
+<p dir="auto">TimeSync fragt mehrere Zeitserver gleichzeitig, nimmt den mittleren Wert, ignoriert Ausreißer und stellt die Uhr nur, wenn sich die Server einig sind. Ein kleiner Dienst im Hintergrund hält sie genau: nach dem Start von Windows, jede Stunde, nach dem Aufwachen aus dem Standby und nach einem Netzwerkwechsel. Das Fenster zeigt die Zeit deines PCs neben der tatsächlichen Zeit und erklärt die üblichen Verdächtigen: Dual-Boot mit Linux, eine falsche Zeitzone, abgeschaltete automatische Sommerzeit, eine schwache CMOS-Batterie oder ein Firmennetz, das den Zeit-Port sperrt.</p>
+
+<p dir="auto"><strong><a  href="https://github.com/burnersen/TimeSync/releases/latest" rel="noopener noreferrer">⬇️ Neuestes Release herunterladen</a></strong> · <strong><a  href="https://tech.burnersen.de/tools/timesync/" rel="noopener noreferrer">🌐 Webseite</a></strong> · <strong><a  href="https://github.com/burnersen/TimeSync/blob/main/CODE_SIGNING.md" rel="noopener noreferrer">🔏 Richtlinie zur Code-Signatur</a></strong> · <strong><a  href="https://ko-fi.com/burnersen" rel="noopener noreferrer">☕ Spendier mir einen Kaffee</a></strong></p>
+<blockquote>
+<p dir="auto">💜 <strong>Gefällt dir TimeSync?</strong> Ein ⭐ auf GitHub ist die einfachste Art, mir das zu sagen, und bringt mehr, als man denkt: Mit genug Sternen bekommen kleine Projekte wie dieses eine kostenlose Code-Signatur, und dann verschwindet die Windows-Warnung für alle. Oder <a  href="https://github.com/burnersen/TimeSync/issues/new" rel="noopener noreferrer">erzähl mir, wofür du es nutzt</a>, ich lese jede Nachricht. Schön, dass du da bist!</p>
+</blockquote>
+<p dir="auto">
+  <a target="_blank" rel="noopener noreferrer" href="/img/timesync/a6d09c93a71606f8.png"><img src="/img/timesync/a6d09c93a71606f8.png" alt="Übersicht: die Zeit des PCs neben der tatsächlichen Zeit, die Abweichung und der Zustand des Dienstes" loading="lazy" decoding="async"></a>
+  <a target="_blank" rel="noopener noreferrer" href="/img/timesync/ed569229ab9701ec.png"><img src="/img/timesync/ed569229ab9701ec.png" alt="Ein Hinweis erklärt eine Stunde Unterschied durch Dual-Boot mit Linux" loading="lazy" decoding="async"></a>
+  <a target="_blank" rel="noopener noreferrer" href="/img/timesync/ba8f65601367ee61.png"><img src="/img/timesync/ba8f65601367ee61.png" alt="Einstellungen: Zeitserver, Abstand und wann abgeglichen wird" loading="lazy" decoding="async"></a>
+</p>
+<p dir="auto">Das Fenster spricht Deutsch und Englisch und richtet sich nach dem hellen oder dunklen Design von Windows. Was sich in Version 2.0 geändert hat: <a  href="https://github.com/burnersen/TimeSync/blob/main/CHANGELOG.md" rel="noopener noreferrer">CHANGELOG.md</a> (Englisch).</p>
+<blockquote>
+<p dir="auto"><g-emoji class="g-emoji" alias="warning">⚠️</g-emoji> <strong>Vorher lesen:</strong> TimeSync ist kostenlose Hobby-Software ohne jede Gewähr, die Nutzung erfolgt auf eigene Gefahr. Es ändert die Windows-Uhr und den Windows-Zeitdienst. Mehr im Haftungsausschluss am Ende.</p>
+</blockquote>
+<h2 id="was-dabei-ist" dir="auto">Was dabei ist</h2>
+<markdown-accessiblity-table><table role="table">
+<thead>
+<tr>
+<th>Datei</th>
+<th>Was sie ist</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code class="notranslate">TimeSync.exe</code></td>
+<td>Das Fenster. Läuft als normaler Benutzer und fragt nur nach Administratorrechten (UAC), wenn sie nötig sind.</td>
+</tr>
+<tr>
+<td><code class="notranslate">ntp-sync.exe</code></td>
+<td>Programm für die Befehlszeile und Windows-Dienst. Alle Befehle der Version 1.x funktionieren weiter.</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto">Voraussetzungen: Windows 10 oder 11, x64 oder ARM64. Das Fenster nutzt die Microsoft Edge WebView2-Laufzeit, die bei aktuellem Windows dabei ist.</p>
+<h2 id="installation" dir="auto">Installation</h2>
+<ul dir="auto">
+<li><strong>Installer (empfohlen):</strong> <code class="notranslate">TimeSync-&lt;Version&gt;-setup-x64.exe</code> (oder <code class="notranslate">-arm64</code>) aus dem <a  href="https://github.com/burnersen/TimeSync/releases/latest" rel="noopener noreferrer">neuesten Release</a> herunterladen und starten. Lass den Haken bei der Option gesetzt, die die Uhr im Hintergrund genau hält.</li>
+<li><strong>Portabel:</strong> Die <code class="notranslate">.zip</code> herunterladen, irgendwo entpacken und <code class="notranslate">TimeSync.exe</code> starten. Beim Einrichten des Dienstes wird <code class="notranslate">ntp-sync.exe</code> nach <code class="notranslate">C:\Program Files\TimeSync</code> kopiert, wo nur Administratoren sie ändern können. Sollen die Einstellungen des Fensters neben dem Programm liegen, leg eine leere Datei <code class="notranslate">portable.txt</code> neben <code class="notranslate">TimeSync.exe</code>.</li>
+<li><strong>winget / Scoop:</strong> kommt bald (die Manifeste liegen in <a  href="https://github.com/burnersen/TimeSync/blob/main/packaging/" rel="noopener noreferrer"><code class="notranslate">packaging/</code></a>).</li>
+</ul>
+<blockquote>
+<p dir="auto"><strong>Windows SmartScreen</strong> warnt vielleicht, weil die Dateien noch nicht digital signiert sind. Wähle „Weitere Informationen“ → „Trotzdem ausführen“. Der Quelltext liegt komplett hier, und jedes Release wird von GitHub Actions aus diesem Repository gebaut. Eine kostenlose Signatur über die SignPath Foundation ist geplant, sobald TimeSync dafür bekannt genug ist, siehe <a  href="https://github.com/burnersen/TimeSync/blob/main/CODE_SIGNING.md" rel="noopener noreferrer">Richtlinie zur Code-Signatur</a>.</p>
+</blockquote>
+<h2 id="-mehr" dir="auto">📖 Mehr</h2>
+<p dir="auto"><strong><a  href="https://github.com/burnersen/TimeSync/blob/main/MANUAL.md" rel="noopener noreferrer">Ausführliche Anleitung</a> (Englisch):</strong> wie TimeSync entscheidet, welche Zeit stimmt, der Dienst im Hintergrund und der Windows-Zeitdienst, Firmencomputer, Dual-Boot mit Linux, Befehlszeile und Rückgabewerte, alle Einstellungen, Datenschutz, Deinstallieren und Bauen aus dem Quelltext.</p>
+<h2 id="-unterstützen" dir="auto">☕ Unterstützen</h2>
+<p dir="auto">TimeSync ist kostenlos und entsteht in meiner Freizeit. Wenn es dir geholfen hat, freue ich mich über einen ⭐ oder einen <a  href="https://ko-fi.com/burnersen" rel="noopener noreferrer">Kaffee auf Ko-fi</a>, beides ist völlig freiwillig.</p>
+<h2 id="-haftungsausschluss" dir="auto"><g-emoji class="g-emoji" alias="warning">⚠️</g-emoji> Haftungsausschluss</h2>
+<p dir="auto">TimeSync ist kostenlose Hobby-Software, bereitgestellt wie sie ist, ohne jede Gewähr, auf eigene Gefahr. Es ändert die Windows-Uhr und den Windows-Zeitdienst. Frag auf einem Firmen- oder Domänen-PC vorher deinen Administrator. Soweit das Gesetz es erlaubt, haftet der Autor nicht für Schäden oder Datenverlust. Siehe <a  href="https://github.com/burnersen/TimeSync/blob/main/LICENSE" rel="noopener noreferrer">Lizenz</a>.</p>
+<h2 id="lizenz" dir="auto">Lizenz</h2>
+<p dir="auto"><a  href="https://github.com/burnersen/TimeSync/blob/main/LICENSE" rel="noopener noreferrer">MIT</a>. Bestandteile von Dritten: <a  href="https://github.com/burnersen/TimeSync/blob/main/THIRD_PARTY_NOTICES.md" rel="noopener noreferrer">THIRD_PARTY_NOTICES.md</a>.<br>
+Richtlinie zur Code-Signatur: <a  href="https://github.com/burnersen/TimeSync/blob/main/CODE_SIGNING.md" rel="noopener noreferrer">CODE_SIGNING.md</a>.</p></div>
+</section>
+<section class="rels">
+<h2><span class="p">#</span> Versionen</h2>
+<ul><li><a href="https://github.com/burnersen/TimeSync/releases/tag/v2.0.3" rel="noopener noreferrer">v2.0.3</a> <span class="muted">TimeSync 2.0.3</span> <time datetime="2026-12-11T19:58:39Z">11.12.2026</time></li><li><a href="https://github.com/burnersen/TimeSync/releases/tag/v2.0.2" rel="noopener noreferrer">v2.0.2</a> <span class="muted">TimeSync 2.0.2</span> <time datetime="2026-11-22T10:42:28Z">22.11.2026</time></li><li><a href="https://github.com/burnersen/TimeSync/releases/tag/v2.0.1" rel="noopener noreferrer">v2.0.1</a> <span class="muted">TimeSync 2.0.1</span> <time datetime="2026-10-31T06:06:26Z">31.10.2026</time></li><li><a href="https://github.com/burnersen/TimeSync/releases/tag/v2.0.0" rel="noopener noreferrer">v2.0.0</a> <span class="muted">TimeSync 2.0.0</span> <time datetime="2026-10-30T19:40:35Z">30.10.2026</time></li><li><a href="https://github.com/burnersen/TimeSync/releases/tag/v1.0.0" rel="noopener noreferrer">v1.0.0</a> <span class="muted">ntp-sync 1.0.0</span> <time datetime="2026-07-06T14:12:31Z">06.07.2026</time></li></ul>
+</section>
+</div></article>
+<dialog class="lightbox" aria-label="Screenshots">
+<img alt="">
+<p class="cap"></p>
+<button type="button" class="lb-prev" aria-label="Zurück">‹</button>
+<button type="button" class="lb-next" aria-label="Weiter">›</button>
+<button type="button" class="lb-close" aria-label="Schließen">×</button>
+</dialog>
+</main>
+<footer class="foot"><div class="wrap">
+<p>© 2027 burnersen · <a href="/impressum/">Impressum</a> · <a href="/datenschutz/">Datenschutz</a> · <a href="/kontakt.php">Kontakt</a> · <a href="https://ko-fi.com/burnersen" rel="noopener noreferrer">Ko-fi</a></p>
+<p class="muted">Alle Tools sind kostenlos und ohne Gewähr, Nutzung auf eigene Gefahr. Stand: 02.01.2027</p>
+</div></footer>
+</body>
+</html>
